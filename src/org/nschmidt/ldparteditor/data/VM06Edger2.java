@@ -80,6 +80,8 @@ class VM06Edger2 extends VM05Distance {
 
             Vector3d n1;
             Vector3d n2;
+            Vector3d n3;
+            Vector3d n4;
             if (g1.type() == 3) {
                 GData3 g3 = (GData3) g1;
                 Vertex[] vt = triangles.get(g3);
@@ -92,6 +94,7 @@ class VM06Edger2 extends VM05Distance {
                 if (tvs.isEmpty()) return;
                 v3 = tvs.iterator().next();
                 n1 = Vector3d.getNormal(new Vector3d(vt[2]), new Vector3d(vt[0]), new Vector3d(vt[1]));
+                n3 = n1;
             } else {
                 GData4 g4 = (GData4) g1;
                 Vertex[] vq = quads.get(g4);
@@ -106,15 +109,19 @@ class VM06Edger2 extends VM05Distance {
                 if (qvs.contains(vq[0]) && qvs.contains(vq[1])) {
                     v3 = vq[0];
                     n1 = Vector3d.getNormal(new Vector3d(vq[2]), new Vector3d(vq[3]), new Vector3d(vq[0]));
+                    n3 = Vector3d.getNormal(new Vector3d(vq[1]), new Vector3d(vq[2]), new Vector3d(vq[3]));
                 } else if (qvs.contains(vq[1]) && qvs.contains(vq[2])) {
                     v3 = vq[1];
                     n1 = Vector3d.getNormal(new Vector3d(vq[3]), new Vector3d(vq[0]), new Vector3d(vq[1]));
+                    n3 = Vector3d.getNormal(new Vector3d(vq[2]), new Vector3d(vq[3]), new Vector3d(vq[0]));
                 } else if (qvs.contains(vq[2]) && qvs.contains(vq[3])) {
                     v3 = vq[2];
                     n1 = Vector3d.getNormal(new Vector3d(vq[0]), new Vector3d(vq[1]), new Vector3d(vq[2]));
+                    n3 = Vector3d.getNormal(new Vector3d(vq[3]), new Vector3d(vq[0]), new Vector3d(vq[1]));
                 } else {
                     v3 = vq[3];
                     n1 = Vector3d.getNormal(new Vector3d(vq[1]), new Vector3d(vq[2]), new Vector3d(vq[3]));
+                    n3 = Vector3d.getNormal(new Vector3d(vq[0]), new Vector3d(vq[1]), new Vector3d(vq[2]));
                 }
             }
             if (g2.type() == 3) {
@@ -129,6 +136,7 @@ class VM06Edger2 extends VM05Distance {
                 if (tvs.isEmpty()) return;
                 v4 = tvs.iterator().next();
                 n2 = Vector3d.getNormal(new Vector3d(vt[2]), new Vector3d(vt[0]), new Vector3d(vt[1]));
+                n4 = n2;
             } else {
                 GData4 g4 = (GData4) g2;
                 Vertex[] vq = quads.get(g4);
@@ -143,49 +151,26 @@ class VM06Edger2 extends VM05Distance {
                 if (qvs.contains(vq[0]) && qvs.contains(vq[1])) {
                     v4 = vq[0];
                     n2 = Vector3d.getNormal(new Vector3d(vq[2]), new Vector3d(vq[3]), new Vector3d(vq[0]));
+                    n4 = Vector3d.getNormal(new Vector3d(vq[1]), new Vector3d(vq[2]), new Vector3d(vq[3]));
                 } else if (qvs.contains(vq[1]) && qvs.contains(vq[2])) {
                     v4 = vq[1];
                     n2 = Vector3d.getNormal(new Vector3d(vq[3]), new Vector3d(vq[0]), new Vector3d(vq[1]));
+                    n4 = Vector3d.getNormal(new Vector3d(vq[2]), new Vector3d(vq[3]), new Vector3d(vq[0]));
                 } else if (qvs.contains(vq[2]) && qvs.contains(vq[3])) {
                     v4 = vq[2];
                     n2 = Vector3d.getNormal(new Vector3d(vq[0]), new Vector3d(vq[1]), new Vector3d(vq[2]));
+                    n4 = Vector3d.getNormal(new Vector3d(vq[3]), new Vector3d(vq[0]), new Vector3d(vq[1]));
                 } else {
                     v4 = vq[3];
                     n2 = Vector3d.getNormal(new Vector3d(vq[1]), new Vector3d(vq[2]), new Vector3d(vq[3]));
+                    n4 = Vector3d.getNormal(new Vector3d(vq[0]), new Vector3d(vq[1]), new Vector3d(vq[2]));
                 }
             }
 
-            double angle;
-            if (es.isExtendedRange()) {
-                if (getBFCorientation(g1) == BFC.CCW) {
-                    n1.negate();
-                }
-                if (getBFCorientation(g2) == BFC.CCW) {
-                    n2.negate();
-                }
-                angle = Vector3d.angle(n1, n2);
-            } else {
-                angle = Vector3d.angle(n1, n2);
-                if(angle > 90.0) angle = 180.0 - angle;
-            }
-
-            if (angle <= es.getAf().doubleValue()) {
-                // No Line
-            } else if (angle > es.getAf().doubleValue() && angle <= es.getAc().doubleValue()) {
-                // Condline
-                ColourToolItem.setLastUsedColour(LDConfig.getColour16());
-                addCondline(v1, v2, v3, v4);
-            } else if (angle > es.getAc().doubleValue() && angle <= es.getAe().doubleValue()) {
-                // Condline + Edge Line
-                ColourToolItem.setLastUsedColour(LDConfig.getColour16());
-                addCondline(v1, v2, v3, v4);
-                ColourToolItem.setLastUsedColour(LDConfig.getColour(2));
-                addLine(v1, v2);
-            } else {
-                // Edge Line
-                ColourToolItem.setLastUsedColour(LDConfig.getColour16());
-                addLine(v1, v2);
-            }
+            addLineEdger2ForTwoNormalsAndCommonEdge(v1, v2, v3, v4, es, g1, g2, n1, n2);
+            addLineEdger2ForTwoNormalsAndCommonEdge(v1, v2, v3, v4, es, g1, g2, n1, n4);
+            addLineEdger2ForTwoNormalsAndCommonEdge(v1, v2, v3, v4, es, g1, g2, n3, n2);
+            addLineEdger2ForTwoNormalsAndCommonEdge(v1, v2, v3, v4, es, g1, g2, n3, n4);
 
         } else {
             ColourToolItem.setLastUsedColour(LDConfig.getColour16());
@@ -193,10 +178,50 @@ class VM06Edger2 extends VM05Distance {
         }
     }
 
+    public void addLineEdger2ForTwoNormalsAndCommonEdge(Vertex v1, Vertex v2, Vertex v3, Vertex v4, Edger2Settings es,
+            GData g1, GData g2, Vector3d n1, Vector3d n2) {
+        double angle;
+        if (es.isExtendedRange()) {
+            if (getBFCorientation(g1) == BFC.CCW) {
+                n1.negate();
+            }
+            if (getBFCorientation(g2) == BFC.CCW) {
+                n2.negate();
+            }
+            angle = Vector3d.angle(n1, n2);
+        } else {
+            angle = Vector3d.angle(n1, n2);
+            if(angle > 90.0) angle = 180.0 - angle;
+        }
+
+        if (angle <= es.getAf().doubleValue()) {
+            // No Line
+        } else if (angle > es.getAf().doubleValue() && angle <= es.getAc().doubleValue()) {
+            // Condline
+            ColourToolItem.setLastUsedColour(LDConfig.getColour16());
+            addCondline(v1, v2, v3, v4);
+        } else if (angle > es.getAc().doubleValue() && angle <= es.getAe().doubleValue()) {
+            // Condline + Edge Line
+            ColourToolItem.setLastUsedColour(LDConfig.getColour16());
+            addCondline(v1, v2, v3, v4);
+            ColourToolItem.setLastUsedColour(LDConfig.getColour(2));
+            addLine(v1, v2);
+        } else {
+            // Edge Line
+            ColourToolItem.setLastUsedColour(LDConfig.getColour16());
+            addLine(v1, v2);
+        }
+    }
+
     private void addLineQuadEdger2(GData4 g4, List<AccurateEdge> presentEdges, Edger2Settings es, SortedMap<Vertex, Vertex> snap) {
-
         Vertex[] verts = quads.get(g4);
+        addLineQuadEdger2Variant(verts, g4, presentEdges, es, snap);
 
+        verts = new Vertex[] {verts[1], verts[2], verts[3], verts[0]};
+        addLineQuadEdger2Variant(verts, g4, presentEdges, es, snap);
+    }
+
+    private void addLineQuadEdger2Variant(Vertex[] verts, GData4 g4, List<AccurateEdge> presentEdges, Edger2Settings es, SortedMap<Vertex, Vertex> snap) {
         Vertex v1 = verts[0];
         Vertex v2 = verts[2];
 
