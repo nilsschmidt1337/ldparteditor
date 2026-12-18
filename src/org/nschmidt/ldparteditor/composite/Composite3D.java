@@ -97,6 +97,7 @@ import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
 import org.nschmidt.ldparteditor.helper.composite3d.ViewIdleManager;
 import org.nschmidt.ldparteditor.helper.math.HashBiMap;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeSortedMap;
 import org.nschmidt.ldparteditor.i18n.I18n;
 import org.nschmidt.ldparteditor.logger.NLogger;
@@ -1537,7 +1538,7 @@ public class Composite3D extends ScalableComposite {
     public void setViewport(Matrix4f matrix) {
         GData.CACHE_viewByProjection.clear();
         viewportMatrix.load(matrix);
-        viewportMatrixInv = (Matrix4f) matrix.invert();
+        viewportMatrixInv = MatrixOperations.invert(matrix);
     }
 
     /**

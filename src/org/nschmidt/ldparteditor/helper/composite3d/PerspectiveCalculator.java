@@ -30,6 +30,7 @@ import org.nschmidt.ldparteditor.composite.ScalableComposite;
 import org.nschmidt.ldparteditor.data.Matrix;
 import org.nschmidt.ldparteditor.enumtype.Perspective;
 import org.nschmidt.ldparteditor.enumtype.View;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.Rational;
 import org.nschmidt.ldparteditor.helper.math.RationalMatrix;
 import org.nschmidt.ldparteditor.helper.math.Vector3d;
@@ -257,7 +258,7 @@ public class PerspectiveCalculator {
         Vector4f yAxis4fViewportGenerator = new Vector4f(0, 1.0f, 0, 1.0f);
         Vector4f zAxis4fViewportGenerator = new Vector4f(0, 0, 1.0f, 1.0f);
         Matrix4f viewportRotation = c3d.getRotation();
-        Matrix4f vrInverse = Matrix4f.invert(viewportRotation, null);
+        Matrix4f vrInverse = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(vrInverse, xAxis4fViewportGenerator, xAxis4fViewportGenerator);
         Matrix4f.transform(vrInverse, yAxis4fViewportGenerator, yAxis4fViewportGenerator);
         Matrix4f.transform(vrInverse, zAxis4fViewportGenerator, zAxis4fViewportGenerator);

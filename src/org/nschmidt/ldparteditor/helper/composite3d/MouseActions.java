@@ -375,7 +375,7 @@ public class MouseActions {
                             - Math.atan2(cSize.y / 2f - event.y, cSize.x / 2f - event.x));
                 }
                 Vector4f xAxis4fRotation = new Vector4f(0f, 0f, 1.0f, 1.0f);
-                Matrix4f ovrInverse = Matrix4f.invert(oldViewportRotation, null);
+                Matrix4f ovrInverse = MatrixOperations.invertCopy(oldViewportRotation, null);
                 Matrix4f.transform(ovrInverse, xAxis4fRotation, xAxis4fRotation);
                 Vector3f xAxis3fRotation = new Vector3f(xAxis4fRotation.x, xAxis4fRotation.y, xAxis4fRotation.z);
                 Matrix4f.rotate(snap(rx, manipulatorSnap), xAxis3fRotation, oldViewportRotation, viewportRotation);
@@ -389,7 +389,7 @@ public class MouseActions {
                 }
                 Vector4f xAxis4fRotation = new Vector4f(1.0f, 0f, 0f, 1.0f);
                 Vector4f yAxis4fRotation = new Vector4f(0f, 1.0f, 0f, 1.0f);
-                Matrix4f ovrInverse = Matrix4f.invert(oldViewportRotation, null);
+                Matrix4f ovrInverse = MatrixOperations.invertCopy(oldViewportRotation, null);
                 Matrix4f.transform(ovrInverse, xAxis4fRotation, xAxis4fRotation);
                 Matrix4f.transform(ovrInverse, yAxis4fRotation, yAxis4fRotation);
                 Vector3f xAxis3fRotation = new Vector3f(xAxis4fRotation.x, xAxis4fRotation.y, xAxis4fRotation.z);
@@ -758,7 +758,7 @@ public class MouseActions {
             PerspectiveCalculator perspective) {
         Vector4f xAxis4fTranslation = new Vector4f(dx, 0, 0, 1.0f);
         Vector4f yAxis4fTranslation = new Vector4f(0, dy, 0, 1.0f);
-        Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+        Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(ovrInverse2, xAxis4fTranslation, xAxis4fTranslation);
         Matrix4f.transform(ovrInverse2, yAxis4fTranslation, yAxis4fTranslation);
         Vector3f xAxis3 = new Vector3f(xAxis4fTranslation.x, xAxis4fTranslation.y, xAxis4fTranslation.z);

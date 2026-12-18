@@ -23,6 +23,7 @@ import org.lwjgl.util.vector.Matrix4f;
 import org.lwjgl.util.vector.Vector3f;
 import org.lwjgl.util.vector.Vector4f;
 import org.nschmidt.ldparteditor.enumtype.LDConfig;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.opengl.GL33Helper;
 import org.nschmidt.ldparteditor.opengl.GLShader;
 import org.nschmidt.ldparteditor.opengl.OpenGLRenderer;
@@ -81,7 +82,7 @@ enum GL33TexmapRenderer {
                         rotation.m30 = 0f;
                         rotation.m31 = 0f;
                         rotation.m32 = 0f;
-                        rotation.invert();
+                        MatrixOperations.invert(rotation);
                         rotation.transpose();
                         matrixMap.put(gd3.parent, rotation);
                         loc = rotation;
@@ -226,7 +227,7 @@ enum GL33TexmapRenderer {
                         rotation.m30 = 0f;
                         rotation.m31 = 0f;
                         rotation.m32 = 0f;
-                        rotation.invert();
+                        MatrixOperations.invert(rotation);
                         rotation.transpose();
                         matrixMap.put(gd4.parent, rotation);
                         loc = rotation;

@@ -22,6 +22,7 @@ import org.lwjgl.util.vector.Vector3f;
 import org.lwjgl.util.vector.Vector4f;
 import org.nschmidt.ldparteditor.composite.Composite3D;
 import org.nschmidt.ldparteditor.data.Matrix;
+import org.nschmidt.ldparteditor.enumtype.View;
 
 public enum MatrixOperations {
     INSTANCE;
@@ -143,5 +144,30 @@ public enum MatrixOperations {
                 new BigDecimal(c3d.getManipulator().getYaxis().z));
         c3d.getManipulator().setAccurateZaxis(new BigDecimal(c3d.getManipulator().getZaxis().x), new BigDecimal(c3d.getManipulator().getZaxis().y),
                 new BigDecimal(c3d.getManipulator().getZaxis().z));
+    }
+
+    // Defensive MatrixOperations.invert replaces matrix4f.invert (instance method)
+    public static Matrix4f invert(Matrix4f m) {
+        Matrix4f result = (Matrix4f) m.invert();
+        if (result == null) {
+            Matrix4f.load(View.ID, m);
+            return m;
+        }
+
+        return result;
+    }
+
+    // Defensive MatrixOperations.invertCopy replaces Matrix4f.invert
+    public static Matrix4f invertCopy(Matrix4f src, Matrix4f dst) {
+        Matrix4f result = Matrix4f.invert(src, dst);
+        if (result == null) {
+            if (dst != null) {
+                Matrix4f.load(View.ID, dst);
+            }
+
+            return Matrix4f.setIdentity(new Matrix4f());
+        }
+
+        return result;
     }
 }

@@ -40,6 +40,7 @@ import org.lwjgl.util.vector.Vector3f;
 import org.lwjgl.util.vector.Vector4f;
 import org.nschmidt.ldparteditor.enumtype.View;
 import org.nschmidt.ldparteditor.helper.FileHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.opengl.GLShader;
 import org.nschmidt.ldparteditor.opengl.OpenGLRenderer;
@@ -282,7 +283,7 @@ public class GTexture {
             localToWorld.m00 = bx.x;
             localToWorld.m10 = bx.y;
             localToWorld.m20 = bx.z;
-            localToWorld.invert();
+            MatrixOperations.invert(localToWorld);
             Matrix4f.transform(localToWorld, posT, posT);
             final Vector3f d = new Vector3f(posT.x, posT.y, posT.z);
             if (d.lengthSquared() > 0f) {

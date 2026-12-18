@@ -56,6 +56,7 @@ import org.nschmidt.ldparteditor.helper.composite3d.MouseActions;
 import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
 import org.nschmidt.ldparteditor.helper.composite3d.RectifierSettings;
 import org.nschmidt.ldparteditor.helper.composite3d.SelectorSettings;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.i18n.I18n;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.opengl.OpenGLRenderer;
@@ -1706,7 +1707,7 @@ public class KeyStateManager {
         Matrix4f.load(c3d.getTranslation(), oldViewportTranslation);
         Vector4f xAxis4fTranslation = new Vector4f(dx, 0, 0, 1.0f);
         Vector4f yAxis4fTranslation = new Vector4f(0, dy, 0, 1.0f);
-        Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+        Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(ovrInverse2, xAxis4fTranslation, xAxis4fTranslation);
         Matrix4f.transform(ovrInverse2, yAxis4fTranslation, yAxis4fTranslation);
         Vector3f xAxis3 = new Vector3f(xAxis4fTranslation.x, xAxis4fTranslation.y, xAxis4fTranslation.z);

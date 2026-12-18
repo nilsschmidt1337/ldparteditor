@@ -87,9 +87,13 @@ public class RationalMatrix {
         Rational c1 = m[2][0].multiply(m[3][2]).subtract(m[3][0].multiply(m[2][2]));
         Rational c0 = m[2][0].multiply(m[3][1]).subtract(m[3][0].multiply(m[2][1]));
 
-        // TODO Should check for 0 determinant
+        // Check for 0 determinant
+        Rational det = s0.multiply(c5).subtract(s1.multiply(c4)).add(s2.multiply(c3)).add(s3.multiply(c2)).subtract(s4.multiply(c1)).add(s5.multiply(c0));
+        if (det.isZero()) {
+            return new RationalMatrix(Matrix4f.setIdentity(new Matrix4f()));
+        }
 
-        Rational invdet = Rational.ONE.divide(s0.multiply(c5).subtract(s1.multiply(c4)).add(s2.multiply(c3)).add(s3.multiply(c2)).subtract(s4.multiply(c1)).add(s5.multiply(c0)));
+        Rational invdet = Rational.ONE.divide(det);
 
         mn[0][0] = m[1][1].multiply(c5).subtract(m[1][2].multiply(c4)).add(m[1][3].multiply(c3)).multiply(invdet);
         mn[0][1] = m[0][1].negate().multiply(c5).add(m[0][2].multiply(c4)).subtract(m[0][3].multiply(c3)).multiply(invdet);

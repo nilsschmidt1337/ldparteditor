@@ -44,6 +44,7 @@ import org.nschmidt.ldparteditor.enumtype.LDConfig;
 import org.nschmidt.ldparteditor.enumtype.View;
 import org.nschmidt.ldparteditor.helper.LDPartEditorException;
 import org.nschmidt.ldparteditor.helper.StudLogo;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeHashMap;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.opengl.GLMatrixStack;
@@ -1520,7 +1521,7 @@ public class GL33ModelRendererLDrawStandard {
                 rotation.m30 = 0f;
                 rotation.m31 = 0f;
                 rotation.m32 = 0f;
-                rotation.invert();
+                MatrixOperations.invert(rotation);
                 rotation.transpose();
                 matrixMap.put(gd1, rotation);
                 stack.push(backup);

@@ -129,6 +129,7 @@ import org.nschmidt.ldparteditor.helper.composite3d.TreeData;
 import org.nschmidt.ldparteditor.helper.composite3d.ViewIdleManager;
 import org.nschmidt.ldparteditor.helper.compositetext.ProjectActions;
 import org.nschmidt.ldparteditor.helper.compositetext.SubfileCompiler;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.Vector3d;
 import org.nschmidt.ldparteditor.i18n.I18n;
 import org.nschmidt.ldparteditor.logger.NLogger;
@@ -1626,7 +1627,7 @@ public class Editor3DWindow extends Editor3DDesign {
             Matrix4f.rotate((float) (png.angleA.doubleValue() / 180.0 * Math.PI), new Vector3f(0f, 1f, 0f), rotMatrixD, rotMatrixD);
 
             rotMatrixD = rotMatrixD.scale(new Vector3f(-1f, 1f, -1f));
-            rotMatrixD.invert();
+            MatrixOperations.invert(rotMatrixD);
 
 
             c3d.getRotation().load(rotMatrixD);

@@ -86,6 +86,7 @@ import org.nschmidt.ldparteditor.enumtype.View;
 import org.nschmidt.ldparteditor.helper.Cocoa;
 import org.nschmidt.ldparteditor.helper.LDPartEditorException;
 import org.nschmidt.ldparteditor.helper.composite3d.MouseActions;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.i18n.I18n;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.opengl.OpenGLRendererPrimitives;
@@ -289,7 +290,7 @@ public class CompositePrimitive extends Composite {
                 ry = (oldMousePosition.y - event.y) / rotationWidth * (float) Math.PI;
                 Vector4f xAxis4fRotation = new Vector4f(1.0f, 0, 0, 1.0f);
                 Vector4f yAxis4fRotation = new Vector4f(0, 1.0f, 0, 1.0f);
-                Matrix4f ovrInverse = Matrix4f.invert(oldViewportRotation, null);
+                Matrix4f ovrInverse = MatrixOperations.invertCopy(oldViewportRotation, null);
                 Matrix4f.transform(ovrInverse, xAxis4fRotation, xAxis4fRotation);
                 Matrix4f.transform(ovrInverse, yAxis4fRotation, yAxis4fRotation);
                 Vector3f xAxis3fRotation = new Vector3f(xAxis4fRotation.x, xAxis4fRotation.y, xAxis4fRotation.z);
@@ -480,14 +481,14 @@ public class CompositePrimitive extends Composite {
      */
     public void setViewport(Matrix4f matrix) {
         viewportMatrix.load(matrix);
-        viewportMatrixInv = (Matrix4f) matrix.invert();
+        viewportMatrixInv = MatrixOperations.invert(matrix);
     }
 
     public void setViewport2(Matrix4f[] m) {
         viewportMatrix.load(m[0]);
         viewportTranslation.setIdentity(); // .load(m[1]); // Don't load the translation (issue #566)
         viewportRotation.load(m[2]);
-        viewportMatrixInv = (Matrix4f) m[0].invert();
+        viewportMatrixInv = MatrixOperations.invert(m[0]);
     }
 
     public Matrix4f[] getViewport2() {

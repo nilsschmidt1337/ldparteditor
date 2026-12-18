@@ -45,6 +45,7 @@ import org.nschmidt.ldparteditor.enumtype.WorkingMode;
 import org.nschmidt.ldparteditor.helper.Manipulator;
 import org.nschmidt.ldparteditor.helper.composite3d.GuiStatusManager;
 import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeSortedMap;
 import org.nschmidt.ldparteditor.opengl.OpenGLRenderer;
 import org.nschmidt.ldparteditor.shell.editor3d.toolitem.AddToolItem;
@@ -866,7 +867,7 @@ public final class VertexManager extends VM99Clipboard {
         float dy = 0;
 
         Vector4f zAxis4f = new Vector4f(0, 0, -1f, 1f);
-        Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+        Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
         Vector4f rayDirection = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
         rayDirection.w = 1f;

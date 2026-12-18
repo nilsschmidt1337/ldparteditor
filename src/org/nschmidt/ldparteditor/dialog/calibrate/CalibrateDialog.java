@@ -33,6 +33,7 @@ import org.nschmidt.ldparteditor.data.VertexManager;
 import org.nschmidt.ldparteditor.enumtype.Threshold;
 import org.nschmidt.ldparteditor.enumtype.View;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.Vector3d;
 import org.nschmidt.ldparteditor.i18n.I18n;
 import org.nschmidt.ldparteditor.logger.NLogger;
@@ -209,7 +210,7 @@ public class CalibrateDialog extends CalibrateDesign {
         Matrix4f.rotate((float) (angleB / 180.0 * Math.PI), new Vector3f(1f, 0f, 0f), imageBasis, imageBasis);
         Matrix4f.rotate((float) (angleA / 180.0 * Math.PI), new Vector3f(0f, 1f, 0f), imageBasis, imageBasis);
 
-        imageBasis = Matrix4f.invert(imageBasis, null);
+        imageBasis = MatrixOperations.invertCopy(imageBasis, null);
 
         final Vector4f realImageOffset = (Vector4f) new Vector4f(imageMatrix.m30, imageMatrix.m31, imageMatrix.m32, 1000f).scale(.001f);
         final Vector4f pivotToImageCenter = Vector4f.sub(pivot, realImageOffset, null);

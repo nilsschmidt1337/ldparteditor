@@ -68,6 +68,7 @@ import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
 import org.nschmidt.ldparteditor.helper.compositetext.Inliner;
 import org.nschmidt.ldparteditor.helper.math.HashBiMap;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.PowerRay;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeHashMap;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeSortedMap;
@@ -1144,7 +1145,7 @@ public final class GDataCSG extends GData {
         PerspectiveCalculator perspective = c3d.getPerspectiveCalculator();
         Matrix4f viewportRotation = c3d.getRotation();
         Vector4f zAxis4f = new Vector4f(0, 0, -1f, 1f);
-        Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+        Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
         Vector4f rayDirection = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
         rayDirection.w = 1f;

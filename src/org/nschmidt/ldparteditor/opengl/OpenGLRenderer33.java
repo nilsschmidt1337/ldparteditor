@@ -56,6 +56,7 @@ import org.nschmidt.ldparteditor.helper.ArrowBlunt;
 import org.nschmidt.ldparteditor.helper.Circle;
 import org.nschmidt.ldparteditor.helper.Manipulator;
 import org.nschmidt.ldparteditor.helper.Square;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.project.Project;
 import org.nschmidt.ldparteditor.shell.editor3d.Editor3DWindow;
@@ -244,7 +245,7 @@ public class OpenGLRenderer33 extends OpenGLRenderer {
             viewportRotation.store(rotBuf);
             rotBuf.flip();
             Matrix4f.load(viewportRotation, rotationInv4f);
-            rotationInv4f.invert();
+            MatrixOperations.invert(rotationInv4f);
             Matrix4f.mul(viewportRotation, viewportTransform, viewportTransform);
             Matrix4f viewportTranslation = c3d.getTranslation();
             Matrix4f.mul(viewportTransform, viewportTranslation, viewportTransform);
@@ -316,7 +317,7 @@ public class OpenGLRenderer33 extends OpenGLRenderer {
 
                 Vector4f yAxis4fRotation = new Vector4f(0f, 1.0f, 0f, 1f);
                 Vector4f xAxis4fTranslation = new Vector4f(0f, 0f, 0f, 1f);
-                Matrix4f ovrInverse = Matrix4f.invert(viewportRotation, null);
+                Matrix4f ovrInverse = MatrixOperations.invertCopy(viewportRotation, null);
                 Matrix4f.transform(ovrInverse, yAxis4fRotation, yAxis4fRotation);
                 Matrix4f.transform(ovrInverse, xAxis4fTranslation, xAxis4fTranslation);
                 Vector3f yAxis3fRotation = new Vector3f(yAxis4fRotation.x, yAxis4fRotation.y, yAxis4fRotation.z);
@@ -1044,7 +1045,7 @@ public class OpenGLRenderer33 extends OpenGLRenderer {
                 dy = 100f / viewportPixelPerLDU;
                 Vector4f xAxis4fTranslation = new Vector4f(dx, 0, 0, 1.0f);
                 Vector4f yAxis4fTranslation = new Vector4f(0, dy, 0, 1.0f);
-                Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+                Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
                 Matrix4f.transform(ovrInverse2, xAxis4fTranslation, xAxis4fTranslation);
                 Matrix4f.transform(ovrInverse2, yAxis4fTranslation, yAxis4fTranslation);
                 Vector4f width = new Vector4f(xAxis4fTranslation.x / 2f, xAxis4fTranslation.y / 2f, xAxis4fTranslation.z / 2f, 1f);
@@ -1083,7 +1084,7 @@ public class OpenGLRenderer33 extends OpenGLRenderer {
                 dy = (c3d.getMousePosition().y - c3d.getOldMousePosition().y) / viewportPixelPerLDU;
                 Vector4f xAxis4fTranslation = new Vector4f(dx, 0, 0, 1.0f);
                 Vector4f yAxis4fTranslation = new Vector4f(0, dy, 0, 1.0f);
-                Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+                Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
                 Matrix4f.transform(ovrInverse2, xAxis4fTranslation, xAxis4fTranslation);
                 Matrix4f.transform(ovrInverse2, yAxis4fTranslation, yAxis4fTranslation);
                 Vector4f width = new Vector4f(xAxis4fTranslation.x, xAxis4fTranslation.y, xAxis4fTranslation.z, 1f);
@@ -1520,7 +1521,7 @@ public class OpenGLRenderer33 extends OpenGLRenderer {
                             final Vector4f manipulatorYAxis = new Vector4f(0f, length, 0f, 1f);
                             final Vector4f manipulatorZAxis = new Vector4f(0f, 0f, length, 1f);
 
-                            final Matrix4f rot = Matrix4f.invert(manipulator.getAccurateRotation().getMatrix4f(), new Matrix4f());
+                            final Matrix4f rot = MatrixOperations.invertCopy(manipulator.getAccurateRotation().getMatrix4f(), new Matrix4f());
                             Matrix4f.transform(rot, manipulatorXAxis, manipulatorXAxis);
                             Matrix4f.transform(rot, manipulatorYAxis, manipulatorYAxis);
                             Matrix4f.transform(rot, manipulatorZAxis, manipulatorZAxis);

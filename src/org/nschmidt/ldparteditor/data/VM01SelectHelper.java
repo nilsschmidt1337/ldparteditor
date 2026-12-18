@@ -47,6 +47,7 @@ import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
 import org.nschmidt.ldparteditor.helper.composite3d.SelectorSettings;
 import org.nschmidt.ldparteditor.helper.math.HashBiMap;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.PowerRay;
 import org.nschmidt.ldparteditor.helper.math.ThreadsafeSortedMap;
 import org.nschmidt.ldparteditor.helper.math.Vector3d;
@@ -92,7 +93,7 @@ class VM01SelectHelper extends VM01Select {
         if (needRayTest) {
 
             Vector4f zAxis4f = new Vector4f(0, 0, c3d.hasNegDeterminant() ^ c3d.isWarpedSelection() ? -1f : 1f, 1f);
-            Matrix4f ovrInverse2 = Matrix4f.invert(c3d.getRotation(), null);
+            Matrix4f ovrInverse2 = MatrixOperations.invertCopy(c3d.getRotation(), null);
             Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
             selectionDepth = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
             selectionDepth.w = 1f;
@@ -510,7 +511,7 @@ class VM01SelectHelper extends VM01Select {
         if (needRayTest) {
 
             Vector4f zAxis4f = new Vector4f(0, 0, c3d.hasNegDeterminant() ^ c3d.isWarpedSelection() ? -1f : 1f, 1f);
-            Matrix4f ovrInverse2 = Matrix4f.invert(c3d.getRotation(), null);
+            Matrix4f ovrInverse2 = MatrixOperations.invertCopy(c3d.getRotation(), null);
             Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
             selectionDepth = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
             selectionDepth.w = 1f;
@@ -960,7 +961,7 @@ class VM01SelectHelper extends VM01Select {
                 Vector4f selectionDepth;
 
                 Vector4f zAxis4f = new Vector4f(0, 0, 1f, 1f);
-                Matrix4f ovrInverse2 = Matrix4f.invert(c3d.getRotation(), null);
+                Matrix4f ovrInverse2 = MatrixOperations.invertCopy(c3d.getRotation(), null);
                 Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
                 selectionDepth = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
                 selectionDepth.w = 1f;
@@ -1194,7 +1195,7 @@ class VM01SelectHelper extends VM01Select {
                 Vector4f selectionDepth;
 
                 Vector4f zAxis4f = new Vector4f(0, 0, 1f, 1f);
-                Matrix4f ovrInverse2 = Matrix4f.invert(c3d.getRotation(), null);
+                Matrix4f ovrInverse2 = MatrixOperations.invertCopy(c3d.getRotation(), null);
                 Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
                 selectionDepth = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
                 selectionDepth.w = 1f;
@@ -1593,7 +1594,7 @@ class VM01SelectHelper extends VM01Select {
         PerspectiveCalculator perspective = c3d.getPerspectiveCalculator();
         Matrix4f viewportRotation = c3d.getRotation();
         Vector4f zAxis4f = new Vector4f(0, 0, -1f, 1f);
-        Matrix4f ovrInverse2 = Matrix4f.invert(viewportRotation, null);
+        Matrix4f ovrInverse2 = MatrixOperations.invertCopy(viewportRotation, null);
         Matrix4f.transform(ovrInverse2, zAxis4f, zAxis4f);
         Vector4f rayDirection = (Vector4f) new Vector4f(zAxis4f.x, zAxis4f.y, zAxis4f.z, 0f).normalise();
         rayDirection.w = 1f;

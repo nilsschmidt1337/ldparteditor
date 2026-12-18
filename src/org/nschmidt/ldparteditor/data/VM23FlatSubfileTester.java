@@ -24,6 +24,7 @@ import org.lwjgl.util.vector.Matrix4f;
 import org.lwjgl.util.vector.Vector4f;
 import org.nschmidt.ldparteditor.enumtype.Axis;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.i18n.I18n;
 
 class VM23FlatSubfileTester extends VM22TJunctionFixer {
@@ -36,7 +37,7 @@ class VM23FlatSubfileTester extends VM22TJunctionFixer {
 
         if (ref == null) return Axis.NONE;
 
-        Matrix4f tMatrix = (Matrix4f) ref.accurateLocalMatrix.getMatrix4f().invert();
+        Matrix4f tMatrix = MatrixOperations.invert(ref.accurateLocalMatrix.getMatrix4f());
 
         boolean plainOnX = true;
         boolean plainOnY = true;
@@ -77,7 +78,7 @@ class VM23FlatSubfileTester extends VM22TJunctionFixer {
     public List<ParsingResult> checkForFlatScaling(GData1 ref) {
         List<ParsingResult> result = new ArrayList<>();
 
-        Matrix4f tMatrix = (Matrix4f) ref.accurateLocalMatrix.getMatrix4f().invert();
+        Matrix4f tMatrix = MatrixOperations.invert(ref.accurateLocalMatrix.getMatrix4f());
 
         boolean plainOnX = true;
         boolean plainOnY = true;
@@ -114,7 +115,7 @@ class VM23FlatSubfileTester extends VM22TJunctionFixer {
         } else {
             final BigDecimal lengthX =  plainOnX ? MathHelper.sqrt(tMatrix2.m00.multiply(tMatrix2.m00).add(tMatrix2.m01.multiply(tMatrix2.m01)).add(tMatrix2.m02.multiply(tMatrix2.m02))).subtract(BigDecimal.ONE).abs() : null;
             final BigDecimal lengthZ =  plainOnZ ? MathHelper.sqrt(tMatrix2.m20.multiply(tMatrix2.m20).add(tMatrix2.m21.multiply(tMatrix2.m21)).add(tMatrix2.m22.multiply(tMatrix2.m22))).subtract(BigDecimal.ONE).abs() : null;
-            
+
             if (plainOnX && epsilon.compareTo(lengthX) < 0) {
                 result.add(new ParsingResult(I18n.VM_FLAT_SCALED_X, "[W02] " + I18n.DATPARSER_WARNING, ResultType.WARN)); //$NON-NLS-1$
             }
@@ -122,7 +123,7 @@ class VM23FlatSubfileTester extends VM22TJunctionFixer {
                 result.add(new ParsingResult(I18n.VM_FLAT_SCALED_Z, "[W04] " + I18n.DATPARSER_WARNING, ResultType.WARN)); //$NON-NLS-1$
             }
         }
-        
+
         final BigDecimal lengthY =  plainOnY ? MathHelper.sqrt(tMatrix2.m10.multiply(tMatrix2.m10).add(tMatrix2.m11.multiply(tMatrix2.m11)).add(tMatrix2.m12.multiply(tMatrix2.m12))).subtract(BigDecimal.ONE).abs() : null;
         if (plainOnY && epsilon.compareTo(lengthY) < 0) {
             result.add(new ParsingResult(I18n.VM_FLAT_SCALED_Y, "[W03] " + I18n.DATPARSER_WARNING, ResultType.WARN)); //$NON-NLS-1$

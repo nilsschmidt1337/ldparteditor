@@ -35,6 +35,7 @@ import org.nschmidt.ldparteditor.enumtype.View;
 import org.nschmidt.ldparteditor.enumtype.WorkingMode;
 import org.nschmidt.ldparteditor.helper.composite3d.PerspectiveCalculator;
 import org.nschmidt.ldparteditor.helper.math.MathHelper;
+import org.nschmidt.ldparteditor.helper.math.MatrixOperations;
 import org.nschmidt.ldparteditor.helper.math.Vector3d;
 import org.nschmidt.ldparteditor.logger.NLogger;
 import org.nschmidt.ldparteditor.shell.editor3d.Editor3DWindow;
@@ -281,7 +282,7 @@ public class Manipulator {
     }
 
     public FloatBuffer getTempTransformation() {
-        Matrix4f.invert(result, resultinv);
+        MatrixOperations.invertCopy(result, resultinv);
         result.store(matrix);
         matrix.position(0);
         return matrix;
@@ -1688,7 +1689,7 @@ public class Manipulator {
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
 
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
 
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
@@ -1795,7 +1796,7 @@ public class Manipulator {
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
 
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
 
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
@@ -1899,7 +1900,7 @@ public class Manipulator {
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
 
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
 
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
@@ -2471,7 +2472,7 @@ public class Manipulator {
             accurateTransformation = new Matrix(accurateXaxis[0], accurateXaxis[1], accurateXaxis[2], BigDecimal.ZERO, accurateYaxis[0], accurateYaxis[1], accurateYaxis[2], BigDecimal.ZERO,
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
             Matrix4f.setIdentity(transformation);
@@ -2545,7 +2546,7 @@ public class Manipulator {
             accurateTransformation = new Matrix(accurateXaxis[0], accurateXaxis[1], accurateXaxis[2], BigDecimal.ZERO, accurateYaxis[0], accurateYaxis[1], accurateYaxis[2], BigDecimal.ZERO,
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
             Matrix4f.setIdentity(transformation);
@@ -2619,7 +2620,7 @@ public class Manipulator {
             accurateTransformation = new Matrix(accurateXaxis[0], accurateXaxis[1], accurateXaxis[2], BigDecimal.ZERO, accurateYaxis[0], accurateYaxis[1], accurateYaxis[2], BigDecimal.ZERO,
                     accurateZaxis[0], accurateZaxis[1], accurateZaxis[2], BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ONE);
             accurateTransformation = accurateTransformation.invert();
-            transformation = Matrix4f.invert(transformation, null);
+            transformation = MatrixOperations.invertCopy(transformation, null);
             accurateScale = Matrix.mul(accurateTransformation, accurateScale);
             Matrix4f.mul(transformation, scale, scale);
             Matrix4f.setIdentity(transformation);
