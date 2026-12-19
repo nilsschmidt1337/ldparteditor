@@ -1,3 +1,9 @@
+### 19 Dec 2026
+With the release of 1.9.06 the following critical issues are fixed:
+1. Edger2 generated no condline on a special mirrored pair of near coplanar quads. 
+2. 3D view crash during shifting vertices with the SHIFT key and mouse
+
+
 ### 20 Nov 2026
 With the release of 1.9.05 the following critical issue is fixed:
 1. CVE-2026-114938 (called “Java4Shell”) - a security vulnerability which allows memory corruption or potential code execution on CPUs with AVX512 when parsing "0 !DATA" meta commands
