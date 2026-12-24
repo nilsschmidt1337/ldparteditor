@@ -276,6 +276,8 @@ public class UserSettingState implements Serializable {
 
     private int autosaveIntervalInMinutes = 0;
 
+    private boolean singleClickHintWarningErrorHighlight = false;
+
     public UserSettingState() {
         this.getUserPalette().add(new GColour(0, 0.02f, 0.075f, 0.114f, 1f));
 
@@ -1591,5 +1593,13 @@ public class UserSettingState implements Serializable {
 
     public void setAutosaveIntervalInMinutes(int autosaveIntervalInMinutes) {
         this.autosaveIntervalInMinutes = autosaveIntervalInMinutes;
+    }
+
+    public boolean isSingleClickHintWarningErrorHighlight() {
+        return singleClickHintWarningErrorHighlight;
+    }
+
+    public void setSingleClickHintWarningErrorHighlight(boolean singleClickHintWarningErrorHighlight) {
+        this.singleClickHintWarningErrorHighlight = singleClickHintWarningErrorHighlight;
     }
 }

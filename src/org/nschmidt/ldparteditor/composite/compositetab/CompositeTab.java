@@ -1823,27 +1823,13 @@ public class CompositeTab extends CompositeTabDesign {
             mntmQuickFixPtr[0].setEnabled(enabled);
             mntmQuickFixSamePtr[0].setEnabled(enabled);
             mntmCopyIssuesPtr[0].setEnabled(enabled);
-        });
-        treeProblemsPtr[0].addListener(SWT.MouseDoubleClick, _ -> {
-            final TreeItem[] selection = treeProblemsPtr[0].getSelection();
-            final TreeItem sel;
-            if (selection.length == 1 && (sel = selection[0]) != null) {
-                final Set<TreeItem> items = Set.of(sel);
-                Inspector.inspectTextIssues(compositeTextPtr[0], items, getState().getFileNameObj());
-
-                final Integer pos = (Integer) sel.getData();
-                if (pos != null) {
-                    compositeTextPtr[0].setSelection(Math.max(0, pos));
-                }
-                if (sel.getParentItem() == null) {
-                    sel.setVisible(!sel.isVisible());
-                    Display.getCurrent().asyncExec(treeProblemsPtr[0]::build);
-                    treeProblemsPtr[0].redraw();
-                    treeProblemsPtr[0].update();
-                    treeProblemsPtr[0].getTree().select(treeProblemsPtr[0].getMapInv().get(sel));
-                }
+            if (WorkbenchManager.getUserSettingState().isSingleClickHintWarningErrorHighlight()) {
+                selectHintWarningOrError();
             }
         });
+        treeProblemsPtr[0].addListener(SWT.MouseDoubleClick, _ ->
+            selectHintWarningOrError()
+        );
         treeProblemsPtr[0].addListener(SWT.KeyDown, e -> {
             if (Cocoa.checkCtrlOrCmdPressed(e.stateMask) && e.keyCode == 'c') {
                 copySelectedIssuesToClipboard();
@@ -2343,6 +2329,27 @@ public class CompositeTab extends CompositeTabDesign {
             }
 
             Editor3DWindow.getWindow().openDatFile(df, OpenInWhat.EDITOR_TEXT, tabState.window[0]);
+        }
+    }
+
+    private void selectHintWarningOrError() {
+        final TreeItem[] selection = treeProblemsPtr[0].getSelection();
+        final TreeItem sel;
+        if (selection.length == 1 && (sel = selection[0]) != null) {
+            final Set<TreeItem> items = Set.of(sel);
+            Inspector.inspectTextIssues(compositeTextPtr[0], items, getState().getFileNameObj());
+
+            final Integer pos = (Integer) sel.getData();
+            if (pos != null) {
+                compositeTextPtr[0].setSelection(Math.max(0, pos));
+            }
+            if (sel.getParentItem() == null) {
+                sel.setVisible(!sel.isVisible());
+                Display.getCurrent().asyncExec(treeProblemsPtr[0]::build);
+                treeProblemsPtr[0].redraw();
+                treeProblemsPtr[0].update();
+                treeProblemsPtr[0].getTree().select(treeProblemsPtr[0].getMapInv().get(sel));
+            }
         }
     }
 }

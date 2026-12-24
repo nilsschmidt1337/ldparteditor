@@ -1137,6 +1137,7 @@ public final class I18n {
     public static final String OPTIONS_REAL_NAME = OPTIONS.getString(getProperty());
     public static final String OPTIONS_SCALE_FACTOR = OPTIONS.getString(getProperty());
     public static final String OPTIONS_SHOW_AXIS_LABELS = OPTIONS.getString(getProperty());
+    public static final String OPTIONS_SINGLE_CLICK_HGHLGHT = OPTIONS.getString(getProperty());
     public static final String OPTIONS_TEXT_WINDOW_ARR = OPTIONS.getString(getProperty());
     public static final String OPTIONS_TEXT_WINDOW_LEFT = OPTIONS.getString(getProperty());
     public static final String OPTIONS_TEXT_WINDOW_RIGHT = OPTIONS.getString(getProperty());

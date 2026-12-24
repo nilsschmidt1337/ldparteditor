@@ -81,6 +81,7 @@ public class OptionsDialog extends OptionsDesign {
                 Colour.textColourB = Colour.textColourDefaultB;
             }
         });
+        widgetUtil(btnSingleClickHintWarningErrorHighlightPtr[0]).addSelectionListener(_ -> WorkbenchManager.getUserSettingState().setSingleClickHintWarningErrorHighlight(btnSingleClickHintWarningErrorHighlightPtr[0].getSelection()));
 
         widgetUtil(btnBrowseLdrawPathPtr[0]).addSelectionListener(_ -> {
             DirectoryDialog dlg = new DirectoryDialog(getShell());

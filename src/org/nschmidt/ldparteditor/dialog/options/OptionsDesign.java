@@ -93,6 +93,7 @@ class OptionsDesign extends ApplicationWindow {
     NButton[] btnCancelViaMousePtr = new NButton[1];
     NButton[] btnInvertInvertWheelZoomDirectionPtr = new NButton[1];
     NButton[] btnShowAxisLabelsPtr = new NButton[1];
+    NButton[] btnSingleClickHintWarningErrorHighlightPtr = new NButton[1];
     NButton[] btnOkPtr = new NButton[1];
 
     final Combo[] cmbTextWinArrPtr = new Combo[1];
@@ -244,6 +245,11 @@ class OptionsDesign extends ApplicationWindow {
                 this.btnShowAxisLabelsPtr[0] = btnShowAxisLabels;
                 btnShowAxisLabels.setText(I18n.OPTIONS_SHOW_AXIS_LABELS);
                 btnShowAxisLabels.setSelection(userSettings.isShowingAxisLabels());
+
+                NButton btnSingleClickHintWarningErrorHighlight = new NButton(cmpContainer, SWT.CHECK);
+                this.btnSingleClickHintWarningErrorHighlightPtr[0] = btnSingleClickHintWarningErrorHighlight;
+                btnSingleClickHintWarningErrorHighlight.setText(I18n.OPTIONS_SINGLE_CLICK_HGHLGHT);
+                btnSingleClickHintWarningErrorHighlight.setSelection(userSettings.isSingleClickHintWarningErrorHighlight());
 
                 {
                     Label lblSeparator = Theming.label(cmpContainer, SWT.SEPARATOR | SWT.HORIZONTAL);
