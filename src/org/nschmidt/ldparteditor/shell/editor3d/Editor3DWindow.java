@@ -33,6 +33,8 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.regex.Pattern;
 import java.util.regex.PatternSyntaxException;
@@ -2104,16 +2106,23 @@ public class Editor3DWindow extends Editor3DDesign {
                 public void run(final IProgressMonitor monitor) throws InvocationTargetException, InterruptedException {
                     monitor.beginTask(I18n.E3D_LOADING_LIBRARY, IProgressMonitor.UNKNOWN);
                     Display.getDefault().asyncExec(() -> {
-                        LibraryManager.readUnofficialParts(treeItemUnofficialPartsPtr[0]);
-                        LibraryManager.readUnofficialSubparts(treeItemUnofficialSubpartsPtr[0]);
-                        LibraryManager.readUnofficialPrimitives(treeItemUnofficialPrimitivesPtr[0]);
-                        LibraryManager.readUnofficialHiResPrimitives(treeItemUnofficialPrimitives48Ptr[0]);
-                        LibraryManager.readUnofficialLowResPrimitives(treeItemUnofficialPrimitives8Ptr[0]);
-                        LibraryManager.readOfficialParts(treeItemOfficialPartsPtr[0]);
-                        LibraryManager.readOfficialSubparts(treeItemOfficialSubpartsPtr[0]);
-                        LibraryManager.readOfficialPrimitives(treeItemOfficialPrimitivesPtr[0]);
-                        LibraryManager.readOfficialHiResPrimitives(treeItemOfficialPrimitives48Ptr[0]);
-                        LibraryManager.readOfficialLowResPrimitives(treeItemOfficialPrimitives8Ptr[0]);
+
+                        CompletableFuture<Void> fA = CompletableFuture.runAsync(() -> LibraryManager.readUnofficialParts(treeItemUnofficialPartsPtr[0]));
+                        CompletableFuture<Void> fB = CompletableFuture.runAsync(() -> LibraryManager.readUnofficialSubparts(treeItemUnofficialSubpartsPtr[0]));
+                        CompletableFuture<Void> fC = CompletableFuture.runAsync(() -> LibraryManager.readUnofficialPrimitives(treeItemUnofficialPrimitivesPtr[0]));
+                        CompletableFuture<Void> fD = CompletableFuture.runAsync(() -> LibraryManager.readUnofficialHiResPrimitives(treeItemUnofficialPrimitives48Ptr[0]));
+                        CompletableFuture<Void> fE = CompletableFuture.runAsync(() -> LibraryManager.readUnofficialLowResPrimitives(treeItemUnofficialPrimitives8Ptr[0]));
+                        CompletableFuture<Void> fF = CompletableFuture.runAsync(() -> LibraryManager.readOfficialParts(treeItemOfficialPartsPtr[0]));
+                        CompletableFuture<Void> fG = CompletableFuture.runAsync(() -> LibraryManager.readOfficialSubparts(treeItemOfficialSubpartsPtr[0]));
+                        CompletableFuture<Void> fH = CompletableFuture.runAsync(() -> LibraryManager.readOfficialPrimitives(treeItemOfficialPrimitivesPtr[0]));
+                        CompletableFuture<Void> fI = CompletableFuture.runAsync(() -> LibraryManager.readOfficialHiResPrimitives(treeItemOfficialPrimitives48Ptr[0]));
+                        CompletableFuture<Void> fJ = CompletableFuture.runAsync(() -> LibraryManager.readOfficialLowResPrimitives(treeItemOfficialPrimitives8Ptr[0]));
+
+                        try {
+                            CompletableFuture.allOf(fA, fB, fC, fD, fE, fF, fG, fH, fI, fJ).get();
+                        } catch (InterruptedException | ExecutionException e) {
+                            NLogger.error(Editor3DWindow.class, e);
+                        }
                     });
                 }
             });

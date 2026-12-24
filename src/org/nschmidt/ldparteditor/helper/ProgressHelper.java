@@ -56,12 +56,6 @@ public enum ProgressHelper {
         bar.setSelection((taskCount - taskList.size() + 1) * bar.getMaximum() / taskCount);
         label.setText(taskList.get(0));
         taskList.remove(0);
-        try {
-            Thread.sleep(40);
-        } catch (InterruptedException ie) {
-            Thread.currentThread().interrupt();
-            throw new LDPartEditorException(ie);
-        }
     }
 
     /**
@@ -71,12 +65,6 @@ public enum ProgressHelper {
         bar.setSelection(bar.getMaximum());
         label.setText(""); //$NON-NLS-1$
         resetQueue();
-        try {
-            Thread.sleep(500);
-        } catch (InterruptedException ie) {
-            Thread.currentThread().interrupt();
-            throw new LDPartEditorException(ie);
-        }
     }
 
     /**
@@ -86,5 +74,4 @@ public enum ProgressHelper {
         taskList.clear();
         taskCount = 0;
     }
-
 }
