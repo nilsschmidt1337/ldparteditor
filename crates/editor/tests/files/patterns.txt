@@ -1,0 +1,26 @@
+cyli
+Cyl
+^4-4
+edge$
+4-4|3-4
+[12]-4cyl
+stud.*open
+\d+-4
+(a|b)c
+x{2}
+Ring +[0-9]
+ring?2
+[^0-9]-
+\.dat - C
+\w+ 1\.0
+(unclosed
+[a
+con\d\b
+.
+\s2
+dis[cs]
+^$
+4-4edge.dat - Circle 1.0$
+(?i)CYL
+a+?b
+[A-Z]{2,3}

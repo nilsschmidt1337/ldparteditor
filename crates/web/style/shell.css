@@ -1,0 +1,249 @@
+/* The four places of the app and how they are divided. */
+.app {
+  font:
+    450 0.8125rem/1.25rem "Inter Variable",
+    Inter,
+    system-ui,
+    sans-serif;
+  letter-spacing: -0.006em;
+  color: var(--ink);
+  background: var(--bg);
+  height: 100dvh;
+  display: grid;
+  grid-template: 2.75rem minmax(0, 1fr) / var(--l) minmax(0, 1fr) var(--r);
+  grid-template-areas: "top top top" "left mid right";
+  padding: 0 0.5rem 0.5rem;
+  position: relative;
+  /* Unlike hidden, this can't be scrolled by a focus either. */
+  overflow: clip;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app.no-left {
+  grid-template-columns: 0 minmax(0, 1fr) var(--r);
+}
+
+.app.no-right {
+  grid-template-columns: var(--l) minmax(0, 1fr) 0;
+}
+
+.app.no-left.no-right {
+  grid-template-columns: 0 minmax(0, 1fr) 0;
+}
+
+.top {
+  grid-area: top;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.top > * {
+  flex: none;
+}
+
+/* They alone give way, and roll when they are too many. */
+.top > .open-parts {
+  flex: 0 1 auto;
+}
+
+.open-parts {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0 0.5rem;
+  min-width: 0;
+  overflow: auto hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  scroll-padding: 1.5rem;
+}
+
+.open-part {
+  flex: none;
+  max-width: 13.75rem;
+  height: 1.75rem;
+  padding-right: 0.25rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.open-part.on {
+  background: var(--fill2);
+}
+
+.open-part [role="tab"] {
+  min-width: 0;
+  height: 100%;
+  padding: 0 0.25rem 0 0.625rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4375rem;
+}
+
+.open-part [role="tab"] span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.open-part .icon-button {
+  width: 1.25rem;
+  height: 1.25rem;
+  opacity: 0;
+}
+
+.open-part:is(:hover, .on, :focus-within) .icon-button {
+  opacity: 1;
+}
+
+.stud {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--hold);
+}
+
+.search-button {
+  margin-left: auto;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.5rem;
+}
+
+.search-button span {
+  white-space: nowrap;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+  min-height: 0;
+}
+
+.left {
+  grid-area: left;
+  padding-right: 0.5rem;
+}
+
+.right {
+  grid-area: right;
+  padding-left: 0.5rem;
+}
+
+.panel {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+  padding: 0.25rem 0 0.5rem;
+  scrollbar-width: none;
+}
+
+.work {
+  /* The text, as large as somebody wants it, as long as there is something left of the views. */
+  --t: min(var(--share), 100% - var(--least));
+  position: relative;
+  grid-area: mid;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) var(--t);
+  min-width: 0;
+  min-height: 0;
+  background: var(--panel);
+  border-radius: 0.75rem;
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 1px 0.1875rem light-dark(#0000000a, #0000);
+  overflow: hidden;
+}
+
+.panel > h3:first-child,
+.panel > .heading:first-child h3 {
+  margin-top: 2px;
+}
+
+.divider {
+  position: absolute;
+  z-index: 2;
+  touch-action: none;
+  height: 16px;
+  cursor: row-resize;
+}
+
+.divider.upright {
+  width: 16px;
+  height: auto;
+  cursor: col-resize;
+}
+
+.divider svg {
+  position: absolute;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.divider path {
+  fill: var(--panel);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.divider.upright path {
+  fill: none;
+  stroke: none;
+}
+
+.divider rect {
+  fill: var(--soft);
+}
+
+.divider.hot rect {
+  fill: var(--ink);
+}
+
+.places {
+  display: none;
+}
+
+.app.text-beside .work {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr) var(--t);
+}
+
+.app.text-beside .text {
+  border-top: 0;
+  border-left: 1px solid var(--line);
+}
+
+.app.text-first .work {
+  grid-template-columns: var(--t) minmax(0, 1fr);
+}
+
+.app.text-first .text {
+  order: -1;
+  border-left: 0;
+  border-right: 1px solid var(--line);
+}
+
+.app.no-views .work {
+  grid-template-rows: 3.25rem minmax(0, 1fr);
+}
+
+.app.no-text .work {
+  grid-template-rows: minmax(0, 1fr) 2.3125rem;
+}
+
+.views-closed {
+  display: grid;
+  place-items: center;
+}
+
+.views-closed .apply {
+  width: auto;
+  padding: 0 1rem;
+}

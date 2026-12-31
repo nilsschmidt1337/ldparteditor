@@ -1,0 +1,151 @@
+/* Small windows, and people who want less motion. */
+@media (max-width: 62.5em) {
+  .app {
+    --l: 12.5rem;
+    --r: 14.25rem;
+  }
+  .dock .optional,
+  .view-tools .optional {
+    display: none;
+  }
+  .dock button {
+    padding: 0 0.4375rem;
+  }
+}
+
+/* Without room beside the tools of the hand, what is told stands above them, and higher if they take two rows. */
+@container views (max-width: 56.25rem) {
+  .status {
+    bottom: 3.75rem;
+    max-width: calc(100% - 2rem);
+  }
+  .guide {
+    bottom: 5.125rem;
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+@container views (max-width: 21.875rem) {
+  .status {
+    bottom: 5.875rem;
+  }
+  .guide {
+    bottom: 7.25rem;
+  }
+}
+
+/* Where the window is narrow or low there is only room for one place beside the views. */
+@media (max-width: 40em), (max-width: 62.5em) and (max-height: 30em) {
+  .app {
+    --top: 2.75rem;
+    --beside: 16.375rem;
+    grid-template: var(--top) minmax(0, 1fr) var(--beside) 2.75rem / minmax(0, 1fr) !important;
+    grid-template-areas: "top" "mid" "side" "nav" !important;
+    padding: 0 0.375rem;
+  }
+  .app.shows-views {
+    --beside: 0;
+  }
+  .app .side {
+    grid-area: side;
+    padding: 0;
+  }
+  .app:not(.shows-left) .left,
+  .app:is(.shows-left, .shows-views) .right {
+    display: none;
+  }
+  .search-button span,
+  .search-button kbd,
+  .open-part:not(.on),
+  .divider,
+  .top .optional {
+    display: none;
+  }
+  .work,
+  .app.no-text .work {
+    grid-template-rows: minmax(0, 1fr) 0 !important;
+  }
+  .app .work {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .app.shows-text .work {
+    grid-template-rows: 0 minmax(0, 1fr) !important;
+  }
+  .app .text {
+    order: 0 !important;
+  }
+  .modes {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .places {
+    grid-area: nav;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .places button {
+    height: 2.125rem;
+    border-radius: 0.5625rem;
+    color: var(--soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .places button.on {
+    color: var(--ink);
+    background: var(--fill2);
+  }
+  .dock button {
+    min-width: 1.8125rem;
+    padding: 0 0.3125rem;
+  }
+  .dock .separator {
+    margin: 0 1px;
+  }
+  .dock {
+    bottom: 0.5rem;
+    gap: 0;
+  }
+  .status {
+    bottom: 3.375rem;
+    left: 0.75rem;
+  }
+}
+
+/* In a low window it is beside them. */
+@media (max-width: 62.5em) and (max-height: 30em) {
+  .app {
+    --top: 2.25rem;
+    grid-template: var(--top) minmax(0, 1fr) 2.5rem / minmax(0, 1fr) var(--beside) !important;
+    grid-template-areas: "top top" "mid side" "nav nav" !important;
+  }
+  .app .side {
+    padding-left: 0.375rem;
+  }
+}
+
+/* And where it is both, it takes their place. */
+@media (max-width: 40em) and (max-height: 30em) {
+  .app {
+    --beside: 0;
+  }
+  .app .side {
+    grid-area: mid;
+  }
+  .app:not(.shows-views, .shows-text) .work,
+  .app.shows-text .side {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

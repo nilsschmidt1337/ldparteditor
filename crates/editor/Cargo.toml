@@ -1,0 +1,31 @@
+[package]
+name = "editor"
+description = "The part editor without a screen."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+decimal.workspace = true
+futures-util.workspace = true
+ldraw.workspace = true
+mesh.workspace = true
+painter.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+smart-default.workspace = true
+store.workspace = true
+thiserror.workspace = true
+tools.workspace = true
+tracing.workspace = true
+viewport.workspace = true
+
+[dev-dependencies]
+miniz_oxide.workspace = true
+serde_json.workspace = true
+oracle.workspace = true
+pollster.workspace = true

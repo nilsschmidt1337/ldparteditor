@@ -1,0 +1,1894 @@
+# name of the result	file (samples of the original, or library/…)	tool	settings
+61071s04.flatten	61071s04.dat	flatten
+61071s04.problems	61071s04.dat	problems
+align-and-distribute.flatten	align-and-distribute.txt	flatten
+align-and-distribute.problems	align-and-distribute.txt	problems
+bg_image.flatten	bg_image.txt	flatten
+bg_image.problems	bg_image.txt	problems
+ccw.flatten	ccw.dat	flatten
+ccw.problems	ccw.dat	problems
+complex_csg.flatten	complex_csg.txt	flatten
+complex_csg.problems	complex_csg.txt	problems
+csg_mesh_csg_extrude.flatten	csg_mesh_csg_extrude.txt	flatten
+csg_mesh_csg_extrude.problems	csg_mesh_csg_extrude.txt	problems
+cw.flatten	cw.dat	flatten
+cw.problems	cw.dat	problems
+data_metacommand.flatten	data_metacommand.txt	flatten
+data_metacommand.problems	data_metacommand.txt	problems
+dithered_colours.flatten	dithered_colours.txt	flatten
+dithered_colours.problems	dithered_colours.txt	problems
+duplicate.flatten	duplicate.txt	flatten
+duplicate.problems	duplicate.txt	problems
+edges.flatten	edges.txt	flatten
+edges.problems	edges.txt	problems
+empty_subfiles.flatten	empty_subfiles.txt	flatten
+empty_subfiles.problems	empty_subfiles.txt	problems
+flipper.flatten	flipper.txt	flatten
+flipper.problems	flipper.txt	problems
+fulltest.flatten	fulltest.txt	flatten
+fulltest.problems	fulltest.txt	problems
+heatmap.flatten	heatmap.txt	flatten
+heatmap.problems	heatmap.txt	problems
+intersector.flatten	intersector.txt	flatten
+intersector.problems	intersector.txt	problems
+isecalc.flatten	isecalc.txt	flatten
+isecalc.problems	isecalc.txt	problems
+lines2pattern.flatten	lines2pattern.txt	flatten
+lines2pattern.problems	lines2pattern.txt	problems
+materials.flatten	materials.txt	flatten
+materials.problems	materials.txt	problems
+meshreduce.flatten	meshreduce.txt	flatten
+meshreduce.problems	meshreduce.txt	problems
+mirror.flatten	mirror.txt	flatten
+mirror.problems	mirror.txt	problems
+moveToManipulator.flatten	moveToManipulator.txt	flatten
+moveToManipulator.problems	moveToManipulator.txt	problems
+nocertify.flatten	nocertify.dat	flatten
+nocertify.problems	nocertify.dat	problems
+non-existent-files.flatten	non-existent-files.txt	flatten
+non-existent-files.problems	non-existent-files.txt	problems
+order_independent_transparency.flatten	order_independent_transparency.txt	flatten
+order_independent_transparency.problems	order_independent_transparency.txt	problems
+pathtruder1.flatten	pathtruder1.txt	flatten
+pathtruder1.problems	pathtruder1.txt	problems
+pathtruder2.flatten	pathtruder2.txt	flatten
+pathtruder2.problems	pathtruder2.txt	problems
+pathtruder3.flatten	pathtruder3.txt	flatten
+pathtruder3.problems	pathtruder3.txt	problems
+pathtruder4.flatten	pathtruder4.txt	flatten
+pathtruder4.problems	pathtruder4.txt	problems
+primitive_substitution.flatten	primitive_substitution.txt	flatten
+primitive_substitution.problems	primitive_substitution.txt	problems
+rectifierAndUnrectifier.flatten	rectifierAndUnrectifier.txt	flatten
+rectifierAndUnrectifier.problems	rectifierAndUnrectifier.txt	problems
+rectifierSameEdges.flatten	rectifierSameEdges.txt	flatten
+rectifierSameEdges.problems	rectifierSameEdges.txt	problems
+slicerpro2.flatten	slicerpro2.txt	flatten
+slicerpro2.problems	slicerpro2.txt	problems
+slicerpro.flatten	slicerpro.txt	flatten
+slicerpro.problems	slicerpro.txt	problems
+stud-grid.flatten	stud-grid.txt	flatten
+stud-grid.problems	stud-grid.txt	problems
+subdivision.flatten	subdivision.txt	flatten
+subdivision.problems	subdivision.txt	problems
+subfilecompile.flatten	subfilecompile.txt	flatten
+subfilecompile.problems	subfilecompile.txt	problems
+surface_intersection.flatten	surface_intersection.txt	flatten
+surface_intersection.problems	surface_intersection.txt	problems
+symsplitter.flatten	symsplitter.txt	flatten
+symsplitter.problems	symsplitter.txt	problems
+texmap_complete.flatten	texmap_complete.txt	flatten
+texmap_complete.problems	texmap_complete.txt	problems
+texmap_example.flatten	texmap_example.txt	flatten
+texmap_example.problems	texmap_example.txt	problems
+tjunctionfinder.flatten	tjunctionfinder.txt	flatten
+tjunctionfinder.problems	tjunctionfinder.txt	problems
+winding.flatten	winding.txt	flatten
+winding.problems	winding.txt	problems
+xAxisTranslationBy5.flatten	xAxisTranslationBy5.txt	flatten
+xAxisTranslationBy5.problems	xAxisTranslationBy5.txt	problems
+3001.flatten	library/parts/3001.dat	flatten
+3001.problems	library/parts/3001.dat	problems
+3024.flatten	library/parts/3024.dat	flatten
+3024.problems	library/parts/3024.dat	problems
+6015425b.flatten	library/parts/6015425b.dat	flatten
+6015425b.problems	library/parts/6015425b.dat	problems
+6362614a.flatten	library/parts/6362614a.dat	flatten
+6362614a.problems	library/parts/6362614a.dat	problems
+4510086c.flatten	library/parts/4510086c.dat	flatten
+4510086c.problems	library/parts/4510086c.dat	problems
+3626bp01.flatten	library/parts/3626bp01.dat	flatten
+3626bp01.problems	library/parts/3626bp01.dat	problems
+3001s01.flatten	library/parts/s/3001s01.dat	flatten
+3001s01.problems	library/parts/s/3001s01.dat	problems
+973p1b.flatten	library/parts/973p1b.dat	flatten
+973p1b.problems	library/parts/973p1b.dat	problems
+32062.flatten	library/parts/32062.dat	flatten
+32062.problems	library/parts/32062.dat	problems
+2654a.flatten	library/parts/2654a.dat	flatten
+2654a.problems	library/parts/2654a.dat	problems
+u9411-f1.flatten	library/parts/u9411-f1.dat	flatten
+u9411-f1.problems	library/parts/u9411-f1.dat	problems
+u9328ap02.flatten	library/parts/u9328ap02.dat	flatten
+u9328ap02.problems	library/parts/u9328ap02.dat	problems
+stug-4x4.flatten	library/p/stug-4x4.dat	flatten
+stug-4x4.problems	library/p/stug-4x4.dat	problems
+ccw.edger2	ccw.dat	edger2
+cw.edger2	cw.dat	edger2
+nocertify.edger2	nocertify.dat	edger2
+fulltest.edger2	fulltest.txt	edger2
+mirror.edger2	mirror.txt	edger2
+rectifierAndUnrectifier.edger2	rectifierAndUnrectifier.txt	edger2
+slicerpro.edger2	slicerpro.txt	edger2
+slicerpro2.edger2	slicerpro2.txt	edger2
+subdivision.edger2	subdivision.txt	edger2
+surface_intersection.edger2	surface_intersection.txt	edger2
+symsplitter.edger2	symsplitter.txt	edger2
+tjunctionfinder.edger2	tjunctionfinder.txt	edger2
+meshreduce.edger2	meshreduce.txt	edger2
+intersector.edger2	intersector.txt	edger2
+heatmap.edger2	heatmap.txt	edger2
+3001.edger2	library/parts/3001.dat	edger2
+3024.edger2	library/parts/3024.dat	edger2
+3001s01.edger2	library/parts/s/3001s01.dat	edger2
+973p1b.edger2	library/parts/973p1b.dat	edger2
+32062.edger2	library/parts/32062.dat	edger2
+u9411-f1.edger2	library/parts/u9411-f1.dat	edger2
+u9328ap02.edger2	library/parts/u9328ap02.dat	edger2
+mirror.edger2-open	mirror.txt	edger2	af=5	ac=40	ae=80	unmatchedMode=0	condlineOnQuads=true
+mirror.edger2-own	mirror.txt	edger2	equalDistance=0.1	scope=1	unmatchedMode=2	condlineOnQuads=true
+slicerpro2.edger2-open	slicerpro2.txt	edger2	af=5	ac=40	ae=80	unmatchedMode=0	condlineOnQuads=true
+slicerpro2.edger2-own	slicerpro2.txt	edger2	equalDistance=0.1	scope=1	unmatchedMode=2	condlineOnQuads=true
+32062.edger2-open	library/parts/32062.dat	edger2	af=5	ac=40	ae=80	unmatchedMode=0	condlineOnQuads=true
+32062.edger2-own	library/parts/32062.dat	edger2	equalDistance=0.1	scope=1	unmatchedMode=2	condlineOnQuads=true
+u9411-f1.edger2-open	library/parts/u9411-f1.dat	edger2	af=5	ac=40	ae=80	unmatchedMode=0	condlineOnQuads=true
+u9411-f1.edger2-own	library/parts/u9411-f1.dat	edger2	equalDistance=0.1	scope=1	unmatchedMode=2	condlineOnQuads=true
+axle.select-all	library/parts/32062.dat	select-all	select=none	result=selection
+axle-kinds.select-all	library/parts/32062.dat	select-all	lines=false	hide=20,96,102,114	select=none	result=selection
+axle.select-shown	library/parts/32062.dat	select-shown	hide=20,96,102,114	select=none	result=selection
+axle-kinds.select-shown	library/parts/32062.dat	select-shown	hide=20,96,102,114	vertices=false	quads=false	select=none	result=selection
+axle.select-inverse	library/parts/32062.dat	select-inverse	hide=20,96,102,114	select=20,30	result=selection
+head.select-all	library/parts/3626bp01.dat	select-all	select=none	result=selection
+head-kinds.select-all	library/parts/3626bp01.dat	select-all	lines=false	hide=32,42	select=none	result=selection
+head.select-shown	library/parts/3626bp01.dat	select-shown	hide=32,42	select=none	result=selection
+head-kinds.select-shown	library/parts/3626bp01.dat	select-shown	hide=32,42	vertices=false	quads=false	select=none	result=selection
+head.select-inverse	library/parts/3626bp01.dat	select-inverse	hide=32,42	select=32,30	result=selection
+full.select-all	fulltest.txt	select-all	select=none	result=selection
+full-kinds.select-all	fulltest.txt	select-all	lines=false	hide=28,40,41	select=none	result=selection
+full.select-shown	fulltest.txt	select-shown	hide=28,40,41	select=none	result=selection
+full-kinds.select-shown	fulltest.txt	select-shown	hide=28,40,41	vertices=false	quads=false	select=none	result=selection
+full.select-inverse	fulltest.txt	select-inverse	hide=28,40,41	select=28,30	result=selection
+axle-points.select-shown	library/parts/32062.dat	select-shown	hide=20,96	triangles=false	condlines=false	select=none	result=selection
+axle-inside.select-inverse	library/parts/32062.dat	select-inverse	select=20#0,20#3,114	points=11 3.58 -2	result=selection
+empty.select-all	empty_subfiles.txt	select-all	select=none	result=selection
+empty.select-isolated	empty_subfiles.txt	select-isolated	select=none	result=selection
+axle.select-none	library/parts/32062.dat	select-none	select=20,114	result=selection
+full.select-isolated	fulltest.txt	select-isolated	select=none	result=selection
+full.select-colours	fulltest.txt	select-colours	select=40,49	result=selection
+full-kinds.select-colours	fulltest.txt	select-colours	select=40,49	quads=false	result=selection
+head.select-colours	library/parts/3626bp01.dat	select-colours	select=42	result=selection
+head-kinds.select-colours	library/parts/3626bp01.dat	select-colours	select=42	quads=false	result=selection
+axle.select-colours	library/parts/32062.dat	select-colours	select=20	result=selection
+axle-kinds.select-colours	library/parts/32062.dat	select-colours	select=20	quads=false	result=selection
+full-file.select-colours	fulltest.txt	select-colours	select=68	result=selection
+full-file-kinds.select-colours	fulltest.txt	select-colours	select=68	quads=false	result=selection
+full.select-shown-colours	fulltest.txt	select-shown-colours	select=40,49	hide=59	result=selection
+none.select-colours	library/parts/32062.dat	select-colours	select=none	result=selection
+full-colour-alike.select-grown	fulltest.txt	select-grown	scope=0	select=40,28	colour=true	result=selection
+full-type-alike.select-grown	fulltest.txt	select-grown	scope=0	select=40	type=true	result=selection
+full-both-alike.select-grown	fulltest.txt	select-grown	scope=0	select=40,28	colour=true	type=true	points=10 10 46.3	result=selection
+full-hidden-alike.select-grown	fulltest.txt	select-grown	scope=0	hide=40,41,49	select=40	hidden=true	result=selection
+axle-own-alike.select-grown	library/parts/32062.dat	select-grown	scope=0	select=114	type=true	noSubfiles=true	result=selection
+axle-whole-alike.select-grown	library/parts/32062.dat	select-grown	scope=0	select=20#2	type=true	wholeSubfiles=true	result=selection
+full-turned-alike.select-grown	fulltest.txt	select-grown	scope=0	select=40	orientation=true	angle=10	result=selection
+full-turned-wide-alike.select-grown	fulltest.txt	select-grown	scope=0	select=40	orientation=true	angle=120	noSubfiles=true	result=selection
+sub-turned-alike.select-grown	subdivision.txt	select-grown	scope=0	select=150	orientation=true	angle=5	result=selection
+full-connected.select-grown	fulltest.txt	select-grown	scope=1	select=40	result=selection
+axle-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	result=selection
+axle-line-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=96	result=selection
+axle-condline-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=102	result=selection
+axle-file-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=20	result=selection
+axle-shape-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=20#3	result=selection
+axle-edges-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	edgeAdjacency=true	result=selection
+axle-condline-edges-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=102	edgeAdjacency=true	result=selection
+axle-colour-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	colour=true	result=selection
+axle-type-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	type=true	result=selection
+axle-type-points-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	type=true	points=11 2 -2	result=selection
+axle-own-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	noSubfiles=true	result=selection
+axle-whole-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	wholeSubfiles=true	edgeAdjacency=true	result=selection
+axle-hidden-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	hide=114,96,102,20	hidden=true	result=selection
+axle-shown-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	hide=96,102,20,120	result=selection
+axle-kinds-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	lines=false	quads=false	result=selection
+axle-stop-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114	edgeStop=true	result=selection
+axle-stop-more-connected.select-grown	library/parts/32062.dat	select-grown	scope=1	select=114,96,20	edgeStop=true	edgeAdjacency=true	result=selection
+sub-stop-connected.select-grown	subdivision.txt	select-grown	scope=1	select=150	edgeStop=true	result=selection
+sub-connected.select-grown	subdivision.txt	select-grown	scope=1	select=40	result=selection
+sub-edges-connected.select-grown	subdivision.txt	select-grown	scope=1	select=40	edgeAdjacency=true	vertices=false	result=selection
+head-near-connected.select-grown	library/parts/3626bp01.dat	select-grown	scope=1	select=42	distance=true	equalDistance=0.5	result=selection
+head-near-edges-connected.select-grown	library/parts/3626bp01.dat	select-grown	scope=1	select=42	distance=true	equalDistance=0.01	edgeAdjacency=true	result=selection
+nocertify-turned-connected.select-grown	nocertify.dat	select-grown	scope=1	select=30	orientation=true	angle=10	result=selection
+full-touching.select-grown	fulltest.txt	select-grown	scope=2	select=40	result=selection
+axle-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	result=selection
+axle-line-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=96	result=selection
+axle-condline-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=102	result=selection
+axle-file-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=20	result=selection
+axle-shape-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=20#3	result=selection
+axle-edges-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	edgeAdjacency=true	result=selection
+axle-condline-edges-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=102	edgeAdjacency=true	result=selection
+axle-colour-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	colour=true	result=selection
+axle-type-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	type=true	result=selection
+axle-type-points-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	type=true	points=11 2 -2	result=selection
+axle-own-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	noSubfiles=true	result=selection
+axle-whole-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	wholeSubfiles=true	edgeAdjacency=true	result=selection
+axle-hidden-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	hide=114,96,102,20	hidden=true	result=selection
+axle-shown-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	hide=96,102,20,120	result=selection
+axle-kinds-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	lines=false	quads=false	result=selection
+axle-stop-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114	edgeStop=true	result=selection
+axle-stop-more-touching.select-grown	library/parts/32062.dat	select-grown	scope=2	select=114,96,20	edgeStop=true	edgeAdjacency=true	result=selection
+sub-stop-touching.select-grown	subdivision.txt	select-grown	scope=2	select=150	edgeStop=true	result=selection
+sub-touching.select-grown	subdivision.txt	select-grown	scope=2	select=40	result=selection
+sub-edges-touching.select-grown	subdivision.txt	select-grown	scope=2	select=40	edgeAdjacency=true	vertices=false	result=selection
+head-near-touching.select-grown	library/parts/3626bp01.dat	select-grown	scope=2	select=42	distance=true	equalDistance=0.5	result=selection
+head-near-edges-touching.select-grown	library/parts/3626bp01.dat	select-grown	scope=2	select=42	distance=true	equalDistance=0.01	edgeAdjacency=true	result=selection
+sub-turned-stop-touching.select-grown	subdivision.txt	select-grown	scope=2	select=150	orientation=true	angle=20	edgeStop=true	result=selection
+nocertify-turned-touching.select-grown	nocertify.dat	select-grown	scope=2	select=30	orientation=true	angle=10	result=selection
+full.select-point	fulltest.txt	select-point	x=10	y=10.0	z=46.3	select=none	result=selection
+none.select-point	fulltest.txt	select-point	x=10	y=10.001	z=46.3	select=none	result=selection
+added.select-point	fulltest.txt	select-point	x=10	y=10	z=46.3	select=28	points=-10 10 46.3	result=selection
+axle.select-hidden	library/parts/32062.dat	select-hidden	select=20,96	hide=30	result=selection
+axle.select-showed	library/parts/32062.dat	select-showed	select=20	hide=20,96,30	result=selection
+axle.select-showed-all	library/parts/32062.dat	select-showed-all	hide=20,96	select=none	result=selection
+full.select-hidden	fulltest.txt	select-hidden	select=28,40,68	hide=30	result=selection
+full.select-showed	fulltest.txt	select-showed	select=28	hide=28,40,68,30	result=selection
+full.select-showed-all	fulltest.txt	select-showed-all	hide=28,40,68	select=none	result=selection
+axle-inside.select-hidden	library/parts/32062.dat	select-hidden	select=20#1,20#2	result=selection
+sub-turned1-connected.select-grown	subdivision.txt	select-grown	scope=1	select=150	orientation=true	angle=1	result=selection
+cap-turned1-connected.select-grown	subdivision.txt	select-grown	scope=1	select=52	orientation=true	angle=1	result=selection
+flip-turned1-connected.select-grown	flipper.txt	select-grown	scope=1	select=13	orientation=true	angle=1	result=selection
+sub-turned-back-connected.select-grown	subdivision.txt	select-grown	scope=1	select=150	orientation=true	angle=-1	result=selection
+cap-turned-back-connected.select-grown	subdivision.txt	select-grown	scope=1	select=52	orientation=true	angle=-1	result=selection
+flip-turned-back-connected.select-grown	flipper.txt	select-grown	scope=1	select=13	orientation=true	angle=-1	result=selection
+flip-turned179-connected.select-grown	flipper.txt	select-grown	scope=1	select=13	orientation=true	angle=179	result=selection
+mesh-turned-stop-connected.select-grown	meshreduce.txt	select-grown	scope=1	select=13	orientation=true	angle=1	edgeStop=true	result=selection
+cap-turned-stop-connected.select-grown	subdivision.txt	select-grown	scope=1	select=52	orientation=true	angle=1	edgeStop=true	result=selection
+mesh-turned-stop-touching.select-grown	meshreduce.txt	select-grown	scope=2	select=13	orientation=true	angle=1	edgeStop=true	result=selection
+cap-turned-stop-touching.select-grown	subdivision.txt	select-grown	scope=2	select=52	orientation=true	angle=1	edgeStop=true	result=selection
+cw.by.translate	cw.dat	translate	x=1.25	y=-.5	z=1000.05
+cw.turned.rotate	cw.dat	rotate	z=30	axes=Z
+cw.quarter.rotate	cw.dat	rotate	y=-90	axes=Y	px=10	pz=2
+cw.up.scale	cw.dat	scale	x=2	y=3	z=1.5
+cw.mirrored.scale	cw.dat	scale	x=-1	px=4
+cw.xz.swap	cw.dat	swap	pair=XZ
+cw.short.round	cw.dat	round	coordinates=1	matrices=2
+fulltest.by.translate	fulltest.txt	translate	x=1.25	y=-.5	z=1000.05	select=27-93
+fulltest.turned.rotate	fulltest.txt	rotate	z=30	axes=Z	select=27-93
+fulltest.quarter.rotate	fulltest.txt	rotate	y=-90	axes=Y	px=10	pz=2	select=27-93
+fulltest.up.scale	fulltest.txt	scale	x=2	y=3	z=1.5	select=27-93
+fulltest.mirrored.scale	fulltest.txt	scale	x=-1	px=4	select=27-93
+fulltest.xz.swap	fulltest.txt	swap	pair=XZ	select=27-93
+fulltest.short.round	fulltest.txt	round	coordinates=1	matrices=2	select=27-93
+3001.by.translate	library/parts/3001.dat	translate	x=1.25	y=-.5	z=1000.05
+3001.turned.rotate	library/parts/3001.dat	rotate	z=30	axes=Z
+3001.quarter.rotate	library/parts/3001.dat	rotate	y=-90	axes=Y	px=10	pz=2
+3001.up.scale	library/parts/3001.dat	scale	x=2	y=3	z=1.5
+3001.mirrored.scale	library/parts/3001.dat	scale	x=-1	px=4
+3001.xz.swap	library/parts/3001.dat	swap	pair=XZ
+3001.short.round	library/parts/3001.dat	round	coordinates=1	matrices=2
+surface.by.translate	surface_intersection.txt	translate	x=1.25	y=-.5	z=1000.05
+surface.turned.rotate	surface_intersection.txt	rotate	z=30	axes=Z
+surface.quarter.rotate	surface_intersection.txt	rotate	y=-90	axes=Y	px=10	pz=2
+surface.up.scale	surface_intersection.txt	scale	x=2	y=3	z=1.5
+surface.mirrored.scale	surface_intersection.txt	scale	x=-1	px=4
+surface.xz.swap	surface_intersection.txt	swap	pair=XZ
+surface.short.round	surface_intersection.txt	round	coordinates=1	matrices=2
+cw.tiny.translate	cw.dat	translate	x=.0007
+cw.local.translate	cw.dat	translate	x=2	y=1	local=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+cw.local.rotate	cw.dat	rotate	x=33.3	axes=X	local=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	px=1.5	pz=-2
+cw.local.scale	cw.dat	scale	x=.5	z=0	local=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	px=1.5	pz=-2
+cw.local.swap	cw.dat	swap	pair=YZ	local=true	handle=1 2 3 0 1 0 -1 0 0 0 0 1
+cw.thrice.rotate	cw.dat	rotate	y=40	axes=Y	times=3
+cw.five.round	cw.dat	round	coordinates=5	matrices=5
+fulltest.five.round	fulltest.txt	round	coordinates=5	matrices=5
+3001.five.round	library/parts/3001.dat	round	coordinates=5	matrices=5
+cw.x-only.round	cw.dat	round	coordinates=0	axes=X
+cw.copies.translate	cw.dat	translate	y=24	copy=true	times=3
+cw.copy.swap	cw.dat	swap	pair=XY	copy=true
+cw.few.translate	cw.dat	translate	y=24	select=20,21,30	x=1
+cw.few-with-neighbours.translate	cw.dat	translate	y=24	select=20,21,30	x=1	adjacent=true
+cw.few-with-neighbours.round	cw.dat	round	coordinates=1	select=20,21,30	adjacent=true
+cw.few.set	cw.dat	set	y=24	axes=Y	select=20,21,30
+cw.few-with-neighbours.set	cw.dat	set	y=24	axes=Y	select=20,21,30	adjacent=true
+cw.few-selected.translate	cw.dat	translate	y=24	select=20,21,30	x=1	result=selection
+fulltest.copies.translate	fulltest.txt	translate	y=24	copy=true	times=3	select=27-93
+fulltest.copy.swap	fulltest.txt	swap	pair=XY	copy=true	select=27-93
+fulltest.few.translate	fulltest.txt	translate	y=24	select=20,21,30	x=1
+fulltest.few-with-neighbours.translate	fulltest.txt	translate	y=24	select=20,21,30	x=1	adjacent=true
+fulltest.few-with-neighbours.round	fulltest.txt	round	coordinates=1	select=20,21,30	adjacent=true
+fulltest.few.set	fulltest.txt	set	y=24	axes=Y	select=20,21,30
+fulltest.few-with-neighbours.set	fulltest.txt	set	y=24	axes=Y	select=20,21,30	adjacent=true
+fulltest.few-selected.translate	fulltest.txt	translate	y=24	select=20,21,30	x=1	result=selection
+rects.up.scale	library/parts/s/3001s01.dat	scale	x=2	y=3	z=1.5
+3001.copies.rotate	library/parts/3001.dat	rotate	y=30	axes=Y	copy=true	times=3
+cw.winding	cw.dat	winding
+fulltest.winding	fulltest.txt	winding	select=27-93
+surface.winding	surface_intersection.txt	winding
+s01.winding	library/parts/s/3001s01.dat	winding
+winding.winding	winding.txt	winding
+mirror.winding	mirror.txt	winding
+6015425b.winding	library/parts/6015425b.dat	winding
+cw.colour	cw.dat	colour	code=4
+cw.main.colour	cw.dat	colour	code=16
+fulltest.colour	fulltest.txt	colour	code=4	select=27-93
+fulltest.main.colour	fulltest.txt	colour	code=16	select=27-93
+surface.colour	surface_intersection.txt	colour	code=4
+surface.main.colour	surface_intersection.txt	colour	code=16
+winding.colour	winding.txt	colour	code=4
+winding.main.colour	winding.txt	colour	code=16
+mirror.colour	mirror.txt	colour	code=4
+mirror.main.colour	mirror.txt	colour	code=16
+cw.free.colour	cw.dat	colour	code=-1
+cw.few.colour	cw.dat	colour	code=24	select=20,21,30-32
+loop.along.ytruder	lines2pattern.txt	ytruder	mode=1	distance=4	select=5-16,22-27
+loop.mirrored.ytruder	lines2pattern.txt	ytruder	mode=2	distance=100	axis=0	select=5-16,22-27
+loop.plane.ytruder	lines2pattern.txt	ytruder	mode=3	distance=100	axis=2	select=5-16,22-27
+loop.outward.ytruder	lines2pattern.txt	ytruder	mode=4	distance=3	select=5-16,22-27
+chains2.along.ytruder	pathtruder2.txt	ytruder	mode=1	distance=4	select=6-19,22-37,39,41-55
+chains2.mirrored.ytruder	pathtruder2.txt	ytruder	mode=2	distance=100	axis=0	select=6-19,22-37,39,41-55
+chains2.plane.ytruder	pathtruder2.txt	ytruder	mode=3	distance=100	axis=2	select=6-19,22-37,39,41-55
+chains2.outward.ytruder	pathtruder2.txt	ytruder	mode=4	distance=3	select=6-19,22-37,39,41-55
+chains2.round.ytruder	pathtruder2.txt	ytruder	mode=1	distance=4	axis=2	condlineAngleThreshold=89	select=6-19,22-37,39,41-55
+chains3.along.ytruder	pathtruder3.txt	ytruder	mode=1	distance=4	select=4-15,17-28,32-37,42-47
+chains3.mirrored.ytruder	pathtruder3.txt	ytruder	mode=2	distance=100	axis=0	select=4-15,17-28,32-37,42-47
+chains3.plane.ytruder	pathtruder3.txt	ytruder	mode=3	distance=100	axis=2	select=4-15,17-28,32-37,42-47
+chains3.outward.ytruder	pathtruder3.txt	ytruder	mode=4	distance=3	select=4-15,17-28,32-37,42-47
+chains3.round.ytruder	pathtruder3.txt	ytruder	mode=1	distance=4	axis=2	condlineAngleThreshold=89	select=4-15,17-28,32-37,42-47
+chains4.along.ytruder	pathtruder4.txt	ytruder	mode=1	distance=4	select=7-8,10-26
+chains4.mirrored.ytruder	pathtruder4.txt	ytruder	mode=2	distance=100	axis=0	select=7-8,10-26
+chains4.plane.ytruder	pathtruder4.txt	ytruder	mode=3	distance=100	axis=2	select=7-8,10-26
+chains4.outward.ytruder	pathtruder4.txt	ytruder	mode=4	distance=3	select=7-8,10-26
+chains4.round.ytruder	pathtruder4.txt	ytruder	mode=1	distance=4	axis=2	condlineAngleThreshold=89	select=7-8,10-26
+pattern.along.ytruder	lines2pattern.txt	ytruder	mode=1	distance=4	select=5-7,10,16,22-27,30-66
+pattern.mirrored.ytruder	lines2pattern.txt	ytruder	mode=2	distance=100	axis=0	select=5-7,10,16,22-27,30-66
+pattern.plane.ytruder	lines2pattern.txt	ytruder	mode=3	distance=100	axis=2	select=5-7,10,16,22-27,30-66
+pattern.outward.ytruder	lines2pattern.txt	ytruder	mode=4	distance=3	select=5-7,10,16,22-27,30-66
+pattern.round.ytruder	lines2pattern.txt	ytruder	mode=1	distance=4	axis=2	condlineAngleThreshold=89	select=5-7,10,16,22-27,30-66
+subdivision.along.ytruder	subdivision.txt	ytruder	mode=1	distance=4	select=20-51,761-767,770-799,803-808,811-858,1000,1009,1014,1018,1072,1076,1131
+subdivision.mirrored.ytruder	subdivision.txt	ytruder	mode=2	distance=100	axis=0	select=20-51,761-767,770-799,803-808,811-858,1000,1009,1014,1018,1072,1076,1131
+subdivision.plane.ytruder	subdivision.txt	ytruder	mode=3	distance=100	axis=2	select=20-51,761-767,770-799,803-808,811-858,1000,1009,1014,1018,1072,1076,1131
+subdivision.round.ytruder	subdivision.txt	ytruder	mode=1	distance=4	axis=2	condlineAngleThreshold=89	select=20-51,761-767,770-799,803-808,811-858,1000,1009,1014,1018,1072,1076,1131
+align.X_MIN.align	align-and-distribute.txt	align	what=align	side=X_MIN
+align.X_MIN.distribute	align-and-distribute.txt	align	what=distribute	side=X_MIN
+align.X_AVG.align	align-and-distribute.txt	align	what=align	side=X_AVG
+align.X_AVG.distribute	align-and-distribute.txt	align	what=distribute	side=X_AVG
+align.X_MAX.align	align-and-distribute.txt	align	what=align	side=X_MAX
+align.X_MAX.distribute	align-and-distribute.txt	align	what=distribute	side=X_MAX
+align.X.equally	align-and-distribute.txt	align	what=equally	side=X
+align.Y_MIN.align	align-and-distribute.txt	align	what=align	side=Y_MIN
+align.Y_MIN.distribute	align-and-distribute.txt	align	what=distribute	side=Y_MIN
+align.Y_AVG.align	align-and-distribute.txt	align	what=align	side=Y_AVG
+align.Y_AVG.distribute	align-and-distribute.txt	align	what=distribute	side=Y_AVG
+align.Y_MAX.align	align-and-distribute.txt	align	what=align	side=Y_MAX
+align.Y_MAX.distribute	align-and-distribute.txt	align	what=distribute	side=Y_MAX
+align.Y.equally	align-and-distribute.txt	align	what=equally	side=Y
+align.Z_MIN.align	align-and-distribute.txt	align	what=align	side=Z_MIN
+align.Z_MIN.distribute	align-and-distribute.txt	align	what=distribute	side=Z_MIN
+align.Z_AVG.align	align-and-distribute.txt	align	what=align	side=Z_AVG
+align.Z_AVG.distribute	align-and-distribute.txt	align	what=distribute	side=Z_AVG
+align.Z_MAX.align	align-and-distribute.txt	align	what=align	side=Z_MAX
+align.Z_MAX.distribute	align-and-distribute.txt	align	what=distribute	side=Z_MAX
+align.Z.equally	align-and-distribute.txt	align	what=equally	side=Z
+align.together.align	align-and-distribute.txt	align	what=align	side=X_MIN	adjacent=true
+align.together.distribute	align-and-distribute.txt	align	what=distribute	side=Z_AVG	adjacent=true	select=13,14,16,17,27,43,44
+align.together.equally	align-and-distribute.txt	align	what=equally	side=X	adjacent=true	select=13,14,16,17,27,43,44
+slant.xy.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	y=0 0 0 1 3 0	select=13-18,23-29
+slant.adjacent.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	y=0 0 0 1 3 0	select=13-18,23-29	adjacent=true
+slant.xy.corner.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	y=0 0 0 1 3 0	centre=false	reset=false	select=13-18,23-29
+slant.xy.files.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	y=0 0 0 1 3 0	reset=false	select=19-27
+slant.xy.straight.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	y=0 0 0 1 3 0	select=19-22,27
+slant.xz.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	z=4 0 1 5 1 6	select=13-18,23-29
+slant.xz.corner.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	z=4 0 1 5 1 6	centre=false	reset=false	select=13-18,23-29
+slant.xz.files.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	z=4 0 1 5 1 6	reset=false	select=19-27
+slant.xz.straight.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	z=4 0 1 5 1 6	select=19-22,27
+slant.yz.slant	align-and-distribute.txt	slant	y=0 0 0 1 3 0	z=1 3 0 1 5 6	select=13-18,23-29
+slant.yz.corner.slant	align-and-distribute.txt	slant	y=0 0 0 1 3 0	z=1 3 0 1 5 6	centre=false	reset=false	select=13-18,23-29
+slant.yz.files.slant	library/parts/32062.dat	slant	y=0 0 0 1 3 0	z=1 3 0 1 5 6	reset=false	select=19-27
+slant.yz.straight.slant	library/parts/32062.dat	slant	y=0 0 0 1 3 0	z=1 3 0 1 5 6	select=19-22,27
+slant.xyz.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	y=4 0 1 5 3 0	z=4 0 1 5 1 6	select=13-18,23-29
+slant.xyz.corner.slant	align-and-distribute.txt	slant	x=0 0 0 4 0 1	y=4 0 1 5 3 0	z=4 0 1 5 1 6	centre=false	reset=false	select=13-18,23-29
+slant.xyz.files.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	y=4 0 1 5 3 0	z=4 0 1 5 1 6	reset=false	select=19-27
+slant.xyz.straight.slant	library/parts/32062.dat	slant	x=0 0 0 4 0 1	y=4 0 1 5 3 0	z=4 0 1 5 1 6	select=19-22,27
+mirror.decolour	mirror.txt	decolour
+subfilecompile.decolour	subfilecompile.txt	decolour
+align.decolour	align-and-distribute.txt	decolour
+mirror.edger2-full	mirror.txt	edger2	extendedRange=true
+3001.edger2-full	library/parts/3001.dat	edger2	extendedRange=true
+mirror.edger2-selection	mirror.txt	edger2	scope=2	unmatchedMode=0	condlineOnQuads=true	select=12-40
+slicerpro2.edger2-selection	slicerpro2.txt	edger2	scope=2	unmatchedMode=0	condlineOnQuads=true	select=8-60
+subdivision.edger2-selection	subdivision.txt	edger2	scope=2	unmatchedMode=0	condlineOnQuads=true	select=20-400
+32062.edger2-selection	library/parts/32062.dat	edger2	scope=2	unmatchedMode=0	condlineOnQuads=true	select=162-169,171-178,180-187,189-196
+cw.edger2-full	cw.dat	edger2	extendedRange=true	ac=30	ae=100
+nocertify.edger2-full	nocertify.dat	edger2	extendedRange=true	ac=30	ae=100
+subdivision.edger2-full	subdivision.txt	edger2	extendedRange=true	ac=30	ae=100
+slicerpro.edger2-full	slicerpro.txt	edger2	extendedRange=true	ac=30	ae=100
+cw.point.round	cw.dat	round	coordinates=1	select=none	points=.692925 -.225 -.287025	adjacent=true
+# Tools that improve what is there.
+mirror.rectifier	mirror.txt	rectifier
+rectifierAndUnrectifier.rectifier	rectifierAndUnrectifier.txt	rectifier
+rectifierSameEdges.rectifier	rectifierSameEdges.txt	rectifier
+subdivision.rectifier	subdivision.txt	rectifier
+tjunctionfinder.rectifier	tjunctionfinder.txt	rectifier
+meshreduce.rectifier	meshreduce.txt	rectifier
+slicerpro.rectifier	slicerpro.txt	rectifier
+slicerpro2.rectifier	slicerpro2.txt	rectifier
+symsplitter.rectifier	symsplitter.txt	rectifier
+fulltest.rectifier	fulltest.txt	rectifier
+winding.rectifier	winding.txt	rectifier
+flipper.rectifier	flipper.txt	rectifier
+cw.rectifier	cw.dat	rectifier
+ccw.rectifier	ccw.dat	rectifier
+nocertify.rectifier	nocertify.dat	rectifier
+2654a.rectifier	library/parts/2654a.dat	rectifier
+97790.rectifier	library/parts/97790.dat	rectifier
+3626bpaa.rectifier	library/parts/3626bpaa.dat	rectifier
+165985g.rectifier	library/parts/165985g.dat	rectifier
+mirror.rects.rectifier	mirror.txt	rectifier	noBorderedQuadToRectConversation=false
+rectifierAndUnrectifier.rects.rectifier	rectifierAndUnrectifier.txt	rectifier	noBorderedQuadToRectConversation=false
+rectifierSameEdges.rects.rectifier	rectifierSameEdges.txt	rectifier	noBorderedQuadToRectConversation=false
+subdivision.rects.rectifier	subdivision.txt	rectifier	noBorderedQuadToRectConversation=false
+tjunctionfinder.rects.rectifier	tjunctionfinder.txt	rectifier	noBorderedQuadToRectConversation=false
+meshreduce.rects.rectifier	meshreduce.txt	rectifier	noBorderedQuadToRectConversation=false
+slicerpro.rects.rectifier	slicerpro.txt	rectifier	noBorderedQuadToRectConversation=false
+slicerpro2.rects.rectifier	slicerpro2.txt	rectifier	noBorderedQuadToRectConversation=false
+symsplitter.rects.rectifier	symsplitter.txt	rectifier	noBorderedQuadToRectConversation=false
+fulltest.rects.rectifier	fulltest.txt	rectifier	noBorderedQuadToRectConversation=false
+winding.rects.rectifier	winding.txt	rectifier	noBorderedQuadToRectConversation=false
+flipper.rects.rectifier	flipper.txt	rectifier	noBorderedQuadToRectConversation=false
+cw.rects.rectifier	cw.dat	rectifier	noBorderedQuadToRectConversation=false
+ccw.rects.rectifier	ccw.dat	rectifier	noBorderedQuadToRectConversation=false
+nocertify.rects.rectifier	nocertify.dat	rectifier	noBorderedQuadToRectConversation=false
+2654a.rects.rectifier	library/parts/2654a.dat	rectifier	noBorderedQuadToRectConversation=false
+97790.rects.rectifier	library/parts/97790.dat	rectifier	noBorderedQuadToRectConversation=false
+3626bpaa.rects.rectifier	library/parts/3626bpaa.dat	rectifier	noBorderedQuadToRectConversation=false
+165985g.rects.rectifier	library/parts/165985g.dat	rectifier	noBorderedQuadToRectConversation=false
+rectifierAndUnrectifier.angle5.rectifier	rectifierAndUnrectifier.txt	rectifier	maximumAngle=5
+rectifierAndUnrectifier.angle0.rectifier	rectifierAndUnrectifier.txt	rectifier	maximumAngle=0
+rectifierAndUnrectifier.colours.rectifier	rectifierAndUnrectifier.txt	rectifier	noBorderedQuadToRectConversation=false	colourise=true
+rectifierAndUnrectifier.only-rects.rectifier	rectifierAndUnrectifier.txt	rectifier	noBorderedQuadToRectConversation=false	noQuadConversation=true
+rectifierAndUnrectifier.beside-conditional.rectifier	rectifierAndUnrectifier.txt	rectifier	noBorderedQuadToRectConversation=false	noRectConversationOnAdjacentCondlines=false
+rectifierAndUnrectifier.any-matrix.rectifier	rectifierAndUnrectifier.txt	rectifier	noBorderedQuadToRectConversation=false	noDecimalsInRectPrims=false
+mirror.angle5.rectifier	mirror.txt	rectifier	maximumAngle=5
+mirror.angle0.rectifier	mirror.txt	rectifier	maximumAngle=0
+mirror.colours.rectifier	mirror.txt	rectifier	noBorderedQuadToRectConversation=false	colourise=true
+mirror.only-rects.rectifier	mirror.txt	rectifier	noBorderedQuadToRectConversation=false	noQuadConversation=true
+mirror.beside-conditional.rectifier	mirror.txt	rectifier	noBorderedQuadToRectConversation=false	noRectConversationOnAdjacentCondlines=false
+mirror.any-matrix.rectifier	mirror.txt	rectifier	noBorderedQuadToRectConversation=false	noDecimalsInRectPrims=false
+97790.angle5.rectifier	library/parts/97790.dat	rectifier	maximumAngle=5
+97790.angle0.rectifier	library/parts/97790.dat	rectifier	maximumAngle=0
+97790.colours.rectifier	library/parts/97790.dat	rectifier	noBorderedQuadToRectConversation=false	colourise=true
+97790.only-rects.rectifier	library/parts/97790.dat	rectifier	noBorderedQuadToRectConversation=false	noQuadConversation=true
+97790.beside-conditional.rectifier	library/parts/97790.dat	rectifier	noBorderedQuadToRectConversation=false	noRectConversationOnAdjacentCondlines=false
+97790.any-matrix.rectifier	library/parts/97790.dat	rectifier	noBorderedQuadToRectConversation=false	noDecimalsInRectPrims=false
+rectifierAndUnrectifier.selection.rectifier	rectifierAndUnrectifier.txt	rectifier	scope=1	select=200-330
+mirror.selection.rectifier	mirror.txt	rectifier	scope=1	select=400-700
+subdivision.selection.rectifier	subdivision.txt	rectifier	scope=1	select=100-700
+97790.selection.rectifier	library/parts/97790.dat	rectifier	scope=1	select=100-180
+mirror.splitquads	mirror.txt	splitquads
+rectifierAndUnrectifier.splitquads	rectifierAndUnrectifier.txt	splitquads
+rectifierSameEdges.splitquads	rectifierSameEdges.txt	splitquads
+subdivision.splitquads	subdivision.txt	splitquads
+tjunctionfinder.splitquads	tjunctionfinder.txt	splitquads
+meshreduce.splitquads	meshreduce.txt	splitquads
+slicerpro.splitquads	slicerpro.txt	splitquads
+slicerpro2.splitquads	slicerpro2.txt	splitquads
+symsplitter.splitquads	symsplitter.txt	splitquads
+fulltest.splitquads	fulltest.txt	splitquads
+winding.splitquads	winding.txt	splitquads
+flipper.splitquads	flipper.txt	splitquads
+cw.splitquads	cw.dat	splitquads
+ccw.splitquads	ccw.dat	splitquads
+nocertify.splitquads	nocertify.dat	splitquads
+2654a.splitquads	library/parts/2654a.dat	splitquads
+97790.splitquads	library/parts/97790.dat	splitquads
+3626bpaa.splitquads	library/parts/3626bpaa.dat	splitquads
+165985g.splitquads	library/parts/165985g.dat	splitquads
+mirror.selection.splitquads	mirror.txt	splitquads	select=3-20	result=selection
+mirror.unrectifier	mirror.txt	unrectifier
+rectifierAndUnrectifier.unrectifier	rectifierAndUnrectifier.txt	unrectifier
+rectifierSameEdges.unrectifier	rectifierSameEdges.txt	unrectifier
+subdivision.unrectifier	subdivision.txt	unrectifier
+tjunctionfinder.unrectifier	tjunctionfinder.txt	unrectifier
+meshreduce.unrectifier	meshreduce.txt	unrectifier
+slicerpro.unrectifier	slicerpro.txt	unrectifier
+slicerpro2.unrectifier	slicerpro2.txt	unrectifier
+symsplitter.unrectifier	symsplitter.txt	unrectifier
+fulltest.unrectifier	fulltest.txt	unrectifier
+winding.unrectifier	winding.txt	unrectifier
+flipper.unrectifier	flipper.txt	unrectifier
+cw.unrectifier	cw.dat	unrectifier
+ccw.unrectifier	ccw.dat	unrectifier
+nocertify.unrectifier	nocertify.dat	unrectifier
+2654a.unrectifier	library/parts/2654a.dat	unrectifier
+97790.unrectifier	library/parts/97790.dat	unrectifier
+3626bpaa.unrectifier	library/parts/3626bpaa.dat	unrectifier
+165985g.unrectifier	library/parts/165985g.dat	unrectifier
+rectifierAndUnrectifier.inline.unrectifier	rectifierAndUnrectifier.txt	unrectifier	split=false
+97790.inline.unrectifier	library/parts/97790.dat	unrectifier	split=false
+cw.inline.unrectifier	cw.dat	unrectifier	split=false
+mirror.splitlines	mirror.txt	splitlines
+rectifierAndUnrectifier.splitlines	rectifierAndUnrectifier.txt	splitlines
+rectifierSameEdges.splitlines	rectifierSameEdges.txt	splitlines
+subdivision.splitlines	subdivision.txt	splitlines
+tjunctionfinder.splitlines	tjunctionfinder.txt	splitlines
+meshreduce.splitlines	meshreduce.txt	splitlines
+slicerpro.splitlines	slicerpro.txt	splitlines
+slicerpro2.splitlines	slicerpro2.txt	splitlines
+symsplitter.splitlines	symsplitter.txt	splitlines
+winding.splitlines	winding.txt	splitlines
+flipper.splitlines	flipper.txt	splitlines
+cw.splitlines	cw.dat	splitlines
+ccw.splitlines	ccw.dat	splitlines
+nocertify.splitlines	nocertify.dat	splitlines
+2654a.splitlines	library/parts/2654a.dat	splitlines
+97790.splitlines	library/parts/97790.dat	splitlines
+3626bpaa.splitlines	library/parts/3626bpaa.dat	splitlines
+165985g.splitlines	library/parts/165985g.dat	splitlines
+mirror.three.splitlines	mirror.txt	splitlines	parts=3
+rectifierAndUnrectifier.three.splitlines	rectifierAndUnrectifier.txt	splitlines	parts=3
+rectifierSameEdges.three.splitlines	rectifierSameEdges.txt	splitlines	parts=3
+subdivision.three.splitlines	subdivision.txt	splitlines	parts=3
+tjunctionfinder.three.splitlines	tjunctionfinder.txt	splitlines	parts=3
+meshreduce.three.splitlines	meshreduce.txt	splitlines	parts=3
+slicerpro.three.splitlines	slicerpro.txt	splitlines	parts=3
+slicerpro2.three.splitlines	slicerpro2.txt	splitlines	parts=3
+symsplitter.three.splitlines	symsplitter.txt	splitlines	parts=3
+winding.three.splitlines	winding.txt	splitlines	parts=3
+flipper.three.splitlines	flipper.txt	splitlines	parts=3
+cw.three.splitlines	cw.dat	splitlines	parts=3
+ccw.three.splitlines	ccw.dat	splitlines	parts=3
+nocertify.three.splitlines	nocertify.dat	splitlines	parts=3
+2654a.three.splitlines	library/parts/2654a.dat	splitlines	parts=3
+97790.three.splitlines	library/parts/97790.dat	splitlines	parts=3
+3626bpaa.three.splitlines	library/parts/3626bpaa.dat	splitlines	parts=3
+165985g.three.splitlines	library/parts/165985g.dat	splitlines	parts=3
+rectifierAndUnrectifier.parts5.splitlines	rectifierAndUnrectifier.txt	splitlines	parts=5
+97790.parts5.splitlines	library/parts/97790.dat	splitlines	parts=5
+rectifierAndUnrectifier.parts8.splitlines	rectifierAndUnrectifier.txt	splitlines	parts=8
+97790.parts8.splitlines	library/parts/97790.dat	splitlines	parts=8
+flipper.faces.splitlines	flipper.txt	splitlines	parts=4	select=9-11
+flipper.face.splitlines	flipper.txt	splitlines	parts=5	select=13
+flipper.conditional.splitlines	flipper.txt	splitlines	parts=3	select=19
+mirror.quad-two.splitlines	mirror.txt	splitlines	parts=3	select=6,8
+mirror.quad-corner.splitlines	mirror.txt	splitlines	parts=3	select=none	points=-5.6568 0 -5.6568;-4.2426 0 -4.2426;-2.2962 0 -5.5434
+mirror.quad-three.splitlines	mirror.txt	splitlines	parts=3	select=6,8	points=-4.2426 0 -4.2426;-2.2962 0 -5.5434
+mirror.faces.splitlines	mirror.txt	splitlines	parts=2	select=6-9
+mirror.faces5.splitlines	mirror.txt	splitlines	parts=5	select=6-9
+flipper.points.splitlines	flipper.txt	splitlines	select=none	points=-4 -10 14;2.43 -.45 3.08;-10.62 -6.09 19.5
+mirror.flip	mirror.txt	flip
+rectifierAndUnrectifier.flip	rectifierAndUnrectifier.txt	flip
+rectifierSameEdges.flip	rectifierSameEdges.txt	flip
+subdivision.flip	subdivision.txt	flip
+tjunctionfinder.flip	tjunctionfinder.txt	flip
+slicerpro.flip	slicerpro.txt	flip
+symsplitter.flip	symsplitter.txt	flip
+fulltest.flip	fulltest.txt	flip
+winding.flip	winding.txt	flip
+cw.flip	cw.dat	flip
+ccw.flip	ccw.dat	flip
+nocertify.flip	nocertify.dat	flip
+2654a.flip	library/parts/2654a.dat	flip
+97790.flip	library/parts/97790.dat	flip
+flipper.two.flip	flipper.txt	flip	select=9-10	result=selection
+flipper.pair.flip	flipper.txt	flip	select=9-10
+flipper.pair-in-two-colours.flip	flipper.txt	flip	select=9,11
+flipper.pairs.flip	flipper.txt	flip	select=9-12
+flipper.conditional.flip	flipper.txt	flip	select=19-22
+slicerpro2.pairs.flip	slicerpro2.txt	flip	select=9-14
+meshreduce.pairs.flip	meshreduce.txt	flip	select=20-23
+3626bpaa.pairs.flip	library/parts/3626bpaa.dat	flip	select=60-120
+mirror.unificator	mirror.txt	unificator
+rectifierAndUnrectifier.unificator	rectifierAndUnrectifier.txt	unificator
+rectifierSameEdges.unificator	rectifierSameEdges.txt	unificator
+subdivision.unificator	subdivision.txt	unificator
+tjunctionfinder.unificator	tjunctionfinder.txt	unificator
+meshreduce.unificator	meshreduce.txt	unificator
+slicerpro.unificator	slicerpro.txt	unificator
+slicerpro2.unificator	slicerpro2.txt	unificator
+symsplitter.unificator	symsplitter.txt	unificator
+fulltest.unificator	fulltest.txt	unificator
+winding.unificator	winding.txt	unificator
+flipper.unificator	flipper.txt	unificator
+cw.unificator	cw.dat	unificator
+ccw.unificator	ccw.dat	unificator
+nocertify.unificator	nocertify.dat	unificator
+2654a.unificator	library/parts/2654a.dat	unificator
+97790.unificator	library/parts/97790.dat	unificator
+3626bpaa.unificator	library/parts/3626bpaa.dat	unificator
+165985g.unificator	library/parts/165985g.dat	unificator
+mirror.files.unificator	mirror.txt	unificator	snapOn=1
+rectifierAndUnrectifier.files.unificator	rectifierAndUnrectifier.txt	unificator	snapOn=1
+rectifierSameEdges.files.unificator	rectifierSameEdges.txt	unificator	snapOn=1
+subdivision.files.unificator	subdivision.txt	unificator	snapOn=1
+tjunctionfinder.files.unificator	tjunctionfinder.txt	unificator	snapOn=1
+meshreduce.files.unificator	meshreduce.txt	unificator	snapOn=1
+slicerpro.files.unificator	slicerpro.txt	unificator	snapOn=1
+slicerpro2.files.unificator	slicerpro2.txt	unificator	snapOn=1
+symsplitter.files.unificator	symsplitter.txt	unificator	snapOn=1
+fulltest.files.unificator	fulltest.txt	unificator	snapOn=1
+winding.files.unificator	winding.txt	unificator	snapOn=1
+flipper.files.unificator	flipper.txt	unificator	snapOn=1
+cw.files.unificator	cw.dat	unificator	snapOn=1
+ccw.files.unificator	ccw.dat	unificator	snapOn=1
+nocertify.files.unificator	nocertify.dat	unificator	snapOn=1
+2654a.files.unificator	library/parts/2654a.dat	unificator	snapOn=1
+97790.files.unificator	library/parts/97790.dat	unificator	snapOn=1
+3626bpaa.files.unificator	library/parts/3626bpaa.dat	unificator	snapOn=1
+165985g.files.unificator	library/parts/165985g.dat	unificator	snapOn=1
+mirror.both.unificator	mirror.txt	unificator	snapOn=2
+rectifierAndUnrectifier.both.unificator	rectifierAndUnrectifier.txt	unificator	snapOn=2
+rectifierSameEdges.both.unificator	rectifierSameEdges.txt	unificator	snapOn=2
+subdivision.both.unificator	subdivision.txt	unificator	snapOn=2
+tjunctionfinder.both.unificator	tjunctionfinder.txt	unificator	snapOn=2
+slicerpro.both.unificator	slicerpro.txt	unificator	snapOn=2
+slicerpro2.both.unificator	slicerpro2.txt	unificator	snapOn=2
+symsplitter.both.unificator	symsplitter.txt	unificator	snapOn=2
+fulltest.both.unificator	fulltest.txt	unificator	snapOn=2
+winding.both.unificator	winding.txt	unificator	snapOn=2
+flipper.both.unificator	flipper.txt	unificator	snapOn=2
+cw.both.unificator	cw.dat	unificator	snapOn=2
+ccw.both.unificator	ccw.dat	unificator	snapOn=2
+nocertify.both.unificator	nocertify.dat	unificator	snapOn=2
+2654a.both.unificator	library/parts/2654a.dat	unificator	snapOn=2
+97790.both.unificator	library/parts/97790.dat	unificator	snapOn=2
+3626bpaa.both.unificator	library/parts/3626bpaa.dat	unificator	snapOn=2
+165985g.both.unificator	library/parts/165985g.dat	unificator	snapOn=2
+mirror.far.unificator	mirror.txt	unificator	vertexThreshold=.6
+subdivision.far.unificator	subdivision.txt	unificator	vertexThreshold=.4
+fulltest.far.unificator	fulltest.txt	unificator	vertexThreshold=5
+symsplitter.far.unificator	symsplitter.txt	unificator	vertexThreshold=.6
+2654a.files-far.unificator	library/parts/2654a.dat	unificator	snapOn=1	subvertexThreshold=4
+3626bpaa.files-far.unificator	library/parts/3626bpaa.dat	unificator	snapOn=1	subvertexThreshold=.5
+97790.files-far.unificator	library/parts/97790.dat	unificator	snapOn=1	subvertexThreshold=1
+97790.both-far.unificator	library/parts/97790.dat	unificator	snapOn=2	vertexThreshold=.5	subvertexThreshold=1
+165985g.both-far.unificator	library/parts/165985g.dat	unificator	snapOn=2	vertexThreshold=.1	subvertexThreshold=.25
+subdivision.selection.unificator	subdivision.txt	unificator	scope=1	vertexThreshold=.4	select=20-400
+97790.selection.unificator	library/parts/97790.dat	unificator	scope=1	snapOn=1	subvertexThreshold=1	select=10-90
+3626bpaa.selection-both.unificator	library/parts/3626bpaa.dat	unificator	scope=1	snapOn=2	vertexThreshold=.05	subvertexThreshold=.5	select=10-300
+4510086c.big.unificator	library/parts/4510086c.dat	unificator
+mirror.meshreduce	mirror.txt	meshreduce
+rectifierSameEdges.meshreduce	rectifierSameEdges.txt	meshreduce
+subdivision.meshreduce	subdivision.txt	meshreduce
+tjunctionfinder.meshreduce	tjunctionfinder.txt	meshreduce
+meshreduce.meshreduce	meshreduce.txt	meshreduce
+slicerpro.meshreduce	slicerpro.txt	meshreduce
+slicerpro2.meshreduce	slicerpro2.txt	meshreduce
+symsplitter.meshreduce	symsplitter.txt	meshreduce
+fulltest.meshreduce	fulltest.txt	meshreduce
+winding.meshreduce	winding.txt	meshreduce
+flipper.meshreduce	flipper.txt	meshreduce
+2654a.meshreduce	library/parts/2654a.dat	meshreduce
+97790.meshreduce	library/parts/97790.dat	meshreduce
+3626bpaa.meshreduce	library/parts/3626bpaa.dat	meshreduce
+165985g.meshreduce	library/parts/165985g.dat	meshreduce
+mirror.colours.meshreduce	mirror.txt	meshreduce	mode=1
+rectifierSameEdges.colours.meshreduce	rectifierSameEdges.txt	meshreduce	mode=1
+subdivision.colours.meshreduce	subdivision.txt	meshreduce	mode=1
+tjunctionfinder.colours.meshreduce	tjunctionfinder.txt	meshreduce	mode=1
+meshreduce.colours.meshreduce	meshreduce.txt	meshreduce	mode=1
+slicerpro.colours.meshreduce	slicerpro.txt	meshreduce	mode=1
+slicerpro2.colours.meshreduce	slicerpro2.txt	meshreduce	mode=1
+symsplitter.colours.meshreduce	symsplitter.txt	meshreduce	mode=1
+fulltest.colours.meshreduce	fulltest.txt	meshreduce	mode=1
+winding.colours.meshreduce	winding.txt	meshreduce	mode=1
+flipper.colours.meshreduce	flipper.txt	meshreduce	mode=1
+2654a.colours.meshreduce	library/parts/2654a.dat	meshreduce	mode=1
+97790.colours.meshreduce	library/parts/97790.dat	meshreduce	mode=1
+3626bpaa.colours.meshreduce	library/parts/3626bpaa.dat	meshreduce	mode=1
+165985g.colours.meshreduce	library/parts/165985g.dat	meshreduce	mode=1
+u9411-f1.big.meshreduce	library/parts/u9411-f1.dat	meshreduce
+mirror.catmull	mirror.txt	catmull
+rectifierAndUnrectifier.catmull	rectifierAndUnrectifier.txt	catmull
+rectifierSameEdges.catmull	rectifierSameEdges.txt	catmull
+subdivision.catmull	subdivision.txt	catmull
+tjunctionfinder.catmull	tjunctionfinder.txt	catmull
+meshreduce.catmull	meshreduce.txt	catmull
+slicerpro.catmull	slicerpro.txt	catmull
+slicerpro2.catmull	slicerpro2.txt	catmull
+fulltest.catmull	fulltest.txt	catmull
+winding.catmull	winding.txt	catmull
+flipper.catmull	flipper.txt	catmull
+cw.catmull	cw.dat	catmull
+ccw.catmull	ccw.dat	catmull
+nocertify.catmull	nocertify.dat	catmull
+2654a.catmull	library/parts/2654a.dat	catmull
+97790.catmull	library/parts/97790.dat	catmull
+3626bpaa.catmull	library/parts/3626bpaa.dat	catmull
+rectifierSameEdges.loop	rectifierSameEdges.txt	loop
+winding.loop	winding.txt	loop
+2654a.loop	library/parts/2654a.dat	loop
+mirror.some.catmull	mirror.txt	catmull	select=30-60
+subdivision.some.catmull	subdivision.txt	catmull	select=20-60
+symsplitter.some.loop	symsplitter.txt	loop	select=700-703
+mirror.some.loop	mirror.txt	loop	select=6-9
+3626bpaa.some.loop	library/parts/3626bpaa.dat	loop	select=67-69
+fulltest.some.loop	fulltest.txt	loop	select=40-41
+symsplitter.some.catmull	symsplitter.txt	catmull	select=695-706
+165985g.some.catmull	library/parts/165985g.dat	catmull	select=78-80
+mirror.smooth	mirror.txt	smooth
+rectifierAndUnrectifier.smooth	rectifierAndUnrectifier.txt	smooth
+rectifierSameEdges.smooth	rectifierSameEdges.txt	smooth
+subdivision.smooth	subdivision.txt	smooth
+tjunctionfinder.smooth	tjunctionfinder.txt	smooth
+meshreduce.smooth	meshreduce.txt	smooth
+slicerpro.smooth	slicerpro.txt	smooth
+slicerpro2.smooth	slicerpro2.txt	smooth
+symsplitter.smooth	symsplitter.txt	smooth
+fulltest.smooth	fulltest.txt	smooth
+winding.smooth	winding.txt	smooth
+flipper.smooth	flipper.txt	smooth
+cw.smooth	cw.dat	smooth
+ccw.smooth	ccw.dat	smooth
+nocertify.smooth	nocertify.dat	smooth
+2654a.smooth	library/parts/2654a.dat	smooth
+97790.smooth	library/parts/97790.dat	smooth
+3626bpaa.smooth	library/parts/3626bpaa.dat	smooth
+165985g.smooth	library/parts/165985g.dat	smooth
+mirror.half.smooth	mirror.txt	smooth	factor=.5	times=3
+rectifierAndUnrectifier.half.smooth	rectifierAndUnrectifier.txt	smooth	factor=.5	times=3
+rectifierSameEdges.half.smooth	rectifierSameEdges.txt	smooth	factor=.5	times=3
+subdivision.half.smooth	subdivision.txt	smooth	factor=.5	times=3
+tjunctionfinder.half.smooth	tjunctionfinder.txt	smooth	factor=.5	times=3
+meshreduce.half.smooth	meshreduce.txt	smooth	factor=.5	times=3
+slicerpro.half.smooth	slicerpro.txt	smooth	factor=.5	times=3
+slicerpro2.half.smooth	slicerpro2.txt	smooth	factor=.5	times=3
+symsplitter.half.smooth	symsplitter.txt	smooth	factor=.5	times=3
+fulltest.half.smooth	fulltest.txt	smooth	factor=.5	times=3
+winding.half.smooth	winding.txt	smooth	factor=.5	times=3
+flipper.half.smooth	flipper.txt	smooth	factor=.5	times=3
+cw.half.smooth	cw.dat	smooth	factor=.5	times=3
+ccw.half.smooth	ccw.dat	smooth	factor=.5	times=3
+nocertify.half.smooth	nocertify.dat	smooth	factor=.5	times=3
+2654a.half.smooth	library/parts/2654a.dat	smooth	factor=.5	times=3
+97790.half.smooth	library/parts/97790.dat	smooth	factor=.5	times=3
+3626bpaa.half.smooth	library/parts/3626bpaa.dat	smooth	factor=.5	times=3
+165985g.half.smooth	library/parts/165985g.dat	smooth	factor=.5	times=3
+subdivision.x.smooth	subdivision.txt	smooth	axes=X
+subdivision.yz.smooth	subdivision.txt	smooth	axes=YZ	factor=-.25	times=2
+symsplitter.often.smooth	symsplitter.txt	smooth	times=200	factor=.7
+mirror.condlinetoline	mirror.txt	condlinetoline
+rectifierAndUnrectifier.condlinetoline	rectifierAndUnrectifier.txt	condlinetoline
+rectifierSameEdges.condlinetoline	rectifierSameEdges.txt	condlinetoline
+subdivision.condlinetoline	subdivision.txt	condlinetoline
+tjunctionfinder.condlinetoline	tjunctionfinder.txt	condlinetoline
+meshreduce.condlinetoline	meshreduce.txt	condlinetoline
+slicerpro.condlinetoline	slicerpro.txt	condlinetoline
+slicerpro2.condlinetoline	slicerpro2.txt	condlinetoline
+symsplitter.condlinetoline	symsplitter.txt	condlinetoline
+fulltest.condlinetoline	fulltest.txt	condlinetoline
+winding.condlinetoline	winding.txt	condlinetoline
+flipper.condlinetoline	flipper.txt	condlinetoline
+cw.condlinetoline	cw.dat	condlinetoline
+ccw.condlinetoline	ccw.dat	condlinetoline
+nocertify.condlinetoline	nocertify.dat	condlinetoline
+2654a.condlinetoline	library/parts/2654a.dat	condlinetoline
+97790.condlinetoline	library/parts/97790.dat	condlinetoline
+3626bpaa.condlinetoline	library/parts/3626bpaa.dat	condlinetoline
+165985g.condlinetoline	library/parts/165985g.dat	condlinetoline
+mirror.linetocondline	mirror.txt	linetocondline
+rectifierAndUnrectifier.linetocondline	rectifierAndUnrectifier.txt	linetocondline
+rectifierSameEdges.linetocondline	rectifierSameEdges.txt	linetocondline
+subdivision.linetocondline	subdivision.txt	linetocondline
+tjunctionfinder.linetocondline	tjunctionfinder.txt	linetocondline
+meshreduce.linetocondline	meshreduce.txt	linetocondline
+slicerpro.linetocondline	slicerpro.txt	linetocondline
+slicerpro2.linetocondline	slicerpro2.txt	linetocondline
+symsplitter.linetocondline	symsplitter.txt	linetocondline
+fulltest.linetocondline	fulltest.txt	linetocondline
+winding.linetocondline	winding.txt	linetocondline
+flipper.linetocondline	flipper.txt	linetocondline
+cw.linetocondline	cw.dat	linetocondline
+ccw.linetocondline	ccw.dat	linetocondline
+nocertify.linetocondline	nocertify.dat	linetocondline
+2654a.linetocondline	library/parts/2654a.dat	linetocondline
+97790.linetocondline	library/parts/97790.dat	linetocondline
+3626bpaa.linetocondline	library/parts/3626bpaa.dat	linetocondline
+165985g.linetocondline	library/parts/165985g.dat	linetocondline
+mirror.some.linetocondline	mirror.txt	linetocondline	result=selection
+mirror.some.condlinetoline	mirror.txt	condlinetoline	result=selection
+flipper.chain.unificator	flipper.txt	unificator	vertexThreshold=8
+cw.chain.unificator	cw.dat	unificator	vertexThreshold=5
+mirror.find.tjunction	mirror.txt	tjunction	mode=0	result=selection
+rectifierAndUnrectifier.find.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=0	result=selection
+rectifierSameEdges.find.tjunction	rectifierSameEdges.txt	tjunction	mode=0	result=selection
+subdivision.find.tjunction	subdivision.txt	tjunction	mode=0	result=selection
+tjunctionfinder.find.tjunction	tjunctionfinder.txt	tjunction	mode=0	result=selection
+meshreduce.find.tjunction	meshreduce.txt	tjunction	mode=0	result=selection
+slicerpro.find.tjunction	slicerpro.txt	tjunction	mode=0	result=selection
+slicerpro2.find.tjunction	slicerpro2.txt	tjunction	mode=0	result=selection
+symsplitter.find.tjunction	symsplitter.txt	tjunction	mode=0	result=selection
+winding.find.tjunction	winding.txt	tjunction	mode=0	result=selection
+flipper.find.tjunction	flipper.txt	tjunction	mode=0	result=selection
+cw.find.tjunction	cw.dat	tjunction	mode=0	result=selection
+ccw.find.tjunction	ccw.dat	tjunction	mode=0	result=selection
+nocertify.find.tjunction	nocertify.dat	tjunction	mode=0	result=selection
+2654a.find.tjunction	library/parts/2654a.dat	tjunction	mode=0	result=selection
+97790.find.tjunction	library/parts/97790.dat	tjunction	mode=0	result=selection
+3626bpaa.find.tjunction	library/parts/3626bpaa.dat	tjunction	mode=0	result=selection
+mirror.normal.tjunction	mirror.txt	tjunction	mode=1
+rectifierAndUnrectifier.normal.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=1
+rectifierSameEdges.normal.tjunction	rectifierSameEdges.txt	tjunction	mode=1
+subdivision.normal.tjunction	subdivision.txt	tjunction	mode=1
+meshreduce.normal.tjunction	meshreduce.txt	tjunction	mode=1
+slicerpro.normal.tjunction	slicerpro.txt	tjunction	mode=1
+slicerpro2.normal.tjunction	slicerpro2.txt	tjunction	mode=1
+winding.normal.tjunction	winding.txt	tjunction	mode=1
+flipper.normal.tjunction	flipper.txt	tjunction	mode=1
+cw.normal.tjunction	cw.dat	tjunction	mode=1
+ccw.normal.tjunction	ccw.dat	tjunction	mode=1
+nocertify.normal.tjunction	nocertify.dat	tjunction	mode=1
+97790.normal.tjunction	library/parts/97790.dat	tjunction	mode=1
+165985g.normal.tjunction	library/parts/165985g.dat	tjunction	mode=1
+subdivision.aggressive.tjunction	subdivision.txt	tjunction	mode=2
+meshreduce.aggressive.tjunction	meshreduce.txt	tjunction	mode=2
+winding.aggressive.tjunction	winding.txt	tjunction	mode=2
+flipper.aggressive.tjunction	flipper.txt	tjunction	mode=2
+97790.aggressive.tjunction	library/parts/97790.dat	tjunction	mode=2
+tjunctionfinder.points.tjunction	tjunctionfinder.txt	tjunction	mode=1	select=none	points=-7.391 -5 -3.062;-7.391 5 -3.062;-5.657 -5 -5.657;-5.657 1.5 -5.657;-5.657 1.5 5.657;-5.657 3.5 -5.657;-5.657 3.5 5.657;-5.657 5 -5.657;-3.062 -5 -7.391;-3.062 5 -7.391;-2 -5 -7.602;2 -5 -7.602;3.062 -5 -7.391;3.062 5 -7.391;5.657 -5 -5.657;5.657 1.5 -5.657;5.657 1.5 5.657;5.657 3.5 -5.657;5.657 3.5 5.657;5.657 5 -5.657;7.391 -5 -3.062;7.391 5 -3.062
+symsplitter.points.tjunction	symsplitter.txt	tjunction	mode=1	select=none	points=-40 -22 -40;-40 -22 -23;-40 -20.364 -40;-40 -10.3625 -50;-40 -8.125 -40;-40 -7.636 -40;-37.5 -24 -42.5;-37.5 -24 42.5;-33.5871 -8 45.2202;-26.4129 -8 45.2201;-22 -8 -15.7795;-22 -8 -4.2205;-22 -8 4.2205;-20 -8 -16.125;-20 -8 -4.2205;-20 -8 4.2205;-20 -8 16.125;-13.5871 -8 45.2202;-6.4129 -8 45.2202;0 -24 -56.75;0 -24 56.75;13 -8 -6;33 -8 -6;120 -44.725 -40;128.75 -30.5472 4.2099;130 -48 3.875;131.334 -48 -4.2289;131.334 -48 -1.25;131.334 -48 1.25;131.334 -31.8435 -1.25;131.334 -31.8435 1.25;131.334 -31.8435 4.2324;135.777 -34.0724 8.7;135.781 -34.0746 11.2838;136.125 -48 10
+3626bpaa.points.tjunction	library/parts/3626bpaa.dat	tjunction	mode=1	select=none	points=-12.619 2.469 0;-12.01 4 -4.975;-12.01 17 -4.975;-11.535 1.172 0;-9.914 .305 0;-9.192 17 -9.193;-7.391 0 -3.062;-5.657 0 -5.657;-4.975 17 -12.01;-3.062 0 -7.391;3.062 0 -7.391;4.975 17 -12.01;5.657 0 -5.657;7.391 0 -3.062;9.193 17 -9.192;9.914 .305 0;11.535 1.172 0;12.01 4 -4.975;12.01 17 -4.974;12.619 2.469 0
+mirror.far1.tjunction	mirror.txt	tjunction	mode=2	select=none	points=-.19 1.43 21.44
+mirror.far2.tjunction	mirror.txt	tjunction	mode=2	select=none	points=0 0 -6
+mirror.far3.tjunction	mirror.txt	tjunction	mode=2	select=none	points=.01 -.48 -14.55
+mirror.far4.tjunction	mirror.txt	tjunction	mode=2	select=none	points=.68 20.32 -12.87
+rectifierAndUnrectifier.far1.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=2	select=none	points=-20 0 -40
+rectifierAndUnrectifier.far2.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=2	select=none	points=-18 16 -15
+rectifierAndUnrectifier.far3.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=2	select=none	points=0 3 -38
+rectifierAndUnrectifier.far4.tjunction	rectifierAndUnrectifier.txt	tjunction	mode=2	select=none	points=18 16 -15
+slicerpro.far1.tjunction	slicerpro.txt	tjunction	mode=2	select=none	points=-373.55 1.29 -10
+slicerpro.far2.tjunction	slicerpro.txt	tjunction	mode=2	select=none	points=-243.38 .15 -10
+slicerpro.far3.tjunction	slicerpro.txt	tjunction	mode=2	select=none	points=-109 -7 -10
+slicerpro.far4.tjunction	slicerpro.txt	tjunction	mode=2	select=none	points=114.7 -21.34 0
+slicerpro2.far1.tjunction	slicerpro2.txt	tjunction	mode=2	select=none	points=-40 -117.73 -40
+slicerpro2.far2.tjunction	slicerpro2.txt	tjunction	mode=2	select=none	points=-31.736 0 24.362
+slicerpro2.far3.tjunction	slicerpro2.txt	tjunction	mode=2	select=none	points=0 -117.73 40
+slicerpro2.far4.tjunction	slicerpro2.txt	tjunction	mode=2	select=none	points=30 -117.73 -40
+cw.far1.tjunction	cw.dat	tjunction	mode=2	select=none	points=-1 0 0
+cw.far2.tjunction	cw.dat	tjunction	mode=2	select=none	points=-.7071 0 .7071
+tjunctionfinder.far1.tjunction	tjunctionfinder.txt	tjunction	mode=2	select=none	points=-7.391 -5 -3.062
+tjunctionfinder.far2.tjunction	tjunctionfinder.txt	tjunction	mode=2	select=none	points=-5.657 3.5 -5.657
+tjunctionfinder.far3.tjunction	tjunctionfinder.txt	tjunction	mode=2	select=none	points=-2 -5 -7.602
+tjunctionfinder.far4.tjunction	tjunctionfinder.txt	tjunction	mode=2	select=none	points=5.657 1.5 -5.657
+symsplitter.far1.tjunction	symsplitter.txt	tjunction	mode=2	select=none	points=-40 -24 -60
+symsplitter.far2.tjunction	symsplitter.txt	tjunction	mode=2	select=none	points=-22 -8 4.2205
+symsplitter.far4.tjunction	symsplitter.txt	tjunction	mode=2	select=none	points=135.781 -34.0746 -11.2803
+3626bpaa.far1.tjunction	library/parts/3626bpaa.dat	tjunction	mode=2	select=none	points=-12.619 2.469 0
+3626bpaa.far2.tjunction	library/parts/3626bpaa.dat	tjunction	mode=2	select=none	points=-9.192 17 -9.193
+3626bpaa.far3.tjunction	library/parts/3626bpaa.dat	tjunction	mode=2	select=none	points=3.062 0 -7.391
+3626bpaa.far4.tjunction	library/parts/3626bpaa.dat	tjunction	mode=2	select=none	points=9.914 .305 0
+165985g.far1.tjunction	library/parts/165985g.dat	tjunction	mode=2	select=none	points=-19 -.25 -7
+165985g.far2.tjunction	library/parts/165985g.dat	tjunction	mode=2	select=none	points=0 -.25 -19
+165985g.far3.tjunction	library/parts/165985g.dat	tjunction	mode=2	select=none	points=6 -.25 19
+165985g.far4.tjunction	library/parts/165985g.dat	tjunction	mode=2	select=none	points=19 -.25 -7
+mirror.average.merge	mirror.txt	merge	to=AVERAGE	select=none	points=-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31
+mirror.last.merge	mirror.txt	merge	to=LAST_SELECTED	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55	place=-11.49 1.18 -6.55
+mirror.vertex0.merge	mirror.txt	merge	to=NEAREST_VERTEX	select=none	points=-2.2962 0 -5.5434
+mirror.vertex2.merge	mirror.txt	merge	to=NEAREST_VERTEX	select=none	points=-14.3 6.76 -1.5
+mirror.vertex4.merge	mirror.txt	merge	to=NEAREST_VERTEX	select=none	points=-11.49 1.18 -6.55
+mirror.vertex6.merge	mirror.txt	merge	to=NEAREST_VERTEX	select=none	points=-10.21 1.84 -5.9
+mirror.edge.merge	mirror.txt	merge	to=NEAREST_EDGE	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+mirror.split0.merge	mirror.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-2.2962 0 -5.5434
+mirror.split1.merge	mirror.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-8.65 23.27 11.9
+mirror.split3.merge	mirror.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-14.98 13.27 -5.31
+mirror.split5.merge	mirror.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-4.78 21.22 -13.47
+mirror.face.merge	mirror.txt	merge	to=NEAREST_FACE	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+mirror.ahead-up.merge	mirror.txt	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+mirror.ahead-down.merge	mirror.txt	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+mirror.ahead-x.merge	mirror.txt	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+mirror.ahead-skew.merge	mirror.txt	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-2.2962 0 -5.5434;-8.65 23.27 11.9;-14.3 6.76 -1.5;-14.98 13.27 -5.31;-11.49 1.18 -6.55
+subdivision.average.merge	subdivision.txt	merge	to=AVERAGE	select=none	points=-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36
+subdivision.last.merge	subdivision.txt	merge	to=LAST_SELECTED	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06	place=14.96 18.53 -3.06
+subdivision.vertex0.merge	subdivision.txt	merge	to=NEAREST_VERTEX	select=none	points=-2.2962 0 -5.5434
+subdivision.vertex2.merge	subdivision.txt	merge	to=NEAREST_VERTEX	select=none	points=-14.94 13.4 -3.33
+subdivision.vertex4.merge	subdivision.txt	merge	to=NEAREST_VERTEX	select=none	points=14.96 18.53 -3.06
+subdivision.vertex6.merge	subdivision.txt	merge	to=NEAREST_VERTEX	select=none	points=-5.9 1.84 -10.21
+subdivision.edge.merge	subdivision.txt	merge	to=NEAREST_EDGE	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+subdivision.split0.merge	subdivision.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-2.2962 0 -5.5434
+subdivision.split1.merge	subdivision.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-11.94 21.72 8.28
+subdivision.split3.merge	subdivision.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-7.87 1.05 -12.36
+subdivision.split5.merge	subdivision.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=13.79 19.36 -7.49
+subdivision.face.merge	subdivision.txt	merge	to=NEAREST_FACE	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+subdivision.ahead-up.merge	subdivision.txt	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+subdivision.ahead-down.merge	subdivision.txt	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+subdivision.ahead-x.merge	subdivision.txt	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+subdivision.ahead-skew.merge	subdivision.txt	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-2.2962 0 -5.5434;-11.94 21.72 8.28;-14.94 13.4 -3.33;-7.87 1.05 -12.36;14.96 18.53 -3.06
+tjunctionfinder.average.merge	tjunctionfinder.txt	merge	to=AVERAGE	select=none	points=5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.last.merge	tjunctionfinder.txt	merge	to=LAST_SELECTED	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5	place=11 -2 -28
+tjunctionfinder.vertex0.merge	tjunctionfinder.txt	merge	to=NEAREST_VERTEX	select=none	points=-9 -5 -10
+tjunctionfinder.vertex2.merge	tjunctionfinder.txt	merge	to=NEAREST_VERTEX	select=none	points=-9 -5 -28
+tjunctionfinder.vertex4.merge	tjunctionfinder.txt	merge	to=NEAREST_VERTEX	select=none	points=11 -2 -28
+tjunctionfinder.vertex6.merge	tjunctionfinder.txt	merge	to=NEAREST_VERTEX	select=none	points=20.3 -5 -23.5
+tjunctionfinder.edge.merge	tjunctionfinder.txt	merge	to=NEAREST_EDGE	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.split0.merge	tjunctionfinder.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-9 -5 -10
+tjunctionfinder.split1.merge	tjunctionfinder.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=5.141 2.5 5.141
+tjunctionfinder.split3.merge	tjunctionfinder.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=6 -2 -24.5
+tjunctionfinder.split5.merge	tjunctionfinder.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-5.5 -2 -23.5
+tjunctionfinder.face.merge	tjunctionfinder.txt	merge	to=NEAREST_FACE	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.ahead-up.merge	tjunctionfinder.txt	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.ahead-down.merge	tjunctionfinder.txt	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.ahead-x.merge	tjunctionfinder.txt	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+tjunctionfinder.ahead-skew.merge	tjunctionfinder.txt	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-9 -5 -10;5.141 2.5 5.141;-9 -5 -28;6 -2 -24.5
+symsplitter.average.merge	symsplitter.txt	merge	to=AVERAGE	select=none	points=-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625
+symsplitter.last.merge	symsplitter.txt	merge	to=LAST_SELECTED	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0	place=-20 -6.75 0
+symsplitter.vertex0.merge	symsplitter.txt	merge	to=NEAREST_VERTEX	select=none	points=-2.5 -20.725 57.5
+symsplitter.vertex2.merge	symsplitter.txt	merge	to=NEAREST_VERTEX	select=none	points=131.334 -48 1.25
+symsplitter.vertex4.merge	symsplitter.txt	merge	to=NEAREST_VERTEX	select=none	points=-20 -6.75 0
+symsplitter.vertex6.merge	symsplitter.txt	merge	to=NEAREST_VERTEX	select=none	points=-8 -9.3634 46.5359
+symsplitter.edge.merge	symsplitter.txt	merge	to=NEAREST_EDGE	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+symsplitter.split0.merge	symsplitter.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-2.5 -20.725 57.5
+symsplitter.split1.merge	symsplitter.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-40 -20.725 60
+symsplitter.split3.merge	symsplitter.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=144.704 -52.45 13.0625
+symsplitter.split5.merge	symsplitter.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=80 -44.725 -60
+symsplitter.face.merge	symsplitter.txt	merge	to=NEAREST_FACE	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+symsplitter.ahead-up.merge	symsplitter.txt	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+symsplitter.ahead-down.merge	symsplitter.txt	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+symsplitter.ahead-x.merge	symsplitter.txt	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+symsplitter.ahead-skew.merge	symsplitter.txt	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-2.5 -20.725 57.5;-40 -20.725 60;131.334 -48 1.25;144.704 -52.45 13.0625;-20 -6.75 0
+meshreduce.average.merge	meshreduce.txt	merge	to=AVERAGE	select=none	points=.019 .696 -.838;-1 -.268 .647;1 0 .887
+meshreduce.last.merge	meshreduce.txt	merge	to=LAST_SELECTED	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819	place=.339 1 -.819
+meshreduce.vertex0.merge	meshreduce.txt	merge	to=NEAREST_VERTEX	select=none	points=.647 -.268 .829
+meshreduce.vertex2.merge	meshreduce.txt	merge	to=NEAREST_VERTEX	select=none	points=-1 -.268 .647
+meshreduce.vertex4.merge	meshreduce.txt	merge	to=NEAREST_VERTEX	select=none	points=.339 1 -.819
+meshreduce.vertex6.merge	meshreduce.txt	merge	to=NEAREST_VERTEX	select=none	points=.925 -.207 -.925
+meshreduce.edge.merge	meshreduce.txt	merge	to=NEAREST_EDGE	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+meshreduce.split0.merge	meshreduce.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=.647 -.268 .829
+meshreduce.split1.merge	meshreduce.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=.019 .696 -.838
+meshreduce.split3.merge	meshreduce.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=1 0 .887
+meshreduce.split5.merge	meshreduce.txt	merge	to=NEAREST_EDGE_SPLIT	select=none	points=.932 .159 .932
+meshreduce.face.merge	meshreduce.txt	merge	to=NEAREST_FACE	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+meshreduce.ahead-up.merge	meshreduce.txt	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+meshreduce.ahead-down.merge	meshreduce.txt	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+meshreduce.ahead-x.merge	meshreduce.txt	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+meshreduce.ahead-skew.merge	meshreduce.txt	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=.647 -.268 .829;.019 .696 -.838;-1 -.268 .647;1 0 .887;.339 1 -.819
+97790.average.merge	library/parts/97790.dat	merge	to=AVERAGE	select=none	points=-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14
+97790.last.merge	library/parts/97790.dat	merge	to=LAST_SELECTED	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247	place=-46.45 -14.875 1.247
+97790.vertex0.merge	library/parts/97790.dat	merge	to=NEAREST_VERTEX	select=none	points=-19.9529 0 -0.237
+97790.vertex2.merge	library/parts/97790.dat	merge	to=NEAREST_VERTEX	select=none	points=-24.341 -7.65 5.476
+97790.vertex4.merge	library/parts/97790.dat	merge	to=NEAREST_VERTEX	select=none	points=-46.45 -14.875 1.247
+97790.vertex6.merge	library/parts/97790.dat	merge	to=NEAREST_VERTEX	select=none	points=-36.383 -8.615 3.707
+97790.edge.merge	library/parts/97790.dat	merge	to=NEAREST_EDGE	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+97790.split0.merge	library/parts/97790.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-19.9529 0 -0.237
+97790.split1.merge	library/parts/97790.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-26.25 -7.65 -2.5
+97790.split3.merge	library/parts/97790.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-26.25 -7.876 -3.14
+97790.split5.merge	library/parts/97790.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-28.008 -4.129 -3.375
+97790.face.merge	library/parts/97790.dat	merge	to=NEAREST_FACE	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+97790.ahead-up.merge	library/parts/97790.dat	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+97790.ahead-down.merge	library/parts/97790.dat	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+97790.ahead-x.merge	library/parts/97790.dat	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+97790.ahead-skew.merge	library/parts/97790.dat	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-19.9529 0 -0.237;-26.25 -7.65 -2.5;-24.341 -7.65 5.476;-26.25 -7.876 -3.14;-46.45 -14.875 1.247
+2654a.average.merge	library/parts/2654a.dat	merge	to=AVERAGE	select=none	points=-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107
+2654a.last.merge	library/parts/2654a.dat	merge	to=LAST_SELECTED	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12	place=0 3.7 12
+2654a.vertex0.merge	library/parts/2654a.dat	merge	to=NEAREST_VERTEX	select=none	points=-8.4853 3.7 8.4853
+2654a.vertex2.merge	library/parts/2654a.dat	merge	to=NEAREST_VERTEX	select=none	points=-9.1923 3.075 -9.1923
+2654a.vertex4.merge	library/parts/2654a.dat	merge	to=NEAREST_VERTEX	select=none	points=0 3.7 12
+2654a.vertex6.merge	library/parts/2654a.dat	merge	to=NEAREST_VERTEX	select=none	points=0 3.075 -13
+2654a.edge.merge	library/parts/2654a.dat	merge	to=NEAREST_EDGE	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+2654a.split0.merge	library/parts/2654a.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-8.4853 3.7 8.4853
+2654a.split1.merge	library/parts/2654a.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-11.0868 3.7 4.5924
+2654a.split3.merge	library/parts/2654a.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=4.9751 3.075 12.0107
+2654a.split5.merge	library/parts/2654a.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=8.4852 3.7 8.4852
+2654a.face.merge	library/parts/2654a.dat	merge	to=NEAREST_FACE	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+2654a.ahead-up.merge	library/parts/2654a.dat	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+2654a.ahead-down.merge	library/parts/2654a.dat	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+2654a.ahead-x.merge	library/parts/2654a.dat	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+2654a.ahead-skew.merge	library/parts/2654a.dat	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=-8.4853 3.7 8.4853;-11.0868 3.7 4.5924;-9.1923 3.075 -9.1923;4.9751 3.075 12.0107;0 3.7 12
+3626bpaa.average.merge	library/parts/3626bpaa.dat	merge	to=AVERAGE	select=none	points=-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341
+3626bpaa.last.merge	library/parts/3626bpaa.dat	merge	to=LAST_SELECTED	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711	place=-1.45 16.52 -12.711
+3626bpaa.vertex0.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_VERTEX	select=none	points=10.114 6.602 -7.813
+3626bpaa.vertex2.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_VERTEX	select=none	points=9.685 4.072 -8.455
+3626bpaa.vertex4.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_VERTEX	select=none	points=-1.45 16.52 -12.711
+3626bpaa.vertex6.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_VERTEX	select=none	points=-9.192 17 -9.193
+3626bpaa.edge.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_EDGE	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+3626bpaa.split0.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=10.114 6.602 -7.813
+3626bpaa.split1.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-.114 5.184 -12.977
+3626bpaa.split3.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=8.971 13.843 -9.341
+3626bpaa.split5.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_EDGE_SPLIT	select=none	points=-8.975 13.843 -9.338
+3626bpaa.face.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_FACE	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+3626bpaa.ahead-up.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_FACE	direction=0 -1 0	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+3626bpaa.ahead-down.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_FACE	direction=0 1 0	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+3626bpaa.ahead-x.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_FACE	direction=1 0 0	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+3626bpaa.ahead-skew.merge	library/parts/3626bpaa.dat	merge	to=NEAREST_FACE	direction=.3 1 -.2	select=none	points=10.114 6.602 -7.813;-.114 5.184 -12.977;9.685 4.072 -8.455;8.971 13.843 -9.341;-1.45 16.52 -12.711
+mirror.average-lines.merge	mirror.txt	merge	to=AVERAGE	select=30-33
+mirror.nowhere.merge	mirror.txt	merge	to=NEAREST_FACE	direction=0 0 0	select=30-33
+intersector.intersector	intersector.txt	intersector	select=4,7,8
+surface.intersector	surface_intersection.txt	intersector	select=6-8
+intersector-colours.intersector	intersector.txt	intersector	select=4,7,8	colourise=true
+surface-colours.intersector	surface_intersection.txt	intersector	select=6-8	colourise=true
+intersector-own.intersector	intersector.txt	intersector	select=4,7,8	ignoreSubfileContent=true
+surface-own.intersector	surface_intersection.txt	intersector	select=6-8	ignoreSubfileContent=true
+intersector-shown.intersector	intersector.txt	intersector	select=4,7,8	hidingOther=true	result=shown
+surface-shown.intersector	surface_intersection.txt	intersector	select=6-8	hidingOther=true	result=shown
+intersector-all.intersector	intersector.txt	intersector
+intersector-hidden.intersector	intersector.txt	intersector	select=4,7,8	hidden=10-14
+intersector-solid.intersector	intersector.txt	intersector	select=10-19
+surface-one.intersector	surface_intersection.txt	intersector	select=7	colourise=true
+surface-flat.intersector	surface_intersection.txt	intersector	select=14
+surface-rest.intersector	surface_intersection.txt	intersector	select=26-38
+symsplitter.intersector	symsplitter.txt	intersector	select=5-60
+symsplitter-colours.intersector	symsplitter.txt	intersector	select=61-200	colourise=true
+mirror.intersector	mirror.txt	intersector	select=20-120
+meshreduce.intersector	meshreduce.txt	intersector	select=4-60
+fulltest.intersector	fulltest.txt	intersector	select=27-93
+32062.intersector	library/parts/32062.dat	intersector
+32062-few.intersector	library/parts/32062.dat	intersector	select=30-70	colourise=true
+973p1b.intersector	library/parts/973p1b.dat	intersector
+u9328ap02.intersector	library/parts/u9328ap02.dat	intersector	select=30-400
+cases.slicerpro	slicerpro.txt	slicerpro	select=7,12,17,22,26,32,37,41,46,52,56,62,67,71,77,82,86,92,97,101,107,112,117,122,126	useRectifier=false
+cases-back.slicerpro	slicerpro.txt	slicerpro	select=6,11,16,21,27,31,36,42,47,51,57,61,66,72,76,81,87,91,96,102,106,111,116,121,127	useRectifier=false
+cases-tilted.slicerpro	slicerpro.txt	slicerpro	select=7,12,17,22,26,32,37,41,46,52,56,62,67,71,77,82,86,92,97,101,107,112,117,122,126	useRectifier=false	view=.8 0 -.6 0 1 0 .6 0 .8
+cases-skewed.slicerpro	slicerpro.txt	slicerpro	select=6,11,16,21,27,31,36,42,47,51,57,61,66,72,76,81,87,91,96,102,106,111,116,121,127	useRectifier=false	view=.6 .8 0 -.48 .36 .8 .64 -.48 .6
+cone.slicerpro	slicerpro2.txt	slicerpro	select=78-125	useRectifier=false	view=1 0 0 0 0 1 0 -1 0
+cone-back.slicerpro	slicerpro2.txt	slicerpro	select=12-75	useRectifier=false	view=1 0 0 0 0 1 0 -1 0
+cone-skewed.slicerpro	slicerpro2.txt	slicerpro	select=78-125	useRectifier=false	view=.6 .8 0 -.48 .36 .8 .64 -.48 .6
+cone-hidden.slicerpro	slicerpro2.txt	slicerpro	select=78-125	useRectifier=false	view=1 0 0 0 0 1 0 -1 0	hidden=12-30
+surface.slicerpro	surface_intersection.txt	slicerpro	select=6-8	useRectifier=false	view=1 0 0 0 0 1 0 -1 0
+surface-tilted.slicerpro	surface_intersection.txt	slicerpro	select=6-8	useRectifier=false	view=.8 0 -.6 0 1 0 .6 0 .8
+symsplitter.slicerpro	symsplitter.txt	slicerpro	select=5-60	useRectifier=false	view=.6 .8 0 -.48 .36 .8 .64 -.48 .6
+32062.slicerpro	library/parts/32062.dat	slicerpro	select=40-60	useRectifier=false	view=.6 .8 0 -.48 .36 .8 .64 -.48 .6
+973p1b.slicerpro	library/parts/973p1b.dat	slicerpro	select=21	useRectifier=false
+both.lines2pattern	lines2pattern.txt	lines2pattern
+first.lines2pattern	lines2pattern.txt	lines2pattern	select=5-27
+second.lines2pattern	lines2pattern.txt	lines2pattern	select=30-66
+plain.lines2pattern	lines2pattern.txt	lines2pattern	select=5-21
+new.lines2pattern	lines2pattern.txt	lines2pattern	select=5-27	result=selection
+symsplitter-z.symsplitter	symsplitter.txt	symsplitter	splitPlane=0
+fulltest-z.symsplitter	fulltest.txt	symsplitter	splitPlane=0
+intersector-z.symsplitter	intersector.txt	symsplitter	splitPlane=0
+symsplitter-y.symsplitter	symsplitter.txt	symsplitter	splitPlane=1
+fulltest-y.symsplitter	fulltest.txt	symsplitter	splitPlane=1
+intersector-y.symsplitter	intersector.txt	symsplitter	splitPlane=1
+symsplitter-x.symsplitter	symsplitter.txt	symsplitter	splitPlane=2
+fulltest-x.symsplitter	fulltest.txt	symsplitter	splitPlane=2
+intersector-x.symsplitter	intersector.txt	symsplitter	splitPlane=2
+symsplitter-z-back.symsplitter	symsplitter.txt	symsplitter	splitPlane=3
+fulltest-z-back.symsplitter	fulltest.txt	symsplitter	splitPlane=3
+intersector-z-back.symsplitter	intersector.txt	symsplitter	splitPlane=3
+symsplitter-y-back.symsplitter	symsplitter.txt	symsplitter	splitPlane=4
+fulltest-y-back.symsplitter	fulltest.txt	symsplitter	splitPlane=4
+intersector-y-back.symsplitter	intersector.txt	symsplitter	splitPlane=4
+symsplitter-x-back.symsplitter	symsplitter.txt	symsplitter	splitPlane=5
+fulltest-x-back.symsplitter	fulltest.txt	symsplitter	splitPlane=5
+intersector-x-back.symsplitter	intersector.txt	symsplitter	splitPlane=5
+symsplitter-offset.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20
+symsplitter-snapped.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	precision=1
+symsplitter-coloured.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	colourise=true
+symsplitter-checked.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	validate=true	precision=.001
+symsplitter-checked-coloured.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	validate=true	colourise=true
+symsplitter-cut.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	cutAcross=true
+symsplitter-between-shown.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	hideLevel=1	result=shown
+symsplitter-front-shown.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	hideLevel=2	result=shown
+symsplitter-behind-shown.symsplitter	symsplitter.txt	symsplitter	splitPlane=2	offset=-20	hideLevel=3	result=shown
+mirror-cut.symsplitter	mirror.txt	symsplitter	splitPlane=2	cutAcross=true	offset=.5
+surface-cut.symsplitter	surface_intersection.txt	symsplitter	splitPlane=1	cutAcross=true
+intersector-cut.symsplitter	intersector.txt	symsplitter	splitPlane=0	cutAcross=true	offset=1
+3001-z.symsplitter	library/parts/3001.dat	symsplitter	colourise=true
+32062-x.symsplitter	library/parts/32062.dat	symsplitter	splitPlane=2	colourise=true	precision=.01
+32062-cut.symsplitter	library/parts/32062.dat	symsplitter	splitPlane=2	cutAcross=true
+973p1b-x.symsplitter	library/parts/973p1b.dat	symsplitter	splitPlane=2
+u9328ap02-y.symsplitter	library/parts/u9328ap02.dat	symsplitter	splitPlane=1	offset=10
+cw-z.symsplitter	cw.dat	symsplitter	splitPlane=0
+winding-x.symsplitter	winding.txt	symsplitter	splitPlane=2
+texmap-x.symsplitter	texmap_complete.txt	symsplitter	splitPlane=2
+pattern.linecrossing	lines2pattern.txt	linecrossing
+pattern-file.linecrossing	lines2pattern.txt	linecrossing	select=none
+intersector.linecrossing	intersector.txt	linecrossing
+symsplitter.linecrossing	symsplitter.txt	linecrossing
+fulltest.linecrossing	fulltest.txt	linecrossing	select=27-66
+3001.linecrossing	library/parts/3001.dat	linecrossing	select=none
+32062.linecrossing	library/parts/32062.dat	linecrossing	select=none
+pattern.linepiercing	lines2pattern.txt	linepiercing
+pattern-file.linepiercing	lines2pattern.txt	linepiercing	select=none
+intersector.linepiercing	intersector.txt	linepiercing
+symsplitter.linepiercing	symsplitter.txt	linepiercing
+fulltest.linepiercing	fulltest.txt	linepiercing	select=27-66
+3001.linepiercing	library/parts/3001.dat	linepiercing	select=none
+32062.linepiercing	library/parts/32062.dat	linepiercing	select=none
+two.linecrossing	lines2pattern.txt	linecrossing	select=19,22
+two-first.linecrossing	lines2pattern.txt	linecrossing	select=19,22	reference=first
+intersector-line.linepiercing	intersector.txt	linepiercing	select=7
+intersector-line-few.linepiercing	intersector.txt	linepiercing	select=7,10-15
+isecalc.overlaps	isecalc.txt	overlaps	scope=0	result=selection
+surface.overlaps	surface_intersection.txt	overlaps	scope=0	result=selection
+intersector.overlaps	intersector.txt	overlaps	scope=0	result=selection
+symsplitter.overlaps	symsplitter.txt	overlaps	scope=0	result=selection
+mirror.overlaps	mirror.txt	overlaps	scope=0	result=selection
+meshreduce.overlaps	meshreduce.txt	overlaps	scope=0	result=selection
+tjunction.overlaps	tjunctionfinder.txt	overlaps	scope=0	result=selection
+fulltest.overlaps	fulltest.txt	overlaps	scope=2	result=selection	select=27-66
+stud-grid.overlaps	stud-grid.txt	overlaps	scope=0	result=selection
+3001.overlaps	library/parts/3001.dat	overlaps	scope=0	result=selection
+32062.overlaps	library/parts/32062.dat	overlaps	scope=0	result=selection
+973p1b.overlaps	library/parts/973p1b.dat	overlaps	scope=0	result=selection
+u9411-f1.overlaps	library/parts/u9411-f1.dat	overlaps	scope=0	result=selection
+u9328ap02.overlaps	library/parts/u9328ap02.dat	overlaps	scope=0	result=selection
+slices.overlaps	slicerpro.txt	overlaps	scope=0	result=selection
+surface-few.overlaps	surface_intersection.txt	overlaps	scope=1	result=selection	select=6,14,21
+surface-among.overlaps	surface_intersection.txt	overlaps	scope=2	result=selection	select=6,7,14,21
+32062-few.overlaps	library/parts/32062.dat	overlaps	scope=1	result=selection	select=30-90
+32062-among.overlaps	library/parts/32062.dat	overlaps	scope=2	result=selection	select=30-90
+isecalc.isecalc	isecalc.txt	isecalc	scope=0
+surface.isecalc	surface_intersection.txt	isecalc	scope=0
+surface-few.isecalc	surface_intersection.txt	isecalc	select=6-8,14-17
+intersector.isecalc	intersector.txt	isecalc	scope=0
+intersector-own.isecalc	intersector.txt	isecalc
+symsplitter.isecalc	symsplitter.txt	isecalc	scope=0
+mirror.isecalc	mirror.txt	isecalc	scope=0
+meshreduce.isecalc	meshreduce.txt	isecalc	select=4-200
+tjunction.isecalc	tjunctionfinder.txt	isecalc	scope=0
+fulltest.isecalc	fulltest.txt	isecalc	select=27-66
+stud-grid.isecalc	stud-grid.txt	isecalc	scope=0
+3001.isecalc	library/parts/3001.dat	isecalc	scope=0
+32062.isecalc	library/parts/32062.dat	isecalc	scope=0
+973p1b.isecalc	library/parts/973p1b.dat	isecalc	scope=0
+u9411-f1.isecalc	library/parts/u9411-f1.dat	isecalc	scope=0
+u9328ap02.isecalc	library/parts/u9328ap02.dat	isecalc	select=30-300
+# Moving, adding, copying, deleting and typing numbers by hand.
+cw.middle.hand	cw.dat	handles	to=middle	select=4-6	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+4070.middle.hand	library/parts/4070.dat	handles	to=middle	select=19-26	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.middle.hand	library/parts/32062.dat	handles	to=middle	select=19,30-33	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+align-and-distribute.middle.hand	align-and-distribute.txt	handles	to=middle	select=9-14	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+2654a.middle.hand	library/parts/2654a.dat	handles	to=middle	select=28	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+cw.point.hand	cw.dat	handles	to=point	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.edge.hand	cw.dat	handles	to=edge	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.face.hand	cw.dat	handles	to=face	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.like-point.hand	cw.dat	handles	to=like-point	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.like-edge.hand	cw.dat	handles	to=like-edge	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.like-face.hand	cw.dat	handles	to=like-face	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+cw.toward-point.hand	cw.dat	handles	to=toward-point	select=none	handle=1.2 -.3 .1 1 0 0 0 1 0 0 0 1	result=handle
+4070.point.hand	library/parts/4070.dat	handles	to=point	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.edge.hand	library/parts/4070.dat	handles	to=edge	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.face.hand	library/parts/4070.dat	handles	to=face	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.like-point.hand	library/parts/4070.dat	handles	to=like-point	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.like-edge.hand	library/parts/4070.dat	handles	to=like-edge	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.like-face.hand	library/parts/4070.dat	handles	to=like-face	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+4070.toward-point.hand	library/parts/4070.dat	handles	to=toward-point	select=none	handle=4 9 -7 1 0 0 0 1 0 0 0 1	result=handle
+32062.point.hand	library/parts/32062.dat	handles	to=point	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.edge.hand	library/parts/32062.dat	handles	to=edge	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.face.hand	library/parts/32062.dat	handles	to=face	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.like-point.hand	library/parts/32062.dat	handles	to=like-point	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.like-edge.hand	library/parts/32062.dat	handles	to=like-edge	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.like-face.hand	library/parts/32062.dat	handles	to=like-face	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+32062.toward-point.hand	library/parts/32062.dat	handles	to=toward-point	select=none	handle=7 -4 1.5 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+surface_intersection.point.hand	surface_intersection.txt	handles	to=point	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.edge.hand	surface_intersection.txt	handles	to=edge	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.face.hand	surface_intersection.txt	handles	to=face	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.like-point.hand	surface_intersection.txt	handles	to=like-point	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.like-edge.hand	surface_intersection.txt	handles	to=like-edge	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.like-face.hand	surface_intersection.txt	handles	to=like-face	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+surface_intersection.toward-point.hand	surface_intersection.txt	handles	to=toward-point	select=none	handle=5 3 9 1 0 0 0 1 0 0 0 1	result=handle
+2654a.point.hand	library/parts/2654a.dat	handles	to=point	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.edge.hand	library/parts/2654a.dat	handles	to=edge	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.face.hand	library/parts/2654a.dat	handles	to=face	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.like-point.hand	library/parts/2654a.dat	handles	to=like-point	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.like-edge.hand	library/parts/2654a.dat	handles	to=like-edge	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.like-face.hand	library/parts/2654a.dat	handles	to=like-face	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+2654a.toward-point.hand	library/parts/2654a.dat	handles	to=toward-point	select=none	handle=9 5 -11 1 0 0 0 1 0 0 0 1	result=handle
+4070.chosen-point.hand	library/parts/4070.dat	handles	to=point	select=23-24	points=10 24 10;6 24 6;-6 24 6;-10 24 10	handle=4 9 -30 1 0 0 0 1 0 0 0 1	result=handle
+4070.chosen-edge.hand	library/parts/4070.dat	handles	to=edge	select=23-24	points=10 24 10;6 24 6;-6 24 6;-10 24 10	handle=4 9 -30 1 0 0 0 1 0 0 0 1	result=handle
+4070.chosen-face.hand	library/parts/4070.dat	handles	to=face	select=23-24	points=10 24 10;6 24 6;-6 24 6;-10 24 10	handle=4 9 -30 1 0 0 0 1 0 0 0 1	result=handle
+4070.chosen-like-face.hand	library/parts/4070.dat	handles	to=like-face	select=23-24	points=10 24 10;6 24 6;-6 24 6;-10 24 10	handle=4 9 -30 1 0 0 0 1 0 0 0 1	result=handle
+32062.subpart.hand	library/parts/32062.dat	handles	to=subpart	select=20	result=handle
+2654a.subpart.hand	library/parts/2654a.dat	handles	to=subpart	select=28	result=handle
+moveToManipulator.subpart.hand	moveToManipulator.txt	handles	to=subpart	select=9	result=handle
+4070.subpart.hand	library/parts/4070.dat	handles	to=subpart	select=33	result=handle
+cw.look0.hand	cw.dat	handles	to=view	select=none	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	result=handle
+cw.look1.hand	cw.dat	handles	to=view	select=none	handle=3 -4 5 1 0 0 0 1 0 0 0 1	result=handle
+cw.look2.hand	cw.dat	handles	to=view	select=none	handle=1 2 3 0 1 0 -1 0 0 0 0 1	result=handle
+32062.onto.hand	library/parts/32062.dat	onto-handles	select=20	unscaled=false	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+32062.onto-unscaled.hand	library/parts/32062.dat	onto-handles	select=20	unscaled=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+2654a.onto.hand	library/parts/2654a.dat	onto-handles	select=28	unscaled=false	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+2654a.onto-unscaled.hand	library/parts/2654a.dat	onto-handles	select=28	unscaled=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+moveToManipulator.onto.hand	moveToManipulator.txt	onto-handles	select=9	unscaled=false	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+moveToManipulator.onto-unscaled.hand	moveToManipulator.txt	onto-handles	select=9	unscaled=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+4070.onto.hand	library/parts/4070.dat	onto-handles	select=33	unscaled=false	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+4070.onto-unscaled.hand	library/parts/4070.dat	onto-handles	select=33	unscaled=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+3001.onto.hand	library/parts/3001.dat	onto-handles	select=20	unscaled=false	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+3001.onto-unscaled.hand	library/parts/3001.dat	onto-handles	select=20	unscaled=true	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1
+cw.move-x.hand	cw.dat	step	act=MOVE	axes=X	select=all	times=3
+cw.move-xz-turned.hand	cw.dat	step	act=MOVE	axes=XZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=.4 .25 22.5 1.1
+cw.move-global.hand	cw.dat	step	act=MOVE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+cw.rotate-y.hand	cw.dat	step	act=ROTATE	axes=Y	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=3
+cw.rotate-z90.hand	cw.dat	step	act=ROTATE	axes=Z	select=all	snap=1 1 90 1.1	back=true	handle=3 -4 5 1 0 0 0 1 0 0 0 1
+cw.rotate-global.hand	cw.dat	step	act=ROTATE	axes=X	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true	snap=1 1 11.25 1.1
+cw.roll.hand	cw.dat	step	act=ROTATE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	view=.8 0 .6 0 1 0 -.6 0 .8
+cw.scale-x.hand	cw.dat	step	act=SCALE	axes=X	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=2
+cw.scale-back.hand	cw.dat	step	act=SCALE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=1 1 22.5 1.25
+cw.scale-yz-global.hand	cw.dat	step	act=SCALE	axes=YZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+cw.copies.hand	cw.dat	step	act=MOVE	axes=Y	select=all	times=3	copy=true	snap=8 10 22.5 1.1
+cw.copy-rotate.hand	cw.dat	step	act=ROTATE	axes=Z	select=all	copy=true	snap=8 10 90 1.1
+3001.move-x.hand	library/parts/3001.dat	step	act=MOVE	axes=X	select=all	times=3
+3001.move-xz-turned.hand	library/parts/3001.dat	step	act=MOVE	axes=XZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=.4 .25 22.5 1.1
+3001.move-global.hand	library/parts/3001.dat	step	act=MOVE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+3001.rotate-y.hand	library/parts/3001.dat	step	act=ROTATE	axes=Y	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=3
+3001.rotate-z90.hand	library/parts/3001.dat	step	act=ROTATE	axes=Z	select=all	snap=1 1 90 1.1	back=true	handle=3 -4 5 1 0 0 0 1 0 0 0 1
+3001.rotate-global.hand	library/parts/3001.dat	step	act=ROTATE	axes=X	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true	snap=1 1 11.25 1.1
+3001.roll.hand	library/parts/3001.dat	step	act=ROTATE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	view=.8 0 .6 0 1 0 -.6 0 .8
+3001.scale-x.hand	library/parts/3001.dat	step	act=SCALE	axes=X	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=2
+3001.scale-back.hand	library/parts/3001.dat	step	act=SCALE	axes=XYZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=1 1 22.5 1.25
+3001.scale-yz-global.hand	library/parts/3001.dat	step	act=SCALE	axes=YZ	select=all	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+3001.copies.hand	library/parts/3001.dat	step	act=MOVE	axes=Y	select=all	times=3	copy=true	snap=8 10 22.5 1.1
+3001.copy-rotate.hand	library/parts/3001.dat	step	act=ROTATE	axes=Z	select=all	copy=true	snap=8 10 90 1.1
+32062.move-x.hand	library/parts/32062.dat	step	act=MOVE	axes=X	select=19-34	times=3
+32062.move-xz-turned.hand	library/parts/32062.dat	step	act=MOVE	axes=XZ	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=.4 .25 22.5 1.1
+32062.move-global.hand	library/parts/32062.dat	step	act=MOVE	axes=XYZ	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+32062.rotate-y.hand	library/parts/32062.dat	step	act=ROTATE	axes=Y	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=3
+32062.rotate-z90.hand	library/parts/32062.dat	step	act=ROTATE	axes=Z	select=19-34	snap=1 1 90 1.1	back=true	handle=3 -4 5 1 0 0 0 1 0 0 0 1
+32062.rotate-global.hand	library/parts/32062.dat	step	act=ROTATE	axes=X	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true	snap=1 1 11.25 1.1
+32062.roll.hand	library/parts/32062.dat	step	act=ROTATE	axes=XYZ	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	view=.8 0 .6 0 1 0 -.6 0 .8
+32062.scale-x.hand	library/parts/32062.dat	step	act=SCALE	axes=X	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=2
+32062.scale-back.hand	library/parts/32062.dat	step	act=SCALE	axes=XYZ	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=1 1 22.5 1.25
+32062.scale-yz-global.hand	library/parts/32062.dat	step	act=SCALE	axes=YZ	select=19-34	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+32062.copies.hand	library/parts/32062.dat	step	act=MOVE	axes=Y	select=19-34	times=3	copy=true	snap=8 10 22.5 1.1
+32062.copy-rotate.hand	library/parts/32062.dat	step	act=ROTATE	axes=Z	select=19-34	copy=true	snap=8 10 90 1.1
+fulltest.move-x.hand	fulltest.txt	step	act=MOVE	axes=X	select=28-34,40-65,68-92	times=3
+fulltest.move-xz-turned.hand	fulltest.txt	step	act=MOVE	axes=XZ	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=.4 .25 22.5 1.1
+fulltest.move-global.hand	fulltest.txt	step	act=MOVE	axes=XYZ	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+fulltest.rotate-y.hand	fulltest.txt	step	act=ROTATE	axes=Y	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=3
+fulltest.rotate-z90.hand	fulltest.txt	step	act=ROTATE	axes=Z	select=28-34,40-65,68-92	snap=1 1 90 1.1	back=true	handle=3 -4 5 1 0 0 0 1 0 0 0 1
+fulltest.rotate-global.hand	fulltest.txt	step	act=ROTATE	axes=X	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true	snap=1 1 11.25 1.1
+fulltest.roll.hand	fulltest.txt	step	act=ROTATE	axes=XYZ	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	view=.8 0 .6 0 1 0 -.6 0 .8
+fulltest.scale-x.hand	fulltest.txt	step	act=SCALE	axes=X	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	times=2
+fulltest.scale-back.hand	fulltest.txt	step	act=SCALE	axes=XYZ	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	back=true	snap=1 1 22.5 1.25
+fulltest.scale-yz-global.hand	fulltest.txt	step	act=SCALE	axes=YZ	select=28-34,40-65,68-92	handle=1.5 0 -2 .6 .8 0 -.8 .6 0 0 0 1	global=true
+fulltest.copies.hand	fulltest.txt	step	act=MOVE	axes=Y	select=28-34,40-65,68-92	times=3	copy=true	snap=8 10 22.5 1.1
+fulltest.copy-rotate.hand	fulltest.txt	step	act=ROTATE	axes=Z	select=28-34,40-65,68-92	copy=true	snap=8 10 90 1.1
+4070.neighbours.hand	library/parts/4070.dat	step	act=MOVE	axes=Y	select=23-24	adjacent=true
+4070.neighbours-point.hand	library/parts/4070.dat	step	act=MOVE	axes=XY	select=none	points=10 24 10;6 24 6	adjacent=true	snap=.5 .5 22.5 1.1
+4070.neighbours-rotate.hand	library/parts/4070.dat	step	act=ROTATE	axes=Y	select=23-26	adjacent=true
+cw.neighbours.hand	cw.dat	step	act=MOVE	axes=Y	select=4-6	adjacent=true
+fulltest.combined.hand	fulltest.txt	step	act=COMBINED	axes=Z	select=28-34,40-65,68-92	times=2
+3001.line0.hand	library/parts/3001.dat	add	kind=line	select=none	at=1 2 3 4 5 6.5
+3001.line0-colour.hand	library/parts/3001.dat	add	kind=line	select=none	at=1 2 3 4 5 6.5	colour=2
+3001.line1.hand	library/parts/3001.dat	add	kind=line	select=none	at=-40 0 -20 -40 24 -20
+3001.line1-colour.hand	library/parts/3001.dat	add	kind=line	select=none	at=-40 0 -20 -40 24 -20	colour=2
+3001.line2.hand	library/parts/3001.dat	add	kind=line	select=none	at=1 2 3 1 2 3
+3001.line2-colour.hand	library/parts/3001.dat	add	kind=line	select=none	at=1 2 3 1 2 3	colour=2
+3001.distance0.hand	library/parts/3001.dat	add	kind=distance	select=none	at=1 2 3 4 5 6.5
+3001.distance0-colour.hand	library/parts/3001.dat	add	kind=distance	select=none	at=1 2 3 4 5 6.5	colour=2
+3001.distance1.hand	library/parts/3001.dat	add	kind=distance	select=none	at=-40 0 -20 -40 24 -20
+3001.distance1-colour.hand	library/parts/3001.dat	add	kind=distance	select=none	at=-40 0 -20 -40 24 -20	colour=2
+3001.triangle0.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 10 0 0 0 10 0
+3001.triangle0-side.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 10 0 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.triangle0-turned.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 10 0 0 0 10 0	turned=true
+3001.triangle0-invalid.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 10 0 0 0 10 0	invalid=true
+3001.triangle1.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 0 10 0 10 0 0
+3001.triangle1-side.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 0 10 0 10 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.triangle1-turned.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 0 10 0 10 0 0	turned=true
+3001.triangle1-invalid.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 0 10 0 10 0 0	invalid=true
+3001.triangle2.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 1 0 0 2 0 0
+3001.triangle2-side.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 1 0 0 2 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.triangle2-turned.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 1 0 0 2 0 0	turned=true
+3001.triangle2-invalid.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=0 0 0 1 0 0 2 0 0	invalid=true
+3001.triangle3.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=-40 0 -20 -40 24 -20 40 24 -20
+3001.triangle3-side.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=-40 0 -20 -40 24 -20 40 24 -20	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.triangle3-turned.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=-40 0 -20 -40 24 -20 40 24 -20	turned=true
+3001.triangle3-invalid.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=-40 0 -20 -40 24 -20 40 24 -20	invalid=true
+3001.triangle4.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=1 2 3 -4 5 6 7 -8 .5
+3001.triangle4-side.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=1 2 3 -4 5 6 7 -8 .5	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.triangle4-turned.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=1 2 3 -4 5 6 7 -8 .5	turned=true
+3001.triangle4-invalid.hand	library/parts/3001.dat	add	kind=triangle	select=none	at=1 2 3 -4 5 6 7 -8 .5	invalid=true
+3001.angle0.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 10 0 0 0 10 0
+3001.angle0-side.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 10 0 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.angle0-turned.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 10 0 0 0 10 0	turned=true
+3001.angle0-invalid.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 10 0 0 0 10 0	invalid=true
+3001.angle1.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 0 10 0 10 0 0
+3001.angle1-side.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 0 10 0 10 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.angle1-turned.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 0 10 0 10 0 0	turned=true
+3001.angle1-invalid.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 0 10 0 10 0 0	invalid=true
+3001.angle2.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 1 0 0 2 0 0
+3001.angle2-side.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 1 0 0 2 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.angle2-turned.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 1 0 0 2 0 0	turned=true
+3001.angle2-invalid.hand	library/parts/3001.dat	add	kind=angle	select=none	at=0 0 0 1 0 0 2 0 0	invalid=true
+3001.quad0.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 0
+3001.quad0-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad0-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 0	turned=true
+3001.quad0-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 0	invalid=true
+3001.quad1.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 0 10 0 10 10 0 10 0 0
+3001.quad1-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 0 10 0 10 10 0 10 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad1-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 0 10 0 10 10 0 10 0 0	turned=true
+3001.quad1-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 0 10 0 10 10 0 10 0 0	invalid=true
+3001.quad2.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 10 0 10 0 0 0 10 0
+3001.quad2-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 10 0 10 0 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad2-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 10 0 10 0 0 0 10 0	turned=true
+3001.quad2-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 10 0 10 0 0 0 10 0	invalid=true
+3001.quad3.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 0 10 0 10 10 0
+3001.quad3-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 0 10 0 10 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad3-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 0 10 0 10 10 0	turned=true
+3001.quad3-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 0 10 0 10 10 0	invalid=true
+3001.quad4.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 2 2 0 0 10 0
+3001.quad4-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 2 2 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad4-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 2 2 0 0 10 0	turned=true
+3001.quad4-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 2 2 0 0 10 0	invalid=true
+3001.quad5.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 2 2 0 0 10 0 10 0 0
+3001.quad5-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 2 2 0 0 10 0 10 0 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad5-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 2 2 0 0 10 0 10 0 0	turned=true
+3001.quad5-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 2 2 0 0 10 0 10 0 0	invalid=true
+3001.quad6.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 4
+3001.quad6-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 4	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad6-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 4	turned=true
+3001.quad6-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 4	invalid=true
+3001.quad7.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 .2
+3001.quad7-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 .2	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad7-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 .2	turned=true
+3001.quad7-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 .2	invalid=true
+3001.quad8.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 5 0 0 10 0 0 0 10 0
+3001.quad8-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 5 0 0 10 0 0 0 10 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad8-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 5 0 0 10 0 0 0 10 0	turned=true
+3001.quad8-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=0 0 0 5 0 0 10 0 0 0 10 0	invalid=true
+3001.quad9.hand	library/parts/3001.dat	add	kind=quad	select=none	at=-40 0 -20 -40 24 -20 40 24 -20 40 0 -20
+3001.quad9-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=-40 0 -20 -40 24 -20 40 24 -20 40 0 -20	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad9-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=-40 0 -20 -40 24 -20 40 24 -20 40 0 -20	turned=true
+3001.quad9-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=-40 0 -20 -40 24 -20 40 24 -20 40 0 -20	invalid=true
+3001.quad10.hand	library/parts/3001.dat	add	kind=quad	select=none	at=1 0 0 0 0 1 0 5 1 1 5 0
+3001.quad10-side.hand	library/parts/3001.dat	add	kind=quad	select=none	at=1 0 0 0 0 1 0 5 1 1 5 0	view=0 0 1 0 1 0 -1 0 0	colour=4
+3001.quad10-turned.hand	library/parts/3001.dat	add	kind=quad	select=none	at=1 0 0 0 0 1 0 5 1 1 5 0	turned=true
+3001.quad10-invalid.hand	library/parts/3001.dat	add	kind=quad	select=none	at=1 0 0 0 0 1 0 5 1 1 5 0	invalid=true
+3001.conditional0.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=0 0 0 0 10 0 10 5 0 -10 5 3
+3001.conditional0-colour.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=0 0 0 0 10 0 10 5 0 -10 5 3	colour=2
+3001.conditional1.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=0 0 0 0 10 0 10 5 0 10 5 0
+3001.conditional1-colour.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=0 0 0 0 10 0 10 5 0 10 5 0	colour=2
+3001.conditional2.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=1 2 3 4 5 6 7 8 9 1 1 1
+3001.conditional2-colour.hand	library/parts/3001.dat	add	kind=conditional	select=none	at=1 2 3 4 5 6 7 8 9 1 1 1	colour=2
+cw.triangle.hand	cw.dat	add	kind=triangle	select=none	at=0 0 0 10 0 0 0 10 0
+cw.quad.hand	cw.dat	add	kind=quad	select=none	at=0 0 0 10 0 0 10 10 0 0 10 0
+4070.conditional-taken.hand	library/parts/4070.dat	add	kind=line	select=none	at=6 24 6 -6 24 6
+3001.point0.hand	library/parts/3001.dat	add	kind=point	select=none	at=1.5 -2 .25
+cw.point1.hand	cw.dat	add	kind=point	select=none	at=0 .001 -40
+cw.press0-line.hand	cw.dat	press	kind=line	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press0-distance.hand	cw.dat	press	kind=distance	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press0-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press0-angle.hand	cw.dat	press	kind=angle	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press0-quad.hand	cw.dat	press	kind=quad	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press0-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.95 -.1	to=1.1 .1	scale=100
+cw.press1-line.hand	cw.dat	press	kind=line	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press1-distance.hand	cw.dat	press	kind=distance	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press1-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press1-angle.hand	cw.dat	press	kind=angle	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press1-quad.hand	cw.dat	press	kind=quad	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press1-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.95 -.3	to=.7 .1	scale=100
+cw.press2-line.hand	cw.dat	press	kind=line	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press2-distance.hand	cw.dat	press	kind=distance	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press2-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press2-angle.hand	cw.dat	press	kind=angle	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press2-quad.hand	cw.dat	press	kind=quad	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press2-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.6 -.1	to=1.1 .1	scale=100
+cw.press3-line.hand	cw.dat	press	kind=line	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press3-distance.hand	cw.dat	press	kind=distance	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press3-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press3-angle.hand	cw.dat	press	kind=angle	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press3-quad.hand	cw.dat	press	kind=quad	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press3-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.6 -.1	to=1.1 .1	scale=20
+cw.press4-line.hand	cw.dat	press	kind=line	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press4-distance.hand	cw.dat	press	kind=distance	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press4-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press4-angle.hand	cw.dat	press	kind=angle	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press4-quad.hand	cw.dat	press	kind=quad	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press4-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.6 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-line.hand	cw.dat	press	kind=line	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-distance.hand	cw.dat	press	kind=distance	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-angle.hand	cw.dat	press	kind=angle	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-quad.hand	cw.dat	press	kind=quad	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press5-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1
+cw.press6-line.hand	cw.dat	press	kind=line	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press6-distance.hand	cw.dat	press	kind=distance	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press6-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press6-angle.hand	cw.dat	press	kind=angle	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press6-quad.hand	cw.dat	press	kind=quad	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press6-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.9 -.1	to=1.1 .1	scale=20	pixels=1	apart=.8
+cw.press7-line.hand	cw.dat	press	kind=line	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+cw.press7-distance.hand	cw.dat	press	kind=distance	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+cw.press7-triangle.hand	cw.dat	press	kind=triangle	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+cw.press7-angle.hand	cw.dat	press	kind=angle	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+cw.press7-quad.hand	cw.dat	press	kind=quad	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+cw.press7-conditional.hand	cw.dat	press	kind=conditional	select=none	from=.72 -.3	to=1.1 .1	scale=100	pixels=1	apart=.42
+4070.press0-line.hand	library/parts/4070.dat	press	kind=line	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press0-distance.hand	library/parts/4070.dat	press	kind=distance	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press0-triangle.hand	library/parts/4070.dat	press	kind=triangle	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press0-angle.hand	library/parts/4070.dat	press	kind=angle	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press0-quad.hand	library/parts/4070.dat	press	kind=quad	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press0-conditional.hand	library/parts/4070.dat	press	kind=conditional	select=none	from=5.5 23	to=6.5 25	scale=10	pixels=1
+4070.press1-line.hand	library/parts/4070.dat	press	kind=line	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press1-distance.hand	library/parts/4070.dat	press	kind=distance	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press1-triangle.hand	library/parts/4070.dat	press	kind=triangle	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press1-angle.hand	library/parts/4070.dat	press	kind=angle	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press1-quad.hand	library/parts/4070.dat	press	kind=quad	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press1-conditional.hand	library/parts/4070.dat	press	kind=conditional	select=none	from=5.5 19	to=10.5 25	scale=10
+4070.press2-line.hand	library/parts/4070.dat	press	kind=line	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press2-distance.hand	library/parts/4070.dat	press	kind=distance	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press2-triangle.hand	library/parts/4070.dat	press	kind=triangle	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press2-angle.hand	library/parts/4070.dat	press	kind=angle	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press2-quad.hand	library/parts/4070.dat	press	kind=quad	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press2-conditional.hand	library/parts/4070.dat	press	kind=conditional	select=none	from=9 23	to=11 25	scale=10	pixels=1
+4070.press3-line.hand	library/parts/4070.dat	press	kind=line	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press3-distance.hand	library/parts/4070.dat	press	kind=distance	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press3-triangle.hand	library/parts/4070.dat	press	kind=triangle	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press3-angle.hand	library/parts/4070.dat	press	kind=angle	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press3-quad.hand	library/parts/4070.dat	press	kind=quad	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press3-conditional.hand	library/parts/4070.dat	press	kind=conditional	select=none	from=-10.5 23.5	to=10.5 24.5	scale=10
+4070.press4-line.hand	library/parts/4070.dat	press	kind=line	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+4070.press4-distance.hand	library/parts/4070.dat	press	kind=distance	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+4070.press4-triangle.hand	library/parts/4070.dat	press	kind=triangle	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+4070.press4-angle.hand	library/parts/4070.dat	press	kind=angle	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+4070.press4-quad.hand	library/parts/4070.dat	press	kind=quad	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+4070.press4-conditional.hand	library/parts/4070.dat	press	kind=conditional	select=none	from=5.5 23	to=10.5 25	scale=10	pixels=1	apart=5
+cw.paste0.hand	cw.dat	paste	select=4-6
+cw.delete0.hand	cw.dat	delete	select=4-6	adjacent=false
+cw.delete0-adjacent.hand	cw.dat	delete	select=4-6	adjacent=true
+3001.paste0.hand	library/parts/3001.dat	paste	select=all
+3001.delete0.hand	library/parts/3001.dat	delete	select=all	adjacent=false
+3001.delete0-adjacent.hand	library/parts/3001.dat	delete	select=all	adjacent=true
+3001.paste1.hand	library/parts/3001.dat	paste	select=20
+3001.delete1.hand	library/parts/3001.dat	delete	select=20	adjacent=false
+3001.delete1-adjacent.hand	library/parts/3001.dat	delete	select=20	adjacent=true
+3001.paste2.hand	library/parts/3001.dat	paste	select=21
+3001.delete2.hand	library/parts/3001.dat	delete	select=21	adjacent=false
+3001.delete2-adjacent.hand	library/parts/3001.dat	delete	select=21	adjacent=true
+2654a.paste0.hand	library/parts/2654a.dat	paste	select=28
+2654a.delete0.hand	library/parts/2654a.dat	delete	select=28	adjacent=false
+2654a.delete0-adjacent.hand	library/parts/2654a.dat	delete	select=28	adjacent=true
+2654a.paste1.hand	library/parts/2654a.dat	paste	select=30,33-34
+2654a.delete1.hand	library/parts/2654a.dat	delete	select=30,33-34	adjacent=false
+2654a.delete1-adjacent.hand	library/parts/2654a.dat	delete	select=30,33-34	adjacent=true
+2654a.paste2.hand	library/parts/2654a.dat	paste	select=all
+2654a.delete2.hand	library/parts/2654a.dat	delete	select=all	adjacent=false
+2654a.delete2-adjacent.hand	library/parts/2654a.dat	delete	select=all	adjacent=true
+stud-grid.paste0.hand	stud-grid.txt	paste	select=9,13-14
+stud-grid.delete0.hand	stud-grid.txt	delete	select=9,13-14	adjacent=false
+stud-grid.delete0-adjacent.hand	stud-grid.txt	delete	select=9,13-14	adjacent=true
+stud-grid.paste1.hand	stud-grid.txt	paste	select=all
+stud-grid.delete1.hand	stud-grid.txt	delete	select=all	adjacent=false
+stud-grid.delete1-adjacent.hand	stud-grid.txt	delete	select=all	adjacent=true
+32062.paste0.hand	library/parts/32062.dat	paste	select=19-40
+32062.delete0.hand	library/parts/32062.dat	delete	select=19-40	adjacent=false
+32062.delete0-adjacent.hand	library/parts/32062.dat	delete	select=19-40	adjacent=true
+fulltest.paste0.hand	fulltest.txt	paste	select=all
+fulltest.delete0.hand	fulltest.txt	delete	select=all	adjacent=false
+fulltest.delete0-adjacent.hand	fulltest.txt	delete	select=all	adjacent=true
+winding.paste0.hand	winding.txt	paste	select=11-14
+winding.delete0.hand	winding.txt	delete	select=11-14	adjacent=false
+winding.delete0-adjacent.hand	winding.txt	delete	select=11-14	adjacent=true
+4070.paste-points.hand	library/parts/4070.dat	paste	select=none	points=10 24 10;6 24 6;-6 24 6;-10 24 10
+4070.paste-point.hand	library/parts/4070.dat	paste	select=none	points=10 24 10
+4070.delete-points.hand	library/parts/4070.dat	delete	select=none	points=10 24 10;6 24 6;-6 24 6;-10 24 10	adjacent=false
+4070.delete-point.hand	library/parts/4070.dat	delete	select=none	points=10 24 10	adjacent=false
+4070.delete-points-adjacent.hand	library/parts/4070.dat	delete	select=none	points=10 24 10;6 24 6;-6 24 6;-10 24 10	adjacent=true
+4070.delete-point-adjacent.hand	library/parts/4070.dat	delete	select=none	points=10 24 10	adjacent=true
+4070.field-line.hand	library/parts/4070.dat	fields	line=18	select=none	numbers=6 24.5 6 -6 24 6 0 0 0 0 0 0	adjacent=false
+4070.field-quad.hand	library/parts/4070.dat	fields	line=23	select=none	numbers=10 24 10 6 24 6 -6 24 6 -10 20 11.125	adjacent=false
+4070.field-line-adjacent.hand	library/parts/4070.dat	fields	line=18	select=none	numbers=6 24.5 6 -6 24 6 0 0 0 0 0 0	adjacent=true
+4070.field-quad-adjacent.hand	library/parts/4070.dat	fields	line=23	select=none	numbers=10 24 10 6 24 6 -6 24 6 -10 20 11.125	adjacent=true
+32062.field-subpart.hand	library/parts/32062.dat	fields	line=20	select=none	numbers=12.5 0 0 0 6.5 0 -1 0 0 0 0 1
+32062.field-flat.hand	library/parts/32062.dat	fields	line=20	select=none	numbers=12.5 0 0 0 6.5 0 0 0 0 0 0 1
+3001.angle0-30.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 10 0 0 0 10 0	select=none	angle=30
+3001.angle0-77.5.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 10 0 0 0 10 0	select=none	angle=77.5
+3001.angle0-120.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 10 0 0 0 10 0	select=none	angle=120
+3001.angle0-locked.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 10 0 0 0 10 0	select=none	angle=50	locked=true
+3001.angle0-length.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 10 0 0 0 10 0	select=none	length=12.5
+3001.angle1-30.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 1 2 3 -4 5 6 7 -8 .5	select=none	angle=30
+3001.angle1-77.5.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 1 2 3 -4 5 6 7 -8 .5	select=none	angle=77.5
+3001.angle1-120.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 1 2 3 -4 5 6 7 -8 .5	select=none	angle=120
+3001.angle1-locked.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 1 2 3 -4 5 6 7 -8 .5	select=none	angle=50	locked=true
+3001.angle1-length.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 1 2 3 -4 5 6 7 -8 .5	select=none	length=12.5
+3001.angle2-30.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 0 0 10 5 5 5	select=none	angle=30
+3001.angle2-77.5.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 0 0 10 5 5 5	select=none	angle=77.5
+3001.angle2-120.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 0 0 10 5 5 5	select=none	angle=120
+3001.angle2-locked.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 0 0 10 5 5 5	select=none	angle=50	locked=true
+3001.angle2-length.hand	library/parts/3001.dat	fields	with=0 !LPE PROTRACTOR 16 0 0 0 0 0 10 5 5 5	select=none	length=12.5
+stud-grid.length.hand	stud-grid.txt	fields	line=13	select=none	length=12.5
+3001.length.hand	library/parts/3001.dat	fields	with=0 !LPE DISTANCE 16 1 2 3 -4 5 6	select=none	length=3
+4070.length-adjacent.hand	library/parts/4070.dat	fields	with=0 !LPE DISTANCE 16 6 24 6 -6 24 6	select=none	length=6	adjacent=true
+# Making something new: primitives, primitives with finer curves, rings and cones, text.
+circle.quarter.primitive	cw.dat	primitive	type=0
+circle.whole.primitive	cw.dat	primitive	type=0	segments=16
+circle.48.primitive	cw.dat	primitive	type=0	divisions=48	segments=10
+circle.8.primitive	cw.dat	primitive	type=0	divisions=8	segments=2
+ring.quarter.primitive	cw.dat	primitive	type=1
+ring.whole.primitive	cw.dat	primitive	type=1	segments=16
+ring.48.primitive	cw.dat	primitive	type=1	divisions=48	segments=10
+ring.8.primitive	cw.dat	primitive	type=1	divisions=8	segments=2
+ring.cw.primitive	cw.dat	primitive	type=1	ccw=false
+cone.quarter.primitive	cw.dat	primitive	type=2
+cone.whole.primitive	cw.dat	primitive	type=2	segments=16
+cone.48.primitive	cw.dat	primitive	type=2	divisions=48	segments=10
+cone.8.primitive	cw.dat	primitive	type=2	divisions=8	segments=2
+cone.cw.primitive	cw.dat	primitive	type=2	ccw=false
+cyli.quarter.primitive	cw.dat	primitive	type=4
+cyli.whole.primitive	cw.dat	primitive	type=4	segments=16
+cyli.48.primitive	cw.dat	primitive	type=4	divisions=48	segments=10
+cyli.8.primitive	cw.dat	primitive	type=4	divisions=8	segments=2
+cyli.cw.primitive	cw.dat	primitive	type=4	ccw=false
+cyli2.quarter.primitive	cw.dat	primitive	type=-4
+cyli2.whole.primitive	cw.dat	primitive	type=-4	segments=16
+cyli2.48.primitive	cw.dat	primitive	type=-4	divisions=48	segments=10
+cyli2.8.primitive	cw.dat	primitive	type=-4	divisions=8	segments=2
+cyli2.cw.primitive	cw.dat	primitive	type=-4	ccw=false
+cyls.quarter.primitive	cw.dat	primitive	type=-5
+cyls.whole.primitive	cw.dat	primitive	type=-5	segments=16
+cyls.48.primitive	cw.dat	primitive	type=-5	divisions=48	segments=10
+cyls.8.primitive	cw.dat	primitive	type=-5	divisions=8	segments=2
+cyls.cw.primitive	cw.dat	primitive	type=-5	ccw=false
+cyls2.quarter.primitive	cw.dat	primitive	type=-6
+cyls2.whole.primitive	cw.dat	primitive	type=-6	segments=16
+cyls2.48.primitive	cw.dat	primitive	type=-6	divisions=48	segments=10
+cyls2.8.primitive	cw.dat	primitive	type=-6	divisions=8	segments=2
+cyls2.cw.primitive	cw.dat	primitive	type=-6	ccw=false
+cylh.quarter.primitive	cw.dat	primitive	type=-7
+cylh.whole.primitive	cw.dat	primitive	type=-7	segments=16
+cylh.48.primitive	cw.dat	primitive	type=-7	divisions=48	segments=10
+cylh.8.primitive	cw.dat	primitive	type=-7	divisions=8	segments=2
+cylh.cw.primitive	cw.dat	primitive	type=-7	ccw=false
+edgh.quarter.primitive	cw.dat	primitive	type=-8
+edgh.whole.primitive	cw.dat	primitive	type=-8	segments=16
+edgh.48.primitive	cw.dat	primitive	type=-8	divisions=48	segments=10
+edgh.8.primitive	cw.dat	primitive	type=-8	divisions=8	segments=2
+disc.quarter.primitive	cw.dat	primitive	type=5
+disc.whole.primitive	cw.dat	primitive	type=5	segments=16
+disc.48.primitive	cw.dat	primitive	type=5	divisions=48	segments=10
+disc.8.primitive	cw.dat	primitive	type=5	divisions=8	segments=2
+disc.cw.primitive	cw.dat	primitive	type=5	ccw=false
+ndis.quarter.primitive	cw.dat	primitive	type=6
+ndis.whole.primitive	cw.dat	primitive	type=6	segments=16
+ndis.48.primitive	cw.dat	primitive	type=6	divisions=48	segments=10
+ndis.8.primitive	cw.dat	primitive	type=6	divisions=8	segments=2
+ndis.cw.primitive	cw.dat	primitive	type=6	ccw=false
+tndis.quarter.primitive	cw.dat	primitive	type=7
+tndis.48.primitive	cw.dat	primitive	type=7	divisions=48	segments=10
+tndis.8.primitive	cw.dat	primitive	type=7	divisions=8	segments=2
+tndis.cw.primitive	cw.dat	primitive	type=7	ccw=false
+chrd.quarter.primitive	cw.dat	primitive	type=8
+chrd.whole.primitive	cw.dat	primitive	type=8	segments=16
+chrd.48.primitive	cw.dat	primitive	type=8	divisions=48	segments=10
+chrd.8.primitive	cw.dat	primitive	type=8	divisions=8	segments=2
+chrd.cw.primitive	cw.dat	primitive	type=8	ccw=false
+tang.quarter.primitive	cw.dat	primitive	type=9
+tang.whole.primitive	cw.dat	primitive	type=9	segments=16
+tang.48.primitive	cw.dat	primitive	type=9	divisions=48	segments=10
+tang.cw.primitive	cw.dat	primitive	type=9	ccw=false
+circle.12.primitive	cw.dat	primitive	type=0	divisions=12	segments=5
+disc.360.primitive	cw.dat	primitive	type=5	divisions=360	segments=271
+sphe.primitive	cw.dat	primitive	type=-9	segments=2
+sphe.48.primitive	cw.dat	primitive	type=-9	divisions=48	segments=6
+ring.size.primitive	cw.dat	primitive	type=1	size=2.5	width=0.75
+ring.large.primitive	cw.dat	primitive	type=1	size=12	segments=8
+cone.size.primitive	cw.dat	primitive	type=2	size=2.5	width=0.75
+cone.large.primitive	cw.dat	primitive	type=2	size=12	segments=8
+torus.inside.primitive	cw.dat	primitive	type=3	side=0
+torus.inside.whole.primitive	cw.dat	primitive	type=3	side=0	segments=16
+torus.inside.48.primitive	cw.dat	primitive	type=3	side=0	divisions=48	segments=12	across=48	major=10	minor=3
+torus.inside.mixed.primitive	cw.dat	primitive	type=3	side=0	divisions=48	segments=8	across=8	major=7	minor=2
+torus.outside.primitive	cw.dat	primitive	type=3	side=1
+torus.outside.whole.primitive	cw.dat	primitive	type=3	side=1	segments=16
+torus.outside.fat.primitive	cw.dat	primitive	type=3	side=1	major=2	minor=5
+torus.outside.48.primitive	cw.dat	primitive	type=3	side=1	divisions=48	segments=12	across=48	major=10	minor=3
+torus.outside.mixed.primitive	cw.dat	primitive	type=3	side=1	divisions=48	segments=8	across=8	major=7	minor=2
+torus.tube.primitive	cw.dat	primitive	type=3	side=2
+torus.tube.whole.primitive	cw.dat	primitive	type=3	side=2	segments=16
+torus.tube.fat.primitive	cw.dat	primitive	type=3	side=2	major=2	minor=5
+torus.tube.48.primitive	cw.dat	primitive	type=3	side=2	divisions=48	segments=12	across=48	major=10	minor=3
+torus.tube.mixed.primitive	cw.dat	primitive	type=3	side=2	divisions=48	segments=8	across=8	major=7	minor=2
+torus.99.primitive	cw.dat	primitive	type=3	segments=6
+torus.unit.primitive	cw.dat	primitive	type=3	side=2	minor=2	segments=1
+torus.cw.primitive	cw.dat	primitive	type=3	ccw=false
+q8.substitute	cw.dat	substitute	quality=8
+q24.substitute	cw.dat	substitute	quality=24
+q48.substitute	cw.dat	substitute	quality=48
+q56.substitute	cw.dat	substitute	quality=56
+q96.substitute	cw.dat	substitute	quality=96
+ring.ringsandcones	cw.dat	ringsandcones	radius1=3	radius2=7
+ring.usual.ringsandcones	cw.dat	ringsandcones
+ring.swapped.ringsandcones	cw.dat	ringsandcones	radius1=7	radius2=3
+ring.fraction.ringsandcones	cw.dat	ringsandcones	radius1=4.25	radius2=9.6
+ring.many.ringsandcones	cw.dat	ringsandcones	radius1=1	radius2=37.5
+ring.near.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.2
+ring.large.ringsandcones	cw.dat	ringsandcones	radius1=200	radius2=361
+ring.small.ringsandcones	cw.dat	ringsandcones	radius1=.3	radius2=.75
+ring.half.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	angle=23
+ring.eighth.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	angle=5
+ring.few.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	angle=26
+ring.48.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	usingHiRes=true
+ring.48.part.ringsandcones	cw.dat	ringsandcones	radius1=10	radius2=24	angle=1	usingHiRes=true
+ring.any.ringsandcones	cw.dat	ringsandcones	radius1=6.3	radius2=17.9	usingExistingPrimitives=false
+ring.any.48.ringsandcones	cw.dat	ringsandcones	radius1=6.3	radius2=17.9	angle=10	usingHiRes=true	usingExistingPrimitives=false
+cone.ringsandcones	cw.dat	ringsandcones	radius1=3	radius2=7	height=5	usingCones=true
+cone.usual.ringsandcones	cw.dat	ringsandcones	usingCones=true
+cone.fraction.ringsandcones	cw.dat	ringsandcones	radius1=4.25	radius2=9.6	height=2.75	usingCones=true
+cone.half.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	height=20	angle=23	usingCones=true
+cone.48.ringsandcones	cw.dat	ringsandcones	radius1=6	radius2=14.5	height=8	usingCones=true	usingHiRes=true
+cone.any.ringsandcones	cw.dat	ringsandcones	radius1=6.3	radius2=17.9	height=.5	usingCones=true	usingExistingPrimitives=false
+cone.any.48.ringsandcones	cw.dat	ringsandcones	radius1=20	radius2=33	height=12	angle=4	usingCones=true	usingExistingPrimitives=false	usingHiRes=true
+ring.disc.ringsandcones	cw.dat	ringsandcones	radius1=0	radius2=6.5
+ring.disc.48.ringsandcones	cw.dat	ringsandcones	radius1=6.5	radius2=0	angle=11	usingHiRes=true
+ring.disc.missing.ringsandcones	cw.dat	ringsandcones	radius1=0	radius2=6.5	angle=10	usingHiRes=true
+ring.disc.nothing.ringsandcones	cw.dat	ringsandcones	radius1=0	radius2=6.5	angle=10	usingHiRes=true	creatingNothingOnNoSolution=true
+cone.full.ringsandcones	cw.dat	ringsandcones	radius1=0	radius2=8	height=3	usingCones=true
+cone.full.missing.ringsandcones	cw.dat	ringsandcones	radius1=0	radius2=8	height=3	angle=4	usingCones=true	usingHiRes=true
+ring.surfaces.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01
+ring.surfaces.part.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01	angle=11
+ring.surfaces.48.ringsandcones	cw.dat	ringsandcones	radius1=2.1234	radius2=2.13	angle=6	usingHiRes=true
+ring.nothing.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01	creatingNothingOnNoSolution=true
+ring.same.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5
+cone.surfaces.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01	height=4	usingCones=true
+cone.surfaces.part.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01	height=4	angle=17	usingCones=true
+cone.nothing.ringsandcones	cw.dat	ringsandcones	radius1=5	radius2=5.01	usingCones=true	creatingNothingOnNoSolution=true
+one.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=gLeo
+each.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=gLeo	mode=0
+none.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=gLeo	mode=1
+holes.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=@B8&%
+holes.none.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=@B8&%	mode=1
+holes.each.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=@B8&%	mode=0
+spaces.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=/A b c
+round.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=QOSC0369	mode=1
+low.first.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=.A
+smooth.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=qR	flatness=.02
+smooth.none.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=qR	flatness=.02	mode=1
+coarse.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=qR	flatness=5
+limit.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=S	flatness=0	mode=1
+margin.none.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=iH!	margin=0
+margin.wide.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=iH!	margin=30	mode=0
+height.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=iH!	height=7
+height.one.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=iH!	height=1
+size.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=bed	fontSize=11
+size.large.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=bed	fontSize=200	mode=1
+missing.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=ÄH中
+dots.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=j;i:	mode=1
+long.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=(jumbled) text: the quick brown fox jumps over the lazy dog 0123456789	mode=2
+exact.txt2dat	cw.dat	txt2dat	font=crates/tools/fonts/JetBrainsMono-Regular.ttf	text=S	flatness=.001	mode=1
+views.texture-places	samples/views.txt	texture-places
+views.texture-problems	samples/views.txt	texture-problems
+views.pictures	samples/views.txt	pictures
+data_metacommand.pictures	data_metacommand.txt	pictures
+checker.embed	checker.png	embed
+views.embed	samples/views.txt	embed
+views.measures	samples/views.txt	measures
+stud-grid.measures	stud-grid.txt	measures
+views.conditionals	samples/views.txt	conditionals
+full-point.select-pick	fulltest.txt	select-pick	turn=30,25	from=-21.8103,1.5504	select=none	result=selection
+full-point-again.select-pick	fulltest.txt	select-pick	turn=30,25	from=-21.8103,1.5504	ctrl=true	select=28	points=-10 10 26.3	result=selection
+full-point-more.select-pick	fulltest.txt	select-pick	turn=30,25	from=-21.8103,1.5504	ctrl=true	select=28	result=selection
+full-point-only.select-pick	fulltest.txt	select-pick	turn=30,25	from=-21.8103,1.5504	select=28	result=selection
+full-point-covered.select-pick	fulltest.txt	select-pick	turn=30,25	from=-14.4897,-9.9957	select=none	result=selection
+full-point-through.select-pick	fulltest.txt	select-pick	turn=30,25	from=-31.8103,-5.7695	through=true	select=none	result=selection
+full-points.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=20,60	select=none	result=selection
+full-points-through.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=20,60	through=true	select=none	result=selection
+full-points-hidden.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=60,60	hide=40-45	select=none	result=selection
+full-points-more.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=20,60	ctrl=true	points=-10 10 26.3;45.15 10 10	select=none	result=selection
+full-points-toggled.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=20,60	ctrl=true	alt=true	points=-10 10 26.3;45.15 10 10	select=none	result=selection
+full-points-completed.select-pick	fulltest.txt	select-pick	turn=30,25	from=-60,-60	to=60,60	adjacent=true	select=none	result=selection
+axle-points.select-pick	library/parts/32062.dat	select-pick	turn=30,25	from=-12,-8	to=9,8	select=none	result=selection
+axle-points-controls.select-pick	library/parts/32062.dat	select-pick	turn=30,25	from=-12,-8	to=9,8	controls=true	select=none	result=selection
+axle-points-flat.select-pick	library/parts/32062.dat	select-pick	turn=0,0	from=-12,-8	to=9,8	select=none	result=selection
+head-points.select-pick	library/parts/3626bp01.dat	select-pick	turn=30,25	from=-5,-3	to=20,30	select=none	result=selection
+head-points-completed.select-pick	library/parts/3626bp01.dat	select-pick	turn=10,5	from=-20,-10	to=20,30	adjacent=true	select=none	result=selection
+full-edge.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-13.15,-0.5627	select=none	result=selection
+full-edge-again.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-13.15,-0.5627	ctrl=true	select=30,28	result=selection
+full-edge-corner.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-21.8103,1.5504	select=none	result=selection
+full-edge-none.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-13.15,-0.5627	lines=false	condlines=false	select=28	result=selection
+full-edge-other.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-13.15,-0.5627	lines=false	select=28	result=selection
+full-edges.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-60,-60	to=20,60	select=none	result=selection
+full-edges-through.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-60,-60	to=20,60	through=true	select=none	result=selection
+full-edges-more.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-60,-60	to=20,60	ctrl=true	select=30,40	result=selection
+full-edges-toggled.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-60,-60	to=20,60	ctrl=true	alt=true	select=30,40	condlines=false	result=selection
+full-edges-corner.select-pick	fulltest.txt	select-pick	turn=30,25	aim=edges	from=-22.6763,2.668	to=-20.9442,0.886	select=none	result=selection
+axle-edges.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=edges	from=-12,-8	to=9,8	select=none	result=selection
+axle-edges-lines.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=edges	from=-12,-8	to=9,8	condlines=false	select=none	result=selection
+axle-edges-condlines.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=edges	from=-12,-8	to=9,8	lines=false	select=none	result=selection
+axle-edges-hidden.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=edges	from=-12,-8	to=9,8	hide=20,96	select=none	result=selection
+full-face.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-15.7481,-10.8044	select=none	result=selection
+full-face-again.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-15.7481,-10.8044	ctrl=true	select=44,30	result=selection
+full-face-hidden.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-15.7481,-10.8044	hide=44	select=none	result=selection
+full-face-kind.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-15.7481,-10.8044	quads=false	select=30	result=selection
+full-face-none.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-15.7481,-10.8044	quads=false	triangles=false	select=30	result=selection
+full-face-corner.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-21.8103,1.5504	select=none	result=selection
+full-faces.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-60,-60	to=20,60	select=none	result=selection
+full-faces-more.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-60,-60	to=20,60	ctrl=true	select=30,44	result=selection
+full-faces-toggled.select-pick	fulltest.txt	select-pick	turn=30,25	aim=faces	from=-60,-60	to=20,60	ctrl=true	alt=true	select=30,44	result=selection
+axle-face.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=faces	from=-7.054,5.3255	select=none	result=selection
+axle-faces.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=faces	from=-12,-8	to=9,8	select=none	result=selection
+head-faces-triangles.select-pick	library/parts/3626bp01.dat	select-pick	turn=30,25	aim=faces	from=-15,-3	to=20,30	quads=false	select=none	result=selection
+head-faces-inside.select-pick	library/parts/3626bp01.dat	select-pick	turn=30,25	aim=faces	from=-15,-3	to=20,30	select=28#0,28#1,30	ctrl=true	result=selection
+axle-subpart.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=subparts	from=-17.4937,0.6432	select=none	result=selection
+axle-subparts.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=subparts	from=-30,-15	to=2,15	select=none	result=selection
+empty-subparts-more.select-pick	empty_subfiles.txt	select-pick	turn=30,25	aim=subparts	from=-3,-6	to=3,6	ctrl=true	select=9,17	result=selection
+axle-subparts-kinds.select-pick	library/parts/32062.dat	select-pick	turn=30,25	aim=subparts	from=-30,-15	to=2,15	lines=false	vertices=false	select=none	result=selection
+empty-subpart.select-pick	empty_subfiles.txt	select-pick	turn=30,25	aim=subparts	from=0,1.8126	select=none	result=selection
+empty-subparts.select-pick	empty_subfiles.txt	select-pick	turn=30,25	aim=subparts	from=-3,-6	to=3,6	through=true	select=none	result=selection
+# solids and sweeping
+complex_csg.solids	complex_csg.txt	solids
+complex_csg.reduced.solids	complex_csg.txt	solids	reduced=true
+fulltest.solids	fulltest.txt	solids
+fulltest.reduced.solids	fulltest.txt	solids	reduced=true
+csg_mesh_csg_extrude.solids	csg_mesh_csg_extrude.txt	solids
+csg_mesh_csg_extrude.reduced.solids	csg_mesh_csg_extrude.txt	solids	reduced=true
+solid.cuboid.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cuboid-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cuboid-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.cuboid-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.ellipsoid.solids	complex_csg.txt	solids	text=0 !LPE CSG_ELLIPSOID a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.ellipsoid-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_ELLIPSOID a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.ellipsoid-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.ellipsoid-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.ellipsoid2.solids	complex_csg.txt	solids	text=0 !LPE CSG_ELLIPSOID2 a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.ellipsoid2-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_ELLIPSOID2 a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.ellipsoid2-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID2 b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.ellipsoid2-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID2 b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.quad.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUAD a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.quad-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUAD a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.quad-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_QUAD b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.quad-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_QUAD b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.cylinder.solids	complex_csg.txt	solids	text=0 !LPE CSG_CYLINDER a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cylinder-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_CYLINDER a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cylinder-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.cylinder-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.circle.solids	complex_csg.txt	solids	text=0 !LPE CSG_CIRCLE a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.circle-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_CIRCLE a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.circle-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CIRCLE b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.circle-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CIRCLE b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.cone.solids	complex_csg.txt	solids	text=0 !LPE CSG_CONE a 4 1 2 3 4 1 0 0 3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cone-mirrored.solids	complex_csg.txt	solids	text=0 !LPE CSG_CONE a 0x2FF8000 1 2 3 4 1 0 0 -3 .5 .25 0 5|0 !LPE CSG_COMPILE a
+solid.cone-cut.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CONE b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.cone-cut-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CONE b 16 3 -4 5 8 1 0 0 7 2 1 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.quality-1.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 1|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-2.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 2|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-3.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 3|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-4.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 4|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-7.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 7|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-18.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 18|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-48.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 48|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-0.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 0|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-49.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 49|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-x.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY x|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.quality-8.0.solids	complex_csg.txt	solids	text=0 !LPE CSG_QUALITY 8.0|0 !LPE CSG_ELLIPSOID a 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_ELLIPSOID2 b 3 20 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CYLINDER c 4 40 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CONE d 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CIRCLE e 5 60 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d|0 !LPE CSG_COMPILE e
+solid.union.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-other-way.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_UNION b a c|0 !LPE CSG_COMPILE c
+solid.union-apart.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 40 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-same.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-touching.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 20 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-flush.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 5 0 5 10 0 0 0 10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-inside.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID b 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.union-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.difference.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-other-way.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_DIFFERENCE b a c|0 !LPE CSG_COMPILE c
+solid.difference-apart.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 40 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-same.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-touching.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 20 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-flush.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 5 0 5 10 0 0 0 10 0 0 0 10|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-inside.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID b 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.difference-around.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CUBOID b 2 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.union-around.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_CUBOID b 2 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE c
+solid.difference-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.intersection.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-other-way.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_INTERSECTION b a c|0 !LPE CSG_COMPILE c
+solid.intersection-apart.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 40 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-same.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-touching.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 20 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-flush.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b 2 5 0 5 10 0 0 0 10 0 0 0 10|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-inside.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_ELLIPSOID b 2 0 0 0 5 0 0 0 5 0 0 0 5|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c
+solid.intersection-reduced.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_INTERSECTION a b c|0 !LPE CSG_COMPILE c	reduced=true
+solid.transform.solids	complex_csg.txt	solids	text=0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_CUBOID x 16 0 0 0 2 0 0 0 2 0 0 0 2|0 !LPE CSG_UNION b x b|0 !LPE CSG_TRANSFORM b c 14 1 2 3 1 .5 0 0 1 0 .25 0 2|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c
+solid.transform-unknown.solids	complex_csg.txt	solids	text=0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_TRANSFORM z c 14 1 2 3 1 .5 0 0 1 0 .25 0 2|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE b
+solid.epsilon.solids	complex_csg.txt	solids	text=0 !LPE CSG_EPSILON 500|0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.epsilon-late.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CUBOID b1 2 0 4 0 5 0 0 0 5.95 0 0 0 5|0 !LPE CSG_CUBOID b2 2 40 0 0 5 0 0 0 20 0 0 0 5|0 !LPE CSG_UNION b1 b2 b|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c|0 !LPE CSG_EPSILON 100|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.epsilon-wrong.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_EPSILON -4|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.order.solids	complex_csg.txt	solids	text=0 !LPE CSG_COMPILE a|0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_COMPILE a|0 !LPE CSG_UNION a z q|0 !LPE CSG_COMPILE q|0 !LPE CSG_CYLINDER a 2 0 0 0 6 0 0 0 24 0 0 0 6|0 !LPE CSG_COMPILE a
+solid.prefixes.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOIDX a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDERS b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_UNIONS a b c|0 !LPE CSG_COMPILED c
+solid.wrong-lines.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0|0 !LPE CSG_CUBOID b 1 0 0 0 1 0 0 1 0 0 1 0 0|0 !LPE CSG_CUBOID c 1 0 0 0 1 0 0 x 0 0 1 0 0|0 !LPE CSG_CUBOID d red 0 0 0 1 0 0 0 1 0 0 0 1|0 !LPE CSG_UNION d d|0 !LPE CSG_COMPILE d d|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE b|0 !LPE CSG_COMPILE c|0 !LPE CSG_COMPILE d
+solid.mesh.solids	complex_csg.txt	solids	text=0 !LPE CSG_MESH a 7 0 0 0 1 0 0 0 1 0 0 0 1|0 !LPE CSG_CUBOID b 1 0 0 0 4 0 0 0 4 0 0 0 4|3 16 0 0 0 10 0 0 0 0 10|0 // a comment|3 16 0 0 0 0 0 10 0 -10 0|0 !: 4 4 0 0 0 0 -10 0 5 -5 0 10 0 0|2 24 0 0 0 1 1 1|3 2 10 0 0 0 -10 0 0 0 10|0 !LPE CSG_UNION a b c|0 !LPE CSG_COMPILE a|0 !LPE CSG_COMPILE c
+solid.dont-optimize.solids	complex_csg.txt	solids	text=0 !LPE CSG_CUBOID a 1 0 0 0 10 0 0 0 10 0 0 0 10|0 !LPE CSG_CYLINDER b 2 4 -12 3 6 0 0 0 24 0 0 0 6|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c|0 !LPE CSG_DONT_OPTIMISE	reduced=true
+solid.extrude.solids	complex_csg.txt	solids	text=0 !LPE CSG_EXT_CFG DEFAULT|0 !LPE CSG_EXTRUDE a 7 0 0 0 1 0 0 0 1 0 0 0 1|2 1 0 0 0 0 0 20|2 2 0 -5 0 0 -5 20|2 4 0 5 0 0 -5 0|2 5 4 0 0 0 -4 0|2 5 0 -4 0 -4 0 0|2 5 -4 0 0 0 4 0|2 5 0 4 0 4 0 0|0 // end|1 16 0 0 0 1 0 0 0 1 0 0 0 1 none.dat|0 !LPE CSG_CUBOID b 1 0 0 10 3 0 0 0 3 0 0 0 3|0 !LPE CSG_COMPILE a|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.extrude-split.solids	complex_csg.txt	solids	text=0 !LPE CSG_EXT_CFG seg_len= 7 no_of_tr= 1 curve= 10 center= .5 rot= 0 comp= false invert= false|0 !LPE CSG_EXTRUDE a 7 0 0 0 1 0 0 0 1 0 0 0 1|2 1 0 0 0 0 0 20|2 2 0 -5 0 0 -5 20|2 4 0 5 0 0 -5 0|2 5 4 0 0 0 -4 0|2 5 0 -4 0 -4 0 0|2 5 -4 0 0 0 4 0|2 5 0 4 0 4 0 0|0 // end|1 16 0 0 0 1 0 0 0 1 0 0 0 1 none.dat|0 !LPE CSG_CUBOID b 1 0 0 10 3 0 0 0 3 0 0 0 3|0 !LPE CSG_COMPILE a|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.extrude-turned.solids	complex_csg.txt	solids	text=0 !LPE CSG_EXT_CFG seg_len= 4 no_of_tr= 2 curve= 10 center= .5 rot= 45 comp= true invert= true|0 !LPE CSG_EXTRUDE a 7 0 0 0 1 0 0 0 1 0 0 0 1|2 1 0 0 0 0 0 20|2 2 0 -5 0 0 -5 20|2 4 0 5 0 0 -5 0|2 5 4 0 0 0 -4 0|2 5 0 -4 0 -4 0 0|2 5 -4 0 0 0 4 0|2 5 0 4 0 4 0 0|0 // end|1 16 0 0 0 1 0 0 0 1 0 0 0 1 none.dat|0 !LPE CSG_CUBOID b 1 0 0 10 3 0 0 0 3 0 0 0 3|0 !LPE CSG_COMPILE a|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+solid.extrude-wrong.solids	complex_csg.txt	solids	text=0 !LPE CSG_EXT_CFG seg_len= 4 no_of_tr= x curve= 10 center= .5 rot= 45 comp= true invert= true|0 !LPE CSG_EXTRUDE a 7 0 0 0 1 0 0 0 1 0 0 0 1|2 1 0 0 0 0 0 20|2 2 0 -5 0 0 -5 20|2 4 0 5 0 0 -5 0|2 5 4 0 0 0 -4 0|2 5 0 -4 0 -4 0 0|2 5 -4 0 0 0 4 0|2 5 0 4 0 4 0 0|0 // end|1 16 0 0 0 1 0 0 0 1 0 0 0 1 none.dat|0 !LPE CSG_CUBOID b 1 0 0 10 3 0 0 0 3 0 0 0 3|0 !LPE CSG_COMPILE a|0 !LPE CSG_DIFFERENCE a b c|0 !LPE CSG_COMPILE c
+complex_csg.by.solid-translate	complex_csg.txt	solid-translate	y=24.5	x=1
+complex_csg.turned.solid-rotate	complex_csg.txt	solid-rotate	y=30	axes=Y
+complex_csg.up.solid-scale	complex_csg.txt	solid-scale	x=2	y=3	z=1.5
+complex_csg.mirrored.solid-scale	complex_csg.txt	solid-scale	x=-1
+complex_csg.xz.solid-swap	complex_csg.txt	solid-swap	pair=XZ
+complex_csg.short.solid-round	complex_csg.txt	solid-round	coordinates=0	matrices=1
+complex_csg.x-only.solid-round	complex_csg.txt	solid-round	coordinates=0	axes=X
+complex_csg.red.solid-colour	complex_csg.txt	solid-colour	code=4
+complex_csg.free.solid-colour	complex_csg.txt	solid-colour	code=-1
+csg_mesh_csg_extrude.by.solid-translate	csg_mesh_csg_extrude.txt	solid-translate	y=24.5	x=1
+csg_mesh_csg_extrude.turned.solid-rotate	csg_mesh_csg_extrude.txt	solid-rotate	y=30	axes=Y
+csg_mesh_csg_extrude.up.solid-scale	csg_mesh_csg_extrude.txt	solid-scale	x=2	y=3	z=1.5
+csg_mesh_csg_extrude.mirrored.solid-scale	csg_mesh_csg_extrude.txt	solid-scale	x=-1
+csg_mesh_csg_extrude.xz.solid-swap	csg_mesh_csg_extrude.txt	solid-swap	pair=XZ
+csg_mesh_csg_extrude.short.solid-round	csg_mesh_csg_extrude.txt	solid-round	coordinates=0	matrices=1
+csg_mesh_csg_extrude.x-only.solid-round	csg_mesh_csg_extrude.txt	solid-round	coordinates=0	axes=X
+csg_mesh_csg_extrude.red.solid-colour	csg_mesh_csg_extrude.txt	solid-colour	code=4
+csg_mesh_csg_extrude.free.solid-colour	csg_mesh_csg_extrude.txt	solid-colour	code=-1
+fulltest.by.solid-translate	fulltest.txt	solid-translate	y=24.5	x=1
+fulltest.turned.solid-rotate	fulltest.txt	solid-rotate	y=30	axes=Y
+fulltest.up.solid-scale	fulltest.txt	solid-scale	x=2	y=3	z=1.5
+fulltest.mirrored.solid-scale	fulltest.txt	solid-scale	x=-1
+fulltest.xz.solid-swap	fulltest.txt	solid-swap	pair=XZ
+fulltest.short.solid-round	fulltest.txt	solid-round	coordinates=0	matrices=1
+fulltest.x-only.solid-round	fulltest.txt	solid-round	coordinates=0	axes=X
+fulltest.red.solid-colour	fulltest.txt	solid-colour	code=4
+fulltest.free.solid-colour	fulltest.txt	solid-colour	code=-1
+csg_mesh_csg_extrude.copies.solid-translate	csg_mesh_csg_extrude.txt	solid-translate	y=24.5	x=1	copies=true
+csg_mesh_csg_extrude.copies.solid-rotate	csg_mesh_csg_extrude.txt	solid-rotate	y=30	axes=Y	copies=true
+csg_mesh_csg_extrude.copies.solid-round	csg_mesh_csg_extrude.txt	solid-round	coordinates=0	matrices=1	copies=true
+csg_mesh_csg_extrude.copies.solid-colour	csg_mesh_csg_extrude.txt	solid-colour	code=4	copies=true
+pathtruder1.sweep	pathtruder1.txt	sweep
+pathtruder1.split.sweep	pathtruder1.txt	sweep	maxPathSegmentLength=1.5
+pathtruder1.changes.sweep	pathtruder1.txt	sweep	transitionCount=3	maxPathSegmentLength=4
+pathtruder1.even.sweep	pathtruder1.txt	sweep	transitionCurveControl=1	maxPathSegmentLength=4
+pathtruder1.abrupt.sweep	pathtruder1.txt	sweep	transitionCurveControl=100	maxPathSegmentLength=4
+pathtruder1.early.sweep	pathtruder1.txt	sweep	transitionCurveCenter=0.1	maxPathSegmentLength=4
+pathtruder1.late.sweep	pathtruder1.txt	sweep	transitionCurveCenter=1	maxPathSegmentLength=4
+pathtruder1.edges.sweep	pathtruder1.txt	sweep	pathAngleForLine=20
+pathtruder1.all-edges.sweep	pathtruder1.txt	sweep	pathAngleForLine=-1
+pathtruder1.turned.sweep	pathtruder1.txt	sweep	rotation=360	maxPathSegmentLength=2
+pathtruder1.widened.sweep	pathtruder1.txt	sweep	compensation=true
+pathtruder1.inverted.sweep	pathtruder1.txt	sweep	inverted=true
+pathtruder1.everything.sweep	pathtruder1.txt	sweep	transitionCount=3	transitionCurveControl=5	transitionCurveCenter=0.3	pathAngleForLine=10	rotation=90	compensation=true	inverted=true
+pathtruder2.sweep	pathtruder2.txt	sweep
+pathtruder2.split.sweep	pathtruder2.txt	sweep	maxPathSegmentLength=1.5
+pathtruder2.changes.sweep	pathtruder2.txt	sweep	transitionCount=3	maxPathSegmentLength=4
+pathtruder2.even.sweep	pathtruder2.txt	sweep	transitionCurveControl=1	maxPathSegmentLength=4
+pathtruder2.abrupt.sweep	pathtruder2.txt	sweep	transitionCurveControl=100	maxPathSegmentLength=4
+pathtruder2.early.sweep	pathtruder2.txt	sweep	transitionCurveCenter=0.1	maxPathSegmentLength=4
+pathtruder2.late.sweep	pathtruder2.txt	sweep	transitionCurveCenter=1	maxPathSegmentLength=4
+pathtruder2.edges.sweep	pathtruder2.txt	sweep	pathAngleForLine=20
+pathtruder2.all-edges.sweep	pathtruder2.txt	sweep	pathAngleForLine=-1
+pathtruder2.turned.sweep	pathtruder2.txt	sweep	rotation=360	maxPathSegmentLength=2
+pathtruder2.widened.sweep	pathtruder2.txt	sweep	compensation=true
+pathtruder2.inverted.sweep	pathtruder2.txt	sweep	inverted=true
+pathtruder2.everything.sweep	pathtruder2.txt	sweep	transitionCount=3	transitionCurveControl=5	transitionCurveCenter=0.3	pathAngleForLine=10	rotation=90	compensation=true	inverted=true
+pathtruder3.sweep	pathtruder3.txt	sweep
+pathtruder3.split.sweep	pathtruder3.txt	sweep	maxPathSegmentLength=1.5
+pathtruder3.changes.sweep	pathtruder3.txt	sweep	transitionCount=3	maxPathSegmentLength=4
+pathtruder3.even.sweep	pathtruder3.txt	sweep	transitionCurveControl=1	maxPathSegmentLength=4
+pathtruder3.abrupt.sweep	pathtruder3.txt	sweep	transitionCurveControl=100	maxPathSegmentLength=4
+pathtruder3.early.sweep	pathtruder3.txt	sweep	transitionCurveCenter=0.1	maxPathSegmentLength=4
+pathtruder3.late.sweep	pathtruder3.txt	sweep	transitionCurveCenter=1	maxPathSegmentLength=4
+pathtruder3.edges.sweep	pathtruder3.txt	sweep	pathAngleForLine=20
+pathtruder3.all-edges.sweep	pathtruder3.txt	sweep	pathAngleForLine=-1
+pathtruder3.turned.sweep	pathtruder3.txt	sweep	rotation=360	maxPathSegmentLength=2
+pathtruder3.widened.sweep	pathtruder3.txt	sweep	compensation=true
+pathtruder3.inverted.sweep	pathtruder3.txt	sweep	inverted=true
+pathtruder3.everything.sweep	pathtruder3.txt	sweep	transitionCount=3	transitionCurveControl=5	transitionCurveCenter=0.3	pathAngleForLine=10	rotation=90	compensation=true	inverted=true
+pathtruder4.sweep	pathtruder4.txt	sweep
+pathtruder4.split.sweep	pathtruder4.txt	sweep	maxPathSegmentLength=1.5
+pathtruder4.changes.sweep	pathtruder4.txt	sweep	transitionCount=3	maxPathSegmentLength=4
+pathtruder4.even.sweep	pathtruder4.txt	sweep	transitionCurveControl=1	maxPathSegmentLength=4
+pathtruder4.abrupt.sweep	pathtruder4.txt	sweep	transitionCurveControl=100	maxPathSegmentLength=4
+pathtruder4.early.sweep	pathtruder4.txt	sweep	transitionCurveCenter=0.1	maxPathSegmentLength=4
+pathtruder4.late.sweep	pathtruder4.txt	sweep	transitionCurveCenter=1	maxPathSegmentLength=4
+pathtruder4.edges.sweep	pathtruder4.txt	sweep	pathAngleForLine=20
+pathtruder4.all-edges.sweep	pathtruder4.txt	sweep	pathAngleForLine=-1
+pathtruder4.turned.sweep	pathtruder4.txt	sweep	rotation=360	maxPathSegmentLength=2
+pathtruder4.widened.sweep	pathtruder4.txt	sweep	compensation=true
+pathtruder4.inverted.sweep	pathtruder4.txt	sweep	inverted=true
+pathtruder4.everything.sweep	pathtruder4.txt	sweep	transitionCount=3	transitionCurveControl=5	transitionCurveCenter=0.3	pathAngleForLine=10	rotation=90	compensation=true	inverted=true
+pathtruder4.fine.sweep	pathtruder4.txt	sweep	maxPathSegmentLength=0.5	rotation=900
+fulltest.sweep	fulltest.txt	sweep
+csg_mesh_csg_extrude.sweep	csg_mesh_csg_extrude.txt	sweep	select=6-39
+cw.sweep	cw.dat	sweep
+sweep.ridges.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 2 0 -5 20 10 -5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 7 -3 3 0 -9 9 9|2 7 3 0 0 -9 9 8
+sweep.ridge-before-end.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 2 0 -5 20 10 -5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 7 3 3 0 -9 9 9
+sweep.second-shape.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 2 0 -5 20 10 -5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 12 0 0 0 0 -10 0|2 13 -2 0 0 -2 4 0|2 13 -2 4 0 2 5 0|2 13 2 5 0 2 0 0|2 7 -3 0 0 -3 3 0	maxPathSegmentLength=2
+sweep.circle.sweep	complex_csg.txt	sweep-lines	text=2 1 10 0 0 0 0 10|2 1 0 0 10 -10 0 0|2 1 -10 0 0 0 0 -10|2 1 10 0 0 0 0 -10|2 2 10 -10 0 0 -10 10|2 2 0 -10 10 -10 -10 0|2 2 -10 -10 0 0 -10 -10|2 2 10 -10 0 0 -10 -10|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0	pathAngleForLine=20
+sweep.circle-widened.sweep	complex_csg.txt	sweep-lines	text=2 1 10 0 0 0 0 10|2 1 0 0 10 -10 0 0|2 1 -10 0 0 0 0 -10|2 1 10 0 0 0 0 -10|2 2 10 -10 0 0 -10 10|2 2 0 -10 10 -10 -10 0|2 2 -10 -10 0 0 -10 -10|2 2 10 -10 0 0 -10 -10|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 12 0 0 0 0 -10 0|2 13 -2 0 0 -2 4 0|2 13 -2 4 0 2 5 0|2 13 2 5 0 2 0 0	pathAngleForLine=20	compensation=true	transitionCount=2
+sweep.no-second-path.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0
+sweep.two-directions.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 2 0 -5 20 10 -5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 4 0 0 0 0 -10 0
+sweep.uneven-paths.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0
+sweep.uneven-shapes.sweep	complex_csg.txt	sweep-lines	text=2 1 0 0 0 0 0 10|2 1 0 5 20 0 0 10|2 1 0 5 20 10 5 30|2 2 0 -10 0 0 -10 10|2 2 0 -5 20 0 -10 10|2 2 0 -5 20 10 -5 30|2 4 0 0 0 0 -10 0|2 5 -3 0 0 -3 3 0|2 5 -3 3 0 3 3 0|2 5 3 3 0 3 0 0|2 12 0 0 0 0 -10 0|2 13 -2 0 0 -2 4 0|2 13 -2 4 0 2 5 0
+full-bodies.select-all	fulltest.txt	select-all	select=none	result=bodies
+full-bodies-lines.select-all	fulltest.txt	select-all	lines=false	select=none	result=bodies
+full-bodies.select-colours	fulltest.txt	select-colours	select=1-40	result=bodies
+full-bodies.select-inverse	fulltest.txt	select-inverse	select=none	result=bodies
+complex-bodies.select-all	complex_csg.txt	select-all	select=none	result=bodies
+surface_intersection.onto.set	surface_intersection.txt	set	x=.03	y=-17.51	z=0	axes=XYZ	select=none	points=2.62 -17.84 0	adjacent=true
+surface_intersection.onto-and-apart.set	surface_intersection.txt	set	x=.03	y=-17.51	z=0	axes=XYZ	select=none	points=-5.12 -24.98 0	adjacent=true
+subdivision.onto.set	subdivision.txt	set	x=-9.015	y=20.725	z=-11.34	axes=XYZ	select=none	points=-10.11 17.82 -8.04	adjacent=true
+steering.steer	samples/steering.txt	steer

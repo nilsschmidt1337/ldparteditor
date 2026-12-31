@@ -1,0 +1,21 @@
+[package]
+name = "store"
+description = "Places with files, and libraries in packs."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+crc32fast.workspace = true
+futures-channel.workspace = true
+ldraw.workspace = true
+miniz_oxide.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+pollster.workspace = true

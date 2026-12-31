@@ -1,0 +1,206 @@
+/* Boxes over the page: questions, settings and lists. */
+dialog {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  border: 0;
+}
+
+.box {
+  width: min(27.5rem, calc(100vw - 1.5rem));
+  max-height: calc(100dvh - 3rem);
+  margin: auto;
+  padding: 0.75rem;
+  border-radius: 0.875rem;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+.box[open] {
+  animation: pop 0.16s var(--out);
+}
+
+.box.wide {
+  width: min(53.75rem, calc(100vw - 1.5rem));
+}
+
+.box::backdrop {
+  background: light-dark(#00000014, #00000066);
+}
+
+.box > h3 {
+  margin: 0.1875rem 2rem 0.375rem 0;
+}
+
+.box > .icon-button {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+}
+
+.box .input {
+  margin: 0.5rem 0;
+}
+
+.box .field .input {
+  margin: 0;
+}
+
+.box footer,
+.welcome footer {
+  display: flex;
+  gap: 0.375rem;
+  margin-top: 0.875rem;
+}
+
+.welcome footer {
+  margin: 0.875rem 0.625rem;
+}
+
+.box .words {
+  padding: 0.25rem 0.625rem;
+  display: grid;
+  gap: 0.625rem;
+  user-select: text;
+  overflow-wrap: anywhere;
+}
+
+.box pre.words {
+  white-space: pre-wrap;
+  font: 0.75rem/1.125rem "JetBrains Mono Variable", monospace;
+}
+
+.box .two {
+  align-items: start;
+}
+
+.box .two h3:first-child {
+  margin-top: 0.5rem;
+}
+
+.push {
+  height: 2rem;
+  padding: 0 0.875rem;
+  border-radius: 0.5rem;
+  background: var(--fill2);
+  white-space: nowrap;
+  text-align: center;
+  transition: background 0.12s;
+}
+
+.push:hover {
+  background: color-mix(in srgb, var(--ink) 16%, transparent);
+}
+
+.bad {
+  color: var(--bad);
+}
+
+.bad:empty {
+  display: none;
+}
+
+.cheats .row {
+  min-height: 1.5rem;
+}
+
+.commands {
+  width: min(35rem, calc(100vw - 1.5rem));
+  margin-top: 5.5rem;
+  padding: 0;
+  overflow: hidden;
+}
+
+.commands input {
+  width: 100%;
+  height: 3.125rem;
+  border: 0;
+  outline: 0;
+  background: none;
+  padding: 0 1.125rem;
+  font-size: 0.9375rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.commands > p {
+  padding: 0.875rem 1.125rem 0.5rem;
+}
+
+.commands .list {
+  max-height: 22.5rem;
+  overflow: auto;
+  padding: 0.375rem;
+  scrollbar-width: none;
+}
+
+.commands .row {
+  min-height: 2.25rem;
+}
+
+.menu {
+  margin: 2.5rem 0.5rem;
+  max-height: calc(100% - 3.25rem);
+}
+
+.menu::backdrop {
+  background: none;
+}
+
+.row:is(:disabled, [aria-disabled="true"]) {
+  opacity: 0.4;
+}
+
+.row:disabled {
+  pointer-events: none;
+}
+
+.sample {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.3125rem;
+  flex: none;
+}
+
+.sample,
+.swatches button {
+  /* Colours that let light through lie on a chequered ground. */
+  background:
+    linear-gradient(var(--swatch), var(--swatch)),
+    repeating-conic-gradient(#bbb 0 25%, #fff 0 50%) 0 0 / 0.5rem 0.5rem;
+  box-shadow: inset 0 0 0 1px light-dark(#0000001f, #ffffff24);
+}
+
+@media (max-width: 40em) {
+  .box .two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  :root[data-theme] {
+    color-scheme: light;
+  }
+
+  :is(body, .app),
+  .box::backdrop {
+    background: none;
+  }
+
+  .app:has(.cheats) > :not(dialog) {
+    display: none;
+  }
+
+  .box {
+    --ink: #000;
+    --soft: #444;
+    position: static;
+    max-height: none;
+    background: none;
+    box-shadow: none;
+    color: var(--ink);
+  }
+
+  .box :is(footer, .icon-button) {
+    display: none;
+  }
+}

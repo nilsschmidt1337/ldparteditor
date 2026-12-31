@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Make and correct parts for the LDraw library in the browser." />
+    <!-- The page talks to nobody but the place it comes from. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Antistud</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="manifest" href="app.webmanifest" />
+    <style>
+      #start {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 0.75rem;
+        max-width: 26rem;
+        margin: auto;
+        font: 0.875rem/1.25rem "Inter Variable", system-ui, sans-serif;
+        text-align: center;
+        color: var(--soft, gray);
+      }
+
+      #start img {
+        width: 48px;
+      }
+
+      #start small {
+        animation: late 15s step-end backwards;
+      }
+
+      @keyframes late {
+        from {
+          opacity: 0;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="PAGE/page.css" />
+    <script type="module" src="PAGE/page.js"></script>
+  </head>
+  <body>
+    <div id="start" role="status">
+      <img src="icon.svg" alt="" />
+      <p>Starting…</p>
+      <small>If this takes long, load the page again.</small>
+      <noscript>This program needs JavaScript.</noscript>
+    </div>
+    <div id="main"></div>
+  </body>
+</html>

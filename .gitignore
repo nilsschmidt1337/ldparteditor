@@ -1,8 +1,4 @@
-/bin
-/.project
-/.settings
-/.classpath
-/target
-/dependencies
-/report
-
+/.reference
+/target/
+/dist
+node_modules

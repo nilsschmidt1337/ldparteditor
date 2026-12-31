@@ -1,51 +1,38 @@
-# LDPartEditor - The LDraw™ Part Editor
-"Create and edit [LDraw™](https://www.ldraw.org) Parts quick and easy."
+# Antistud
 
-[![Java CI](https://github.com/nilsschmidt1337/ldparteditor/actions/workflows/ant.yml/badge.svg)](https://github.com/nilsschmidt1337/ldparteditor/actions/workflows/ant.yml)
+Make and correct parts for the [LDraw](https://www.ldraw.org) library, in the browser.
 
-## How to build LDPartEditor
+**[Open Antistud](https://codebypeete.github.io/antistud/)**. There is nothing to install, and it also works offline after the first visit.
 
-Install a recent version of [Apache Ant](https://ant.apache.org/) and at least a [Java 25 JDK](https://openjdk.java.net/).
+![Antistud with bricks that say HAPPY 2027!, its text below, the library on the left and the tools on the right](.github/antistud.png)
 
-### Linux:
-> ant -noinput -buildfile build-linux.xml
+An antistud is the hollow underside of a brick: the side nobody looks at, and the one that makes it hold.
 
-### Windows (install the [WiX toolset](https://wixtoolset.org/) first):
-> ant -noinput -buildfile build-windows.xml
+## What it is
 
-### Mac OS X:
-> ant -noinput -buildfile build-macos.xml
+A complete rewrite of [LDPartEditor](https://github.com/nilsschmidt1337/ldparteditor) by Nils Schmidt, in Rust. It does what the original does and is compared with it: the tests run the original's own code and expect the same results. Files keep their exact text, except for what you change.
 
-### Mac OS X (ARM):
-> ant -noinput -buildfile build-macos-arm.xml
+- Your parts stay on your device. The page talks to nobody but the place it comes from.
+- The mouse works as in the original. "New controls" in the settings has an easier way.
+- Everything the page does is also a command: `cargo run --release -p cli -- help`.
 
-## What is this?
+Most of it was written by Claude, an AI by Anthropic.
 
-![1](https://user-images.githubusercontent.com/11047164/154556480-3c25947c-9f05-4ed3-b379-83e826945f4f.png)
+## Build it
 
-This repository contains the full sourcecode of "LDPartEditor" (further referred to as LDPE).
-LDPE aims to be the platform independent LEGO® CAD tool for [LDraw™](https://www.ldraw.org) parts.
-You can find a user manual and wiki [here](https://github.com/nilsschmidt1337/ldparteditor/wiki). The manual does not cover all [official LDraw specifications](https://www.ldraw.org/article/218.html) which were ratified by the LDraw Standards Commitee. If you want to start from the beginning, you should probably read the specifications first and gather some experience from [the community forums](https://forums.ldraw.org/) to get started.
-Becoming famliar with "part authoring", the creation of parts, is just like playing an instrument: it is a matter of talent, time and effort.
+You need [Rust](https://rustup.rs), Node, and `wasm-bindgen-cli` in the version of `Cargo.lock`.
 
-If you want to contact me, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues). I will try to address your request as fast as possible, but keep in mind, that I am doing it as a hobby.
+```sh
+npm ci --prefix crates/web
+crates/web/build
+cargo run --release -p cli -- pack dist/packs --library complete.zip   # from library.ldraw.org
+cargo run --release -p cli -- serve
+```
 
-LDPartEditor was not developed by the LDraw™ organization itself. The development process was planned and executed by myself as a hobby. I am now a professional software developer and discovered LDraw.org randomly on the net in the past. I left my Dark Ages in 2009 when I used the LDraw™ System of Tools for the first time. Later on, I missed nearly all the patterned parts from my favourite space theme "UFO" (1997–1998). I decided to built them all alone with a complex toolchain involving a commercial 3D editor from a Gaming-IDE, [MLCAD](http://mlcad.lm-software.com/), [SlicerPro](https://www.philohome.com/isecalc/slicerpro.htm) and the [LDDesignPad](https://lddp.sourceforge.net/).
-While I progressed on my apprenticeship as a software developer, I invented the [LD Pattern Creator](https://sourceforge.net/projects/patterncreator/), which is now used by LDraw™ part authors to create virtual representations of patterned LEGO® parts. The development of LD Pattern Creator is still ongoing. In contrast to LDPE, the pattern creator supports only 2D edit and is not 100% compliant to the LDraw™ File Format Specification for Part Files.
+How it is built and why is in [ARCHITECTURE.md](.agentfiles/ARCHITECTURE.md), how to check it in [verify](.agentfiles/verify/README.md).
 
-The program is licensed under the "MIT License" which gives you the freedom to do almost anything with it.
-I wrote not the whole application. A small amount of code was written by other people. These people were so kind to distribute it under loose conditions. I want to speak my best wishes to: *Philippe "Philo" Hurbain*, *Michael Hoffer*, *L. Paul Chew*, *Gary W. Lucas*, *Martin Davis*, *Luca Carettoni*, *Peter Bartfai*, *Travis Cobbs*, *Kai Burjack* and *Matthias Mann*.
+## Credits
 
+LDPartEditor and Antistud have the [MIT licence](LICENSE). The parts are by the LDraw community; each file names its author and its licence, mostly CC BY 4.0.
 
-![ldraw.org](https://lh4.googleusercontent.com/-gm8UHxogrNY/VSa67u-kLkI/AAAAAAAAAXI/akJ3r2ZvsXg/w468-h60-no/ldrawbanner.gif)
-
-LDraw™ is an open standard for LEGO® CAD.
-
-------------------------
-LEGO® is a trademark of the LEGO® Group of companies which does not sponsor, authorize or endorse this application.
-LEGO has its own homepage: www.lego.com
-
-
-
-
-
+LDraw™ is a trademark of the Estate of James Jessiman. LEGO® is a trademark of the LEGO Group of companies, which does not sponsor, authorize or endorse this program.

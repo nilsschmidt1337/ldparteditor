@@ -1,0 +1,202 @@
+/* Colours, letters and what every element starts from. */
+:root {
+  color-scheme: light dark;
+  scrollbar-color: var(--fill2) transparent;
+  /* Rolling sideways past the end would go back to the page before. */
+  overscroll-behavior: none;
+  --bg: light-dark(#f3f3f2, #08090a);
+  --panel: light-dark(#fdfdfc, #101113);
+  --menu: light-dark(#fff, #1b1c1f);
+  --ink: light-dark(#1b1c1e, #ededef);
+  --soft: light-dark(#62646a, #8d9097);
+  --line: light-dark(#0000001a, #ffffff14);
+  --fill: light-dark(#0000000b, #ffffff0d);
+  --fill2: light-dark(#00000014, #ffffff1a);
+  --hold: #fac80a;
+  --on: #1b1c1e;
+  --heldrow: light-dark(#fac80a59, #fac80a2b);
+  --bad: light-dark(#c2271b, #ff8478);
+  --ref: light-dark(#24704a, #83c9a0);
+  --word: light-dark(#3a5f94, #92b4de);
+  --ax: light-dark(#c2271b, #ff8478);
+  --ay: light-dark(#24704a, #79c99a);
+  --az: light-dark(#2b62b0, #86b1f0);
+  --shadow:
+    0 0 0 1px light-dark(#00000014, #ffffff1a), 0 2px 0.375rem light-dark(#0000000d, #0004),
+    0 0.875rem 2.25rem light-dark(#0000001f, #000000a6);
+  --l: 14rem;
+  --r: 15.5rem;
+  --out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"],
+:root[data-theme="dracula"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="dracula"] {
+  --bg: #21222c;
+  --panel: #282a36;
+  --menu: #343746;
+  --ink: #f8f8f2;
+  --soft: #a3aac6;
+  --hold: #f1fa8c;
+  --heldrow: #f1fa8c2b;
+  --bad: #ff7979;
+  --ref: #50fa7b;
+  --word: #bd93f9;
+  --ax: #ff7979;
+  --ay: #50fa7b;
+  --az: #8be9fd;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* What lies over something else. */
+.popover,
+.box,
+.toast,
+.dock,
+.preview,
+.motion,
+.text .cm-tooltip {
+  background: var(--menu);
+  box-shadow: var(--shadow);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--ink) 55%, transparent);
+  outline-offset: -1px;
+  border-radius: 0.375rem;
+}
+
+kbd {
+  font: inherit;
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  color: var(--soft);
+  padding: 0 0.625rem;
+  margin: 0.875rem 0 0.25rem;
+}
+
+h3.title {
+  font-size: 0.9375rem;
+  line-height: 1.375rem;
+  font-weight: 550;
+  letter-spacing: -0.014em;
+  color: var(--ink);
+  margin: 0.5rem 0 0.625rem;
+}
+
+/* Buttons that are quiet until the pointer is on them. */
+:where(.tabs, .dock, .modes, .thumbnails, .actions, .view-tools, .status) button,
+.icon-button,
+.search-button,
+.open-part,
+.view-name {
+  color: var(--soft);
+  transition:
+    background 0.12s,
+    color 0.12s;
+}
+
+:where(.thumbnails, .actions, .view-tools) button:hover,
+.view-tools button.on,
+.icon-button:hover,
+.search-button:hover,
+.open-part:hover,
+.view-name:hover {
+  background: var(--fill);
+}
+
+:where(.tabs, .dock, .modes, .thumbnails, .actions, .view-tools, .status) button:is(:hover, .on),
+.icon-button:hover,
+.search-button:hover,
+:is(.open-part, .view-name):is(:hover, .on) {
+  color: var(--ink);
+}
+
+/* Which one of several is chosen. */
+:where(.tabs, .dock) button {
+  position: relative;
+  white-space: nowrap;
+  z-index: 0;
+}
+
+:where(.tabs, .dock) button.on::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--fill2);
+  z-index: -1;
+}
+
+/* A picture above its name. */
+:where(.modes, .thumbnails, .actions) button {
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  text-align: center;
+}
+
+/* Text on one line that ends where there is no more room. */
+.row > span,
+.problem-go span,
+.taken code,
+.tree .file > small,
+.thumbnails button > span,
+.below .note {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* What only explains something else. */
+kbd,
+:is(.row, .taken, .coordinates) small,
+.source,
+.soft,
+.status,
+.guide {
+  color: var(--soft);
+  font-size: 0.75rem;
+}
+
+/* Numbers that change, or stand below each other. */
+.row small,
+.finder small,
+.place,
+.number,
+.motion,
+:is(.field, .status) b,
+.input :is(input, select) {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,291 @@
+/* The part in 3D and what lies over it. */
+.views {
+  container: views / inline-size;
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+  min-width: 0;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  background: var(--view);
+}
+
+/* What stands on the background itself has colours that can be read on it. */
+:is(.view-name, .view-tools, .status, .guide, .view-divider, .welcome) {
+  --ink: var(--told);
+  --soft: var(--told-pale);
+  --line: color-mix(in srgb, var(--told) 10%, transparent);
+  --fill: color-mix(in srgb, var(--told) 6%, transparent);
+  --fill2: color-mix(in srgb, var(--told) 9%, transparent);
+}
+
+/* The part may lie behind it, in any colour. */
+:is(.view-name, .view-tools, .status, .guide > :not(:empty)) {
+  --plate: color-mix(in srgb, var(--view) 82%, transparent);
+  background: var(--plate);
+  border-radius: 0.4375rem;
+}
+
+:is(.view-tools, .status, .guide > :not(:empty)) {
+  box-shadow: 0 0 0 0.25rem var(--plate);
+}
+
+.view-name {
+  position: absolute;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0.25rem 0.5rem;
+  margin: 0.4375rem;
+  --fill: color-mix(in srgb, var(--told) 8%, var(--plate));
+}
+
+.view-divider {
+  position: absolute;
+  background: var(--line);
+}
+
+.views .divider path {
+  display: none;
+}
+
+.view-tools {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  display: flex;
+  gap: 2px;
+}
+
+.view-tools button {
+  height: 1.75rem;
+  padding: 0 0.5625rem;
+  border-radius: 0.4375rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4375rem;
+}
+
+.dock,
+.preview {
+  position: absolute;
+  inset-inline: 0;
+  margin-inline: auto;
+  width: max-content;
+  max-width: calc(100% - 1rem);
+  display: flex;
+  align-items: center;
+  border-radius: 0.75rem;
+}
+
+.dock {
+  bottom: 0.875rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  padding: 0.25rem;
+}
+
+/* What the views show isn't in the part yet. */
+.preview {
+  top: 0.5rem;
+  gap: 0.5rem;
+  padding: 0.25rem 0.25rem 0.25rem 0.75rem;
+  color: var(--ink);
+}
+
+.preview .apply {
+  width: auto;
+  height: 1.75rem;
+  padding: 0 0.75rem;
+}
+
+.dock button {
+  height: 1.875rem;
+  min-width: 2rem;
+  justify-content: center;
+  padding: 0 0.5rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4375rem;
+}
+
+.dock .separator {
+  width: 1px;
+  height: 1rem;
+  background: var(--line);
+  margin: 0 0.25rem;
+}
+
+.status {
+  position: absolute;
+  left: 1rem;
+  bottom: 1.125rem;
+  display: flex;
+  /* What doesn't fit beside the place stands above it. */
+  flex-wrap: wrap-reverse;
+  gap: 2px 0.5rem;
+  pointer-events: none;
+  align-items: end;
+  white-space: nowrap;
+  /* Up to the tools of the hand in the middle. */
+  max-width: calc(50% - 18.0625rem);
+}
+
+.status .notes {
+  white-space: normal;
+  text-wrap: balance;
+}
+
+/* It has to be there before something is told, but takes no room. */
+.status .notes:empty {
+  margin-right: -0.5rem;
+}
+
+:is(.notes, .guide) span + span::before,
+.guide b + span:not(:empty)::before {
+  content: " · ";
+}
+
+:is(.status, .guide) b {
+  font-weight: 450;
+  color: var(--ink);
+}
+
+.status i {
+  font-style: normal;
+}
+
+.status.idle .position,
+.status.idle button {
+  display: none;
+}
+
+.position {
+  display: flex;
+  gap: 0.3125rem;
+}
+
+/* Wide enough for most places, or what stands beside them would jump about with the pointer. */
+.position b {
+  min-width: 2.875rem;
+}
+
+.status button {
+  pointer-events: auto;
+}
+
+.guide {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 3.75rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.sketches {
+  position: absolute;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sketches .line {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sketches .area {
+  fill: currentColor;
+}
+
+.sketches polygon {
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.sketches .handle-x {
+  color: var(--hx);
+}
+
+.sketches .handle-y {
+  color: var(--hy);
+}
+
+.sketches .handle-z {
+  color: var(--hz);
+}
+
+.sketches .grip {
+  color: var(--grip);
+}
+
+.sketches .ink {
+  color: var(--view-ink);
+}
+
+.sketches text.ink {
+  color: var(--view-words);
+}
+
+.sketches .quiet {
+  color: color-mix(in srgb, var(--told-pale) 55%, transparent);
+}
+
+.sketches .held {
+  color: var(--hold);
+}
+
+.sketches .on-colour {
+  color: #fff;
+}
+
+.sketches :is(.held, .grip) + .on-colour {
+  color: var(--on);
+}
+
+/* Numbers have to be read on any colour of the part. */
+.sketches text:not(.on-colour) {
+  paint-order: stroke;
+  stroke: var(--view);
+  stroke-width: 0.1875rem;
+  stroke-linejoin: round;
+}
+
+.sketches text {
+  font:
+    600 0.6875rem "Inter Variable",
+    sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.band {
+  position: absolute;
+  border: 1.5px solid var(--band);
+  border-radius: 0.1875rem;
+  background: color-mix(in srgb, var(--band) 14%, transparent);
+  pointer-events: none;
+}
+
+.motion {
+  position: absolute;
+  font-style: normal;
+  transform: translate(1rem, 1rem);
+  padding: 0.1875rem 0.5rem;
+  border-radius: 0.4375rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+}

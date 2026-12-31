@@ -1,0 +1,10 @@
+0 STL-Import
+0 Name: stl.dat
+0 Author: Ann Example [annex]
+0 !LDRAW_ORG Unofficial_
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+3 16 0.0 0.0 0.0 1.0 0.0 0.0 0.0 1.5 0.0
+3 16 0.1 1.0E-7 3.0 1234567.5 -2.0 0.33333334 1.0 2.0 3.0

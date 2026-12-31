@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Runs jobs of the original program; see java/Oracle.java for the format of a job, or name another program in java/.
+# Its window toolkit insists on a screen, so it gets a hidden one of its own (sway without outputs).
+set -euo pipefail
+own=$(cd "$(dirname "$0")" && pwd)
+ref=$own/../.reference
+screen=$(mktemp -d)
+mkfifo "$screen/ready"
+echo "exec echo \$WAYLAND_DISPLAY > $screen/ready" > "$screen/config"
+env -u WAYLAND_DISPLAY -u DISPLAY XDG_RUNTIME_DIR="$screen" WLR_BACKENDS=headless WLR_LIBINPUT_NO_DEVICES=1 WLR_RENDERER=pixman \
+  sway -c "$screen/config" >"$screen/log" 2>&1 </dev/null &
+compositor=$!
+trap 'kill $compositor; wait $compositor || true; rm -r "$screen"' EXIT
+read -r -t 10 display < <(timeout 10 cat "$screen/ready")
+mkdir -p "$ref/home" "$screen/harness"
+# Checkouts can share .reference, so each run compiles the harness of its own.
+classpath=$ref/classes:$(cat "$ref/classpath")
+"$ref/jdk/bin/javac" -nowarn -d "$screen/harness" -cp "$classpath" $(find "$own/java" -name '*.java')
+env -u DISPLAY XDG_RUNTIME_DIR="$screen" WAYLAND_DISPLAY="$display" GDK_BACKEND=wayland \
+  "$ref/jdk/bin/java" --enable-native-access=ALL-UNNAMED --sun-misc-unsafe-memory-access=allow -Xmx4g -Duser.home="$ref/home" \
+  -cp "$screen/harness:$classpath" "${1:-Oracle}" "$ref/library"

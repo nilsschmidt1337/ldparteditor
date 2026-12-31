@@ -1,0 +1,17 @@
+[package]
+name = "painter"
+description = "Turns parts into models."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ldraw.workspace = true
+mesh.workspace = true
+tools.workspace = true
+tracing.workspace = true
+viewport.workspace = true

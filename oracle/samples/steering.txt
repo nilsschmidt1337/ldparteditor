@@ -1,0 +1,1187 @@
+0 Steering
+4 16 -10 -10 -4 -10 10 -4 10 10 -4 10 -10 -4
+3 16 20 -10 0 40 0 10 20 10 -10
+0 // view 800 500
+0 // press right 300 200
+0 // move 320 180
+0 // release right 320 180
+0 // side TOP
+0 // press right 300 200
+0 // move 321 179
+0 // release right 321 179
+0 // side BOTTOM
+0 // press right 300 200
+0 // move 322 178
+0 // release right 322 178
+0 // side LEFT
+0 // press right 300 200
+0 // move 323 177
+0 // release right 323 177
+0 // side RIGHT
+0 // press right 300 200
+0 // move 324 176
+0 // release right 324 176
+0 // side BACK
+0 // press right 300 200
+0 // move 325 175
+0 // release right 325 175
+0 // side FRONT
+0 // press right 300 200
+0 // move 326 174
+0 // release right 326 174
+0 // side TWO_THIRDS
+0 // press right 300 200
+0 // move 327 173
+0 // release right 327 173
+0 // side TWO_THIRDS_FRONT_TOP_RIGHT
+0 // press right 300 200
+0 // move 328 172
+0 // release right 328 172
+0 // side TWO_THIRDS_BACK_TOP_RIGHT
+0 // press right 300 200
+0 // move 329 171
+0 // release right 329 171
+0 // side TWO_THIRDS_BACK_TOP_LEFT
+0 // press right 300 200
+0 // move 330 170
+0 // release right 330 170
+0 // side TWO_THIRDS_BACK_BOTTOM_LEFT
+0 // press right 300 200
+0 // move 331 169
+0 // release right 331 169
+0 // side TWO_THIRDS_BACK_BOTTOM_RIGHT
+0 // press right 300 200
+0 // move 332 168
+0 // release right 332 168
+0 // side TWO_THIRDS_FRONT_BOTTOM_RIGHT
+0 // press right 300 200
+0 // move 333 167
+0 // release right 333 167
+0 // side TWO_THIRDS_FRONT_BOTTOM_LEFT
+0 // side TOP
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side BOTTOM
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side LEFT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side RIGHT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side BACK
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side FRONT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_FRONT_TOP_RIGHT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_BACK_TOP_RIGHT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_BACK_TOP_LEFT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_BACK_BOTTOM_LEFT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_BACK_BOTTOM_RIGHT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_FRONT_BOTTOM_RIGHT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side TWO_THIRDS_FRONT_BOTTOM_LEFT
+0 // press middle 400 250
+0 // move 401 250
+0 // move 403 252
+0 // move 470 215
+0 // move 1130 -90
+0 // move 380 300
+0 // release middle 380 300
+0 // side FRONT
+0 // press middle 400 250
+0 // move 500 300
+0 // release middle 500 300
+0 // press middle 400 250
+0 // move 330 410
+0 // release middle 330 410
+0 // press middle 400 250
+0 // move 420 120
+0 // release middle 420 120
+0 // side TWO_THIRDS
+0 // snap 11
+0 // press middle 520 130
+0 // move 540 141 alt
+0 // move 677 333 alt
+0 // move 130 420 alt
+0 // move 200 200
+0 // move 205 215 alt
+0 // release middle 205 215 alt
+0 // press middle 520 130
+0 // move 540 141 shift
+0 // move 677 333 shift
+0 // move 130 420 shift
+0 // move 200 200
+0 // move 205 215 shift
+0 // release middle 205 215 shift
+0 // press middle 520 130
+0 // move 540 141 ctrl
+0 // move 677 333 ctrl
+0 // move 130 420 ctrl
+0 // move 200 200
+0 // move 205 215 ctrl
+0 // release middle 205 215 ctrl
+0 // press middle 520 130
+0 // move 540 141 alt shift
+0 // move 677 333 alt shift
+0 // move 130 420 alt shift
+0 // move 200 200
+0 // move 205 215 alt shift
+0 // release middle 205 215 alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl alt shift
+0 // move 677 333 ctrl alt shift
+0 // move 130 420 ctrl alt shift
+0 // move 200 200
+0 // move 205 215 ctrl alt shift
+0 // release middle 205 215 ctrl alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl shift
+0 // move 677 333 ctrl shift
+0 // move 130 420 ctrl shift
+0 // move 200 200
+0 // move 205 215 ctrl shift
+0 // release middle 205 215 ctrl shift
+0 // side TWO_THIRDS
+0 // snap 30
+0 // press middle 520 130
+0 // move 540 141 alt
+0 // move 677 333 alt
+0 // move 130 420 alt
+0 // move 200 200
+0 // move 205 215 alt
+0 // release middle 205 215 alt
+0 // press middle 520 130
+0 // move 540 141 shift
+0 // move 677 333 shift
+0 // move 130 420 shift
+0 // move 200 200
+0 // move 205 215 shift
+0 // release middle 205 215 shift
+0 // press middle 520 130
+0 // move 540 141 ctrl
+0 // move 677 333 ctrl
+0 // move 130 420 ctrl
+0 // move 200 200
+0 // move 205 215 ctrl
+0 // release middle 205 215 ctrl
+0 // press middle 520 130
+0 // move 540 141 alt shift
+0 // move 677 333 alt shift
+0 // move 130 420 alt shift
+0 // move 200 200
+0 // move 205 215 alt shift
+0 // release middle 205 215 alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl alt shift
+0 // move 677 333 ctrl alt shift
+0 // move 130 420 ctrl alt shift
+0 // move 200 200
+0 // move 205 215 ctrl alt shift
+0 // release middle 205 215 ctrl alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl shift
+0 // move 677 333 ctrl shift
+0 // move 130 420 ctrl shift
+0 // move 200 200
+0 // move 205 215 ctrl shift
+0 // release middle 205 215 ctrl shift
+0 // side TWO_THIRDS
+0 // snap 90
+0 // press middle 520 130
+0 // move 540 141 alt
+0 // move 677 333 alt
+0 // move 130 420 alt
+0 // move 200 200
+0 // move 205 215 alt
+0 // release middle 205 215 alt
+0 // press middle 520 130
+0 // move 540 141 shift
+0 // move 677 333 shift
+0 // move 130 420 shift
+0 // move 200 200
+0 // move 205 215 shift
+0 // release middle 205 215 shift
+0 // press middle 520 130
+0 // move 540 141 ctrl
+0 // move 677 333 ctrl
+0 // move 130 420 ctrl
+0 // move 200 200
+0 // move 205 215 ctrl
+0 // release middle 205 215 ctrl
+0 // press middle 520 130
+0 // move 540 141 alt shift
+0 // move 677 333 alt shift
+0 // move 130 420 alt shift
+0 // move 200 200
+0 // move 205 215 alt shift
+0 // release middle 205 215 alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl alt shift
+0 // move 677 333 ctrl alt shift
+0 // move 130 420 ctrl alt shift
+0 // move 200 200
+0 // move 205 215 ctrl alt shift
+0 // release middle 205 215 ctrl alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl shift
+0 // move 677 333 ctrl shift
+0 // move 130 420 ctrl shift
+0 // move 200 200
+0 // move 205 215 ctrl shift
+0 // release middle 205 215 ctrl shift
+0 // side TWO_THIRDS
+0 // snap 5
+0 // press middle 520 130
+0 // move 540 141 alt
+0 // move 677 333 alt
+0 // move 130 420 alt
+0 // move 200 200
+0 // move 205 215 alt
+0 // release middle 205 215 alt
+0 // press middle 520 130
+0 // move 540 141 shift
+0 // move 677 333 shift
+0 // move 130 420 shift
+0 // move 200 200
+0 // move 205 215 shift
+0 // release middle 205 215 shift
+0 // press middle 520 130
+0 // move 540 141 ctrl
+0 // move 677 333 ctrl
+0 // move 130 420 ctrl
+0 // move 200 200
+0 // move 205 215 ctrl
+0 // release middle 205 215 ctrl
+0 // press middle 520 130
+0 // move 540 141 alt shift
+0 // move 677 333 alt shift
+0 // move 130 420 alt shift
+0 // move 200 200
+0 // move 205 215 alt shift
+0 // release middle 205 215 alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl alt shift
+0 // move 677 333 ctrl alt shift
+0 // move 130 420 ctrl alt shift
+0 // move 200 200
+0 // move 205 215 ctrl alt shift
+0 // release middle 205 215 ctrl alt shift
+0 // press middle 520 130
+0 // move 540 141 ctrl shift
+0 // move 677 333 ctrl shift
+0 // move 130 420 ctrl shift
+0 // move 200 200
+0 // move 205 215 ctrl shift
+0 // release middle 205 215 ctrl shift
+0 // snap 11
+0 // view 640 480
+0 // side TWO_THIRDS_BACK_TOP_LEFT
+0 // press right 300 200
+0 // move 301 200
+0 // release right 301 200
+0 // press right 300 200
+0 // move 302 201
+0 // release right 302 201
+0 // press right 300 200
+0 // move 350 120
+0 // release right 350 120
+0 // press right 300 200
+0 // move 900 -30
+0 // release right 900 -30
+0 // press right 300 200
+0 // move 301 200 shift
+0 // release right 301 200 shift
+0 // press right 300 200
+0 // move 302 201 shift
+0 // release right 302 201 shift
+0 // press right 300 200
+0 // move 350 120 shift
+0 // release right 350 120 shift
+0 // press right 300 200
+0 // move 900 -30 shift
+0 // release right 900 -30 shift
+0 // press right 300 200
+0 // move 301 200 ctrl
+0 // release right 301 200 ctrl
+0 // press right 300 200
+0 // move 302 201 ctrl
+0 // release right 302 201 ctrl
+0 // press right 300 200
+0 // move 350 120 ctrl
+0 // release right 350 120 ctrl
+0 // press right 300 200
+0 // move 900 -30 ctrl
+0 // release right 900 -30 ctrl
+0 // press right 300 200
+0 // move 301 200 alt
+0 // release right 301 200 alt
+0 // press right 300 200
+0 // move 302 201 alt
+0 // release right 302 201 alt
+0 // press right 300 200
+0 // move 350 120 alt
+0 // release right 350 120 alt
+0 // press right 300 200
+0 // move 900 -30 alt
+0 // release right 900 -30 alt
+0 // press right 300 200
+0 // move 301 200 ctrl shift
+0 // release right 301 200 ctrl shift
+0 // press right 300 200
+0 // move 302 201 ctrl shift
+0 // release right 302 201 ctrl shift
+0 // press right 300 200
+0 // move 350 120 ctrl shift
+0 // release right 350 120 ctrl shift
+0 // press right 300 200
+0 // move 900 -30 ctrl shift
+0 // release right 900 -30 ctrl shift
+0 // press right 100 100
+0 // move 150 170 shift
+0 // move 150 170
+0 // move 160 175 ctrl
+0 // release right 160 175
+0 // press right 100 100
+0 // release right 100 100
+0 // press right 100 100
+0 // move 104 100
+0 // release right 104 100
+0 // press right 100 100
+0 // move 102 102
+0 // release right 102 102
+0 // press right 100 100
+0 // move 103 102
+0 // release right 103 102
+0 // press right 100 100
+0 // move 105 100
+0 // release right 105 100
+0 // press right 100 100
+0 // move 97 98
+0 // release right 97 98
+0 // press right 100 100
+0 // move 97 99
+0 // release right 97 99
+0 // press right 100 100
+0 // move 104 101
+0 // release right 104 101
+0 // press right 100 100
+0 // move 160 130
+0 // move 101 100
+0 // release right 101 100
+0 // press middle 100 100
+0 // move 102 100
+0 // release middle 102 100
+0 // view 1000 700
+0 // side TWO_THIRDS
+0 // press right 300 200
+0 // move 420 260
+0 // release right 420 260
+0 // wheel 1
+0 // wheel 1
+0 // wheel 3
+0 // wheel -2
+0 // wheel -9
+0 // press right 300 200
+0 // move 330 210
+0 // wheel 4
+0 // move 331 210
+0 // move 360 260
+0 // wheel -2
+0 // move 200 200
+0 // release right 200 200
+0 // press middle 300 200
+0 // move 330 210
+0 // wheel 4
+0 // move 331 210
+0 // move 420 100
+0 // release middle 420 100
+0 // wheel -70
+0 // wheel 3
+0 // wheel 90
+0 // wheel -3
+0 // wheel -36
+0 // press right 300 200
+0 // move 350 280
+0 // release right 350 280
+0 // press middle 300 200
+0 // move 350 280
+0 // release middle 350 280
+0 // invert
+0 // wheel 2
+0 // wheel -5
+0 // view 800 500
+0 // twice 420 270
+0 // twice 600 250
+0 // side TOP
+0 // twice 430 240
+0 // twice 90 450
+0 // side TWO_THIRDS
+0 // twice 400 260
+0 // press middle 400 250
+0 // move 500 300
+0 // release middle 500 300
+0 // wheel 12
+0 // press middle 400 250
+0 // move 520 330
+0 // release middle 520 330
+0 // view 800 500
+0 // side TWO_THIRDS
+0 // lock
+0 // press middle 400 250
+0 // move 500 300
+0 // release middle 500 300
+0 // press right 400 250
+0 // move 500 300
+0 // release right 500 300
+0 // side TOP
+0 // twice 410 260
+0 // view 800 500
+0 // side TWO_THIRDS
+0 // swap
+0 // press middle 400 250
+0 // move 500 300
+0 // release middle 500 300
+0 // press right 400 250
+0 // move 500 300
+0 // release right 500 300
+0 // press right 400 250
+0 // release right 400 250
+0 // press middle 400 250
+0 // release middle 400 250
+0 // press right 400 250
+0 // move 402 251
+0 // release right 402 251
+0 // view 800 500
+0 // begin
+0 // press right 400 250
+0 // move 440 280 ctrl
+0 // release right 440 280 ctrl
+0 // press right 400 250
+0 // move 440 280 shift
+0 // release right 440 280 shift
+0 // press right 400 250
+0 // release right 400 250
+0 // press middle 400 250
+0 // move 440 280
+0 // release middle 440 280
+0 // drop
+0 // press right 400 250
+0 // release right 400 250 ctrl
+0 // press right 400 250
+0 // move 440 280 ctrl
+0 // release right 440 280 ctrl
+0 // press middle 400 250
+0 // release middle 400 250
+0 // press right 400 250
+0 // move 440 280
+0 // release right 440 280
+0 // begin
+0 // press right 400 250
+0 // release right 400 250
+0 // view 800 500
+0 // swap
+0 // drop
+0 // begin
+0 // press right 400 250
+0 // move 440 290
+0 // release right 440 290
+0 // view 800 500
+0 // begin
+0 // twice 420 270
+0 // drop
+0 // twice 610 250
+0 // press right 400 250
+0 // move 440 280 alt
+0 // release right 440 280 alt
+0 // view 1280 720
+0 // side LEFT
+0 // snap 22
+0 // twice 1097 96
+0 // press right 1193 59
+0 // move 439 38
+0 // move 143 246
+0 // move 121 579
+0 // move 121 579
+0 // release right 121 579
+0 // press middle 1181 599
+0 // move 101 226
+0 // move 272 296 alt
+0 // wheel -1
+0 // move 1169 315
+0 // release middle 1169 315
+0 // press middle 1191 584
+0 // move 384 381
+0 // move 128 577
+0 // move 1016 696 alt
+0 // move 1016 696 alt
+0 // release middle 1016 696 alt
+0 // press right 613 254
+0 // move 499 83 shift
+0 // move 499 83 shift
+0 // release right 499 83 shift
+0 // press right 1247 74
+0 // move 1048 428
+0 // move 1048 428
+0 // release right 1048 428
+0 // wheel 1
+0 // press middle 1142 586
+0 // move 696 711 ctrl
+0 // move 1187 467
+0 // move 1187 467
+0 // release middle 1187 467
+0 // press middle 124 718
+0 // move 1183 697 ctrl shift
+0 // move 790 684 ctrl
+0 // wheel 1
+0 // move 727 172
+0 // release middle 727 172
+0 // press middle 588 132
+0 // move 507 407 alt
+0 // move 1016 82
+0 // move 1125 284
+0 // move 1125 284
+0 // release middle 1125 284
+0 // view 1280 720
+0 // side TWO_THIRDS
+0 // snap 15
+0 // press middle 309 84
+0 // move 309 237
+0 // wheel -1
+0 // move 538 288
+0 // release middle 538 288
+0 // wheel 1
+0 // press right 257 707
+0 // move 1264 670
+0 // move 1145 401 alt
+0 // move 212 493 alt
+0 // wheel -1
+0 // move 427 451
+0 // release right 427 451
+0 // wheel -1
+0 // press middle 0 580
+0 // move 1098 103 ctrl
+0 // move 1098 103 ctrl
+0 // release middle 1098 103 ctrl
+0 // wheel -2
+0 // press middle 516 355
+0 // move 745 485
+0 // wheel 1
+0 // move 954 491 ctrl shift
+0 // move 295 104 ctrl
+0 // move 295 104 ctrl
+0 // release middle 295 104 ctrl
+0 // press middle 420 540
+0 // move 300 706
+0 // move 610 658
+0 // move 610 658
+0 // release middle 610 658
+0 // wheel -1
+0 // press right 456 545
+0 // move 1029 337
+0 // move 399 245 alt
+0 // move 464 204 ctrl shift
+0 // move 464 204 ctrl shift
+0 // release right 464 204 ctrl shift
+0 // wheel -3
+0 // press right 530 198
+0 // move 1239 352 ctrl shift
+0 // move 715 373
+0 // move 464 481
+0 // move 464 481
+0 // release right 464 481
+0 // press middle 981 668
+0 // move 173 676
+0 // move 408 489
+0 // move 408 489
+0 // release middle 408 489
+0 // view 1280 720
+0 // side BOTTOM
+0 // snap 22
+0 // press middle 325 174
+0 // move 56 154 ctrl shift
+0 // move 56 154 ctrl shift
+0 // release middle 56 154 ctrl shift
+0 // wheel 2
+0 // press right 319 561
+0 // move 268 21
+0 // move 210 539
+0 // move 398 216
+0 // move 398 216
+0 // release right 398 216
+0 // wheel -2
+0 // press right 531 557
+0 // move 268 62 ctrl
+0 // move 1194 529 alt
+0 // move 1194 529 alt
+0 // release right 1194 529 alt
+0 // twice 310 536
+0 // press middle 901 187
+0 // move 8 153
+0 // wheel -1
+0 // move 1139 63 ctrl
+0 // move 1086 568 ctrl shift
+0 // move 1086 568 ctrl shift
+0 // release middle 1086 568 ctrl shift
+0 // wheel 2
+0 // twice 391 283
+0 // press middle 200 519
+0 // move 1150 28
+0 // move 1254 517
+0 // move 1254 517
+0 // release middle 1254 517
+0 // press right 1039 253
+0 // move 1071 265
+0 // move 280 426
+0 // move 647 74
+0 // move 647 74
+0 // release right 647 74
+0 // wheel -1
+0 // press middle 749 146
+0 // move 281 478
+0 // move 192 407 ctrl shift
+0 // wheel -1
+0 // move 330 441
+0 // release middle 330 441
+0 // press right 400 365
+0 // move 188 374
+0 // move 939 451
+0 // move 939 451
+0 // release right 939 451
+0 // view 1280 720
+0 // side BOTTOM
+0 // snap 1
+0 // press middle 172 271
+0 // move 81 185 shift
+0 // move 864 692 shift
+0 // move 864 692 shift
+0 // release middle 864 692 shift
+0 // press right 669 91
+0 // move 117 704
+0 // move 148 275
+0 // move 148 275
+0 // release right 148 275
+0 // twice 455 68
+0 // press right 249 464
+0 // move 694 566 alt
+0 // move 694 566 alt
+0 // release right 694 566 alt
+0 // wheel -2
+0 // twice 488 112
+0 // press middle 536 51
+0 // move 413 319 shift
+0 // move 413 319 shift
+0 // release middle 413 319 shift
+0 // wheel 1
+0 // press middle 554 355
+0 // move 512 37
+0 // wheel -1
+0 // move 1053 486
+0 // release middle 1053 486
+0 // wheel 1
+0 // twice 885 672
+0 // press right 1118 402
+0 // move 630 704
+0 // move 701 203
+0 // move 711 55
+0 // wheel 1
+0 // move 882 167
+0 // release right 882 167
+0 // wheel 1
+0 // press right 1226 248
+0 // move 600 46 ctrl shift
+0 // wheel 1
+0 // move 913 3 shift
+0 // move 673 560 ctrl
+0 // move 673 560 ctrl
+0 // release right 673 560 ctrl
+0 // press right 374 1
+0 // move 781 85 ctrl shift
+0 // move 411 254
+0 // wheel -1
+0 // move 294 409
+0 // release right 294 409
+0 // view 800 500
+0 // side TWO_THIRDS
+0 // snap 1
+0 // wheel -2
+0 // twice 541 436
+0 // press middle 673 457
+0 // move 610 199 ctrl
+0 // move 506 76 shift
+0 // move 658 74
+0 // move 658 74
+0 // release middle 658 74
+0 // press right 751 358
+0 // move 142 465
+0 // move 598 408
+0 // wheel -1
+0 // move 136 326 ctrl
+0 // move 136 326 ctrl
+0 // release right 136 326 ctrl
+0 // press middle 642 9
+0 // move 544 348
+0 // move 3 233
+0 // move 515 459
+0 // move 515 459
+0 // release middle 515 459
+0 // wheel 1
+0 // press middle 271 120
+0 // move 774 105
+0 // move 471 252 alt
+0 // wheel 1
+0 // move 785 23
+0 // wheel -1
+0 // move 339 130
+0 // release middle 339 130
+0 // press middle 12 246
+0 // move 497 137
+0 // move 497 137
+0 // release middle 497 137
+0 // press right 475 238
+0 // move 785 60
+0 // move 87 479 ctrl shift
+0 // wheel 1
+0 // move 78 419
+0 // release right 78 419
+0 // press right 396 107
+0 // move 76 297
+0 // wheel 1
+0 // move 368 67
+0 // release right 368 67
+0 // press right 115 360
+0 // move 236 254 ctrl shift
+0 // move 162 1 ctrl shift
+0 // move 162 1 ctrl shift
+0 // release right 162 1 ctrl shift
+0 // view 333 777
+0 // side BACK
+0 // snap 5
+0 // press middle 169 1
+0 // move 173 407
+0 // move 100 730
+0 // move 100 730
+0 // release middle 100 730
+0 // wheel -1
+0 // twice 199 603
+0 // press middle 184 438
+0 // move 24 287
+0 // wheel 1
+0 // move 325 152
+0 // move 325 152
+0 // release middle 325 152
+0 // press right 219 29
+0 // move 204 567
+0 // move 25 749 alt
+0 // move 70 659 shift
+0 // move 70 659 shift
+0 // release right 70 659 shift
+0 // press middle 241 424
+0 // move 144 304 shift
+0 // move 133 415
+0 // move 133 415
+0 // release middle 133 415
+0 // press middle 329 165
+0 // move 106 512 ctrl shift
+0 // move 106 512 ctrl shift
+0 // release middle 106 512 ctrl shift
+0 // press right 218 142
+0 // move 98 249
+0 // wheel -1
+0 // move 163 244 ctrl
+0 // move 291 206
+0 // move 291 206
+0 // release right 291 206
+0 // press middle 192 276
+0 // move 31 510 shift
+0 // move 184 128
+0 // wheel -1
+0 // move 196 409
+0 // release middle 196 409
+0 // press right 11 130
+0 // move 217 726 ctrl shift
+0 // move 217 726 ctrl shift
+0 // release right 217 726 ctrl shift
+0 // view 333 777
+0 // side TOP
+0 // snap 1
+0 // press right 229 254
+0 // move 114 158
+0 // move 114 158
+0 // release right 114 158
+0 // press right 43 564
+0 // move 0 128
+0 // move 0 128
+0 // release right 0 128
+0 // wheel -1
+0 // press right 270 651
+0 // move 57 101
+0 // move 298 196 alt
+0 // move 298 196 alt
+0 // release right 298 196 alt
+0 // twice 275 308
+0 // press right 142 323
+0 // move 124 486
+0 // move 14 421 shift
+0 // wheel -1
+0 // move 255 690 alt
+0 // wheel -1
+0 // move 217 379
+0 // release right 217 379
+0 // wheel -3
+0 // press right 185 698
+0 // move 101 6 shift
+0 // move 258 69
+0 // move 258 69
+0 // release right 258 69
+0 // wheel -2
+0 // press middle 135 302
+0 // move 319 507
+0 // move 319 507
+0 // release middle 319 507
+0 // press middle 304 149
+0 // move 27 218
+0 // move 72 425
+0 // move 72 425
+0 // release middle 72 425
+0 // wheel 1
+0 // press right 57 81
+0 // move 168 195
+0 // move 168 195
+0 // release right 168 195
+0 // view 333 777
+0 // side TOP
+0 // snap 15
+0 // press right 169 453
+0 // move 55 2
+0 // move 55 2
+0 // release right 55 2
+0 // press middle 287 212
+0 // move 182 316 alt
+0 // wheel 1
+0 // move 100 381 ctrl shift
+0 // wheel 1
+0 // move 242 31
+0 // release middle 242 31
+0 // press right 20 384
+0 // move 237 64
+0 // move 237 64
+0 // release right 237 64
+0 // press right 185 278
+0 // move 315 44 shift
+0 // move 162 282 shift
+0 // wheel -1
+0 // move 12 239
+0 // release right 12 239
+0 // wheel 1
+0 // press right 128 440
+0 // move 67 508
+0 // wheel 1
+0 // move 77 621
+0 // move 77 621
+0 // release right 77 621
+0 // wheel -1
+0 // press middle 262 202
+0 // move 81 253 alt
+0 // wheel -1
+0 // move 246 565 ctrl
+0 // wheel 1
+0 // move 53 73
+0 // release middle 53 73
+0 // wheel -3
+0 // press right 255 726
+0 // move 88 239
+0 // move 317 690
+0 // move 317 690
+0 // release right 317 690
+0 // press middle 150 300
+0 // move 290 274 ctrl
+0 // move 133 203 ctrl shift
+0 // move 133 203 ctrl shift
+0 // release middle 133 203 ctrl shift
+0 // view 640 900
+0 // side RIGHT
+0 // snap 5
+0 // wheel 2
+0 // press middle 405 257
+0 // move 519 538
+0 // move 519 538
+0 // release middle 519 538
+0 // wheel 1
+0 // press middle 4 486
+0 // move 459 382
+0 // move 459 382
+0 // release middle 459 382
+0 // wheel -3
+0 // press middle 76 381
+0 // move 182 459 shift
+0 // move 6 108 ctrl
+0 // move 377 348
+0 // wheel 1
+0 // move 39 613
+0 // release middle 39 613
+0 // press middle 335 418
+0 // move 380 189 shift
+0 // wheel -1
+0 // move 507 561 ctrl shift
+0 // wheel -1
+0 // move 404 679
+0 // move 404 679
+0 // release middle 404 679
+0 // wheel -2
+0 // press right 419 290
+0 // move 314 427
+0 // move 580 365 alt
+0 // move 372 659
+0 // move 372 659
+0 // release right 372 659
+0 // press right 160 433
+0 // move 92 415 ctrl
+0 // move 92 415 ctrl
+0 // release right 92 415 ctrl
+0 // wheel -3
+0 // twice 145 656
+0 // press right 91 586
+0 // move 379 754
+0 // wheel 1
+0 // move 165 533
+0 // move 111 392 ctrl shift
+0 // move 111 392 ctrl shift
+0 // release right 111 392 ctrl shift
+0 // press right 129 857
+0 // move 494 322
+0 // move 494 322
+0 // release right 494 322
+0 // view 333 777
+0 // side BOTTOM
+0 // snap 45
+0 // press middle 317 414
+0 // move 100 484
+0 // move 21 409
+0 // move 63 153
+0 // move 63 153
+0 // release middle 63 153
+0 // press middle 165 120
+0 // move 306 466 shift
+0 // move 157 596
+0 // move 157 596
+0 // release middle 157 596
+0 // press right 91 23
+0 // move 316 501 ctrl shift
+0 // move 316 501 ctrl shift
+0 // release right 316 501 ctrl shift
+0 // press right 91 484
+0 // move 54 68
+0 // move 187 93 ctrl shift
+0 // move 187 93 ctrl shift
+0 // release right 187 93 ctrl shift
+0 // twice 66 84
+0 // press right 261 81
+0 // move 258 386
+0 // wheel -1
+0 // move 314 749
+0 // release right 314 749
+0 // twice 67 503
+0 // press right 84 702
+0 // move 113 67 ctrl
+0 // move 129 162 ctrl
+0 // move 140 467
+0 // move 140 467
+0 // release right 140 467
+0 // press right 315 518
+0 // move 163 381
+0 // wheel 1
+0 // move 82 651
+0 // release right 82 651
+0 // press right 86 270
+0 // move 271 49 ctrl
+0 // move 271 49 ctrl
+0 // release right 271 49 ctrl
+0 // view 333 777
+0 // side BOTTOM
+0 // snap 15
+0 // press right 190 271
+0 // move 188 591
+0 // move 41 452
+0 // wheel -1
+0 // move 151 528
+0 // release right 151 528
+0 // wheel 2
+0 // press right 0 765
+0 // move 113 152 shift
+0 // move 113 152 shift
+0 // release right 113 152 shift
+0 // press middle 67 500
+0 // move 313 668
+0 // wheel -1
+0 // move 290 363
+0 // release middle 290 363
+0 // wheel 2
+0 // press middle 211 597
+0 // move 301 136
+0 // move 243 162
+0 // wheel -1
+0 // move 76 461
+0 // release middle 76 461
+0 // wheel -2
+0 // press right 205 270
+0 // move 28 660 ctrl
+0 // move 28 660 ctrl
+0 // release right 28 660 ctrl
+0 // press right 127 169
+0 // move 22 63
+0 // move 22 63
+0 // release right 22 63
+0 // wheel -3
+0 // press middle 6 627
+0 // move 100 145 alt
+0 // wheel 1
+0 // move 313 178 shift
+0 // wheel -1
+0 // move 244 732
+0 // move 244 732
+0 // release middle 244 732
+0 // press middle 231 179
+0 // move 53 267
+0 // move 53 267
+0 // release middle 53 267
+0 // view 800 500
+0 // side FRONT
+0 // snap 15
+0 // press right 702 403
+0 // move 271 151
+0 // wheel -1
+0 // move 173 133
+0 // move 207 483
+0 // move 207 483
+0 // release right 207 483
+0 // wheel 1
+0 // press middle 388 464
+0 // move 709 340 ctrl shift
+0 // move 543 357
+0 // move 447 489
+0 // move 447 489
+0 // release middle 447 489
+0 // wheel -2
+0 // press middle 578 466
+0 // move 148 16
+0 // wheel -1
+0 // move 353 72
+0 // release middle 353 72
+0 // twice 141 354
+0 // press middle 713 34
+0 // move 47 33 ctrl
+0 // wheel -1
+0 // move 773 468 alt
+0 // wheel -1
+0 // move 208 57
+0 // wheel -1
+0 // move 769 323
+0 // release middle 769 323
+0 // press middle 100 405
+0 // move 209 150 ctrl
+0 // move 267 10 ctrl
+0 // move 289 24 ctrl
+0 // move 289 24 ctrl
+0 // release middle 289 24 ctrl
+0 // press right 294 316
+0 // move 31 403 alt
+0 // wheel -1
+0 // move 355 240
+0 // move 221 365
+0 // move 221 365
+0 // release right 221 365
+0 // wheel 1
+0 // twice 206 147
+0 // press middle 4 178
+0 // move 97 251
+0 // move 606 177 shift
+0 // move 606 177 shift
+0 // release middle 606 177 shift
+0 // wheel -2
+0 // press middle 510 84
+0 // move 651 392
+0 // move 651 392
+0 // release middle 651 392

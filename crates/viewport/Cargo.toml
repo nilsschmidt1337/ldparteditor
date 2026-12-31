@@ -1,0 +1,22 @@
+[package]
+name = "viewport"
+description = "Draws parts and finds what is under a point."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+futures-channel.workspace = true
+mesh.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+wgpu.workspace = true
+
+[dev-dependencies]
+pollster.workspace = true

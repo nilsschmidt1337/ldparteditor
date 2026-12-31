@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""Lists behaviours of the original without a proof and fails if there are any. Name areas to list theirs.
+
+A test proves a behaviour by naming it: `proves: GEA-100 GEA-102`. A walk through the app does it the same way. What is
+left out on purpose says why in `left_out`."""
+import collections, json, pathlib, re, sys
+
+root = pathlib.Path(__file__).resolve().parents[2]
+rows = {row["id"]: row for row in map(json.loads, (root / ".agentfiles/behaviours/behaviours.jsonl").open())}
+sources = [*root.glob("crates/**/tests/**/*.rs"), *root.glob("crates/*/src/**/*.rs"), *root.glob(".agentfiles/verify/walks/*.js")]
+found = set()
+for path in sources:
+    if path.exists():
+        for ids in re.findall(r"proves:((?: [A-Z]+-\d+\w*)+)", path.read_text()):
+            found.update(ids.split())
+unknown = found - rows.keys()
+left_out = {id for id, row in rows.items() if "left_out" in row}
+missing = [row for id, row in rows.items() if id not in found | left_out]
+wanted = set(sys.argv[1:])
+for row in missing:
+    if row["area"] in wanted:
+        print(f'{row["id"]:10} {row["proof"]:8} {row["name"]}')
+for area, count in collections.Counter(row["area"] for row in missing).most_common():
+    print(f"{count:4} of {sum(row['area'] == area for row in rows.values()):4} open in {area}")
+if unknown:
+    print("These don't exist:", *sorted(unknown))
+if both := found & left_out:
+    print("These are left out and proven:", *sorted(both))
+print(f"{len(rows) - len(missing) - len(left_out)} of {len(rows)} behaviours are proven, {len(left_out)} are left out.")
+sys.exit(bool(missing or unknown or both))
