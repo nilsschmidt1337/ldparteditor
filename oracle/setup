@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# Fetches everything the comparison needs into .reference: the original program, a JDK and the official parts library.
+# Run it again at any time; it only does what is missing.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+commit=58369f1fa5dea835db98a3a1115680b7930a1535
+mkdir -p .reference
+# Checkouts can share it through a link, and it has to outlive each of them.
+ref=$(realpath .reference)
+
+[ -d "$ref/original" ] || {
+  git clone --quiet https://github.com/nilsschmidt1337/ldparteditor "$ref/original.part"
+  git -C "$ref/original.part" checkout --quiet "$commit"
+  mv "$ref/original.part" "$ref/original"
+}
+[ -d "$ref/jdk" ] || {
+  mkdir -p "$ref/jdk.part"
+  curl -fsSL "https://api.adoptium.net/v3/binary/latest/25/ga/linux/x64/jdk/hotspot/normal/eclipse" | tar xz -C "$ref/jdk.part" --strip-components=1
+  mv "$ref/jdk.part" "$ref/jdk"
+}
+[ -d "$ref/library" ] || {
+  curl -fsSL -o "$ref/complete.zip" https://library.ldraw.org/library/updates/complete.zip
+  mkdir "$ref/library.part"
+  unzip -q "$ref/complete.zip" -d "$ref/library.part"
+  mv "$ref/library.part/ldraw" "$ref/library"
+  rmdir "$ref/library.part"
+}
+
+# The libraries the original's own build file names, checked against the checksums it lists.
+jars=$ref/original/dependencies
+mkdir -p "$jars/linux-gtk3"
+python3 - "$ref/original/build-linux.xml" "$jars" <<'PY'
+import hashlib, pathlib, re, sys, urllib.request
+build, target = pathlib.Path(sys.argv[1]).read_text(), pathlib.Path(sys.argv[2])
+for name, checksum, folder in re.findall(r'file="([^"]+)"\s+destdir="[^"]+"\s+checksum="([^"]+)"\s+dir="([^"]+)"', build):
+    file = target / name
+    if not file.exists():
+        file.write_bytes(urllib.request.urlopen(f"https://downloads.sourceforge.net/project/partcreator/{folder}/{name}").read())
+    if hashlib.sha1(file.read_bytes()).hexdigest() != checksum:
+        sys.exit(f"{name} does not match its checksum")
+PY
+[ -f "$jars/linux-gtk3/swt.jar" ] || unzip -qo "$jars"/swt-*linux*.zip -d "$jars/linux-gtk3"
+[ -d "$ref/original/libs/lwjgl3" ] || unzip -qo "$jars/lwjgl3.3.3.zip" -d "$ref/original/libs"
+
+# The harness replaces a few window classes; that only works when their packages are not signed.
+[ -d "$ref/windowing" ] || {
+  mkdir "$ref/windowing.part"
+  for jar in "$jars/linux-gtk3/swt.jar" "$jars"/org.eclipse.jface_*.jar; do unzip -qo "$jar" -x 'META-INF/*' -d "$ref/windowing.part"; done
+  mv "$ref/windowing.part" "$ref/windowing"
+}
+
+classpath=$ref/windowing:$(find "$jars" "$ref/original/libs" -name '*.jar' ! -name swt.jar ! -name 'org.eclipse.jface_*' ! -name '*windows*' ! -name '*macos*' ! -name '*sources*' ! -name '*javadoc*' | sort | paste -sd:)
+echo "$classpath" > "$ref/classpath"
+[ -d "$ref/classes" ] || {
+  mkdir -p "$ref/classes.part"
+  git -C "$ref/original" ls-files src src-linux | grep '\.java$' | sed "s#^#$ref/original/#" > "$ref/sources"
+  "$ref/jdk/bin/javac" -nowarn -d "$ref/classes.part" -cp "$classpath" -encoding UTF-8 @"$ref/sources"
+  (cd "$ref/original/src" && find . -type f ! -name '*.java' -exec cp --parents {} "$ref/classes.part" \;)
+  mv "$ref/classes.part" "$ref/classes"
+}

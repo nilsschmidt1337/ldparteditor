@@ -1,0 +1,17 @@
+{
+  "name": "NAME",
+  "short_name": "NAME",
+  "description": "Make and correct parts for the LDraw library.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f3f2",
+  "theme_color": "#f3f3f2",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "icon-whole.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ],
+  "file_handlers": [{ "action": "./", "accept": { "application/x-ldraw": [".dat"], "model/stl": [".stl"] } }],
+  "launch_handler": { "client_mode": "focus-existing" }
+}

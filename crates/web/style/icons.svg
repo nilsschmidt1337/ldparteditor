@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="add-edges" viewBox="0 0 20 20"><path d="M4 8l6-4 6 4v6l-6 3-6-3zM4 8l6 3 6-3M10 11v6" opacity=".42"/><path d="M4 8l6 3 6-3M10 11v6"/></symbol>
+  <symbol id="align" viewBox="0 0 20 20"><path d="M4 3v14M7 6h9v3H7zM7 12h5v3H7z" opacity=".42"/><path d="M4 3v14"/></symbol>
+  <symbol id="angle" viewBox="0 0 20 20"><path d="M4 16h12M4 16 13 5M10 16a6 6 0 0 0-2-4.6" opacity=".42"/><path d="M10 16a6 6 0 0 0-2-4.6"/></symbol>
+  <symbol id="back" viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></symbol>
+  <symbol id="close" viewBox="0 0 20 20"><path d="M6 6l8 8M14 6l-8 8"/></symbol>
+  <symbol id="cloud" viewBox="0 0 20 20"><path d="M10 4v8M7 9l3 3 3-3M4 15h12"/></symbol>
+  <symbol id="colour" viewBox="0 0 20 20"><path d="M10 3s5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 5-9 5-9"/></symbol>
+  <symbol id="combine-solids" viewBox="0 0 20 20"><path d="M4 8a4 4 0 1 1 6 3.5V16h7V8h-5.2" opacity=".42"/><path d="M12 8h5v8h-7v-4.5"/></symbol>
+  <symbol id="conditional" viewBox="0 0 20 20"><path d="M10 4v12" opacity=".42"/><path d="M10 4v12M4 7l6-3 6 3M4 13l6 3 6-3"/></symbol>
+  <symbol id="crossing-edges" viewBox="0 0 20 20"><path d="M3 7l9-3v9l-9 3zM8 9l9-2v8l-9 2z" opacity=".42"/><path d="M8 5.5V14.5"/></symbol>
+  <symbol id="cut" viewBox="0 0 20 20"><path d="M3 6h14v8H3zM10 3v14" opacity=".42"/><path d="M10 3v14"/></symbol>
+  <symbol id="delete" viewBox="0 0 20 20"><path d="M4 6h12M8 6V4h4v2M6 6l1 10h6l1-10"/></symbol>
+  <symbol id="distance" viewBox="0 0 20 20"><path d="M4 7v6M16 7v6M4 10h12" opacity=".42"/><path d="M4 10h12"/></symbol>
+  <symbol id="duplicate" viewBox="0 0 20 20"><path d="M7 7h9v9H7zM4 13V4h9" opacity=".42"/><rect x="7" y="7" width="9" height="9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="extrude" viewBox="0 0 20 20"><path d="M4 13h8v4H4zM8 10V3M5.5 5.5 8 3l2.5 2.5M4 13l4-3h8l-4 3M16 10v4l-4 3" opacity=".42"/><path d="M8 10V3"/></symbol>
+  <symbol id="eye" viewBox="0 0 20 20"><path d="M2.5 10S5 5 10 5s7.5 5 7.5 5-2.5 5-7.5 5S2.5 10 2.5 10M10 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></symbol>
+  <symbol id="face" viewBox="0 0 20 20"><path d="M4 5h12v10H4z" opacity=".42"/><rect x="4" y="5" width="12" height="10" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="file" viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5zM12 3v3h3"/></symbol>
+  <symbol id="flip" viewBox="0 0 20 20"><path d="M10 3v14M7 6 3 14h4zM13 6l4 8h-4z" opacity=".42"/><path d="M13 6l4 8h-4z"/></symbol>
+  <symbol id="folder" viewBox="0 0 20 20"><path d="M3 5h5l2 2h7v9H3z"/></symbol>
+  <symbol id="hide" viewBox="0 0 20 20"><path d="M3 3l14 14M8 5.3C13.5 4 17.5 10 17.5 10s-.8 1.6-2.3 3M12 14.7C6.5 16 2.5 10 2.5 10s.8-1.6 2.3-3"/></symbol>
+  <symbol id="join-points" viewBox="0 0 20 20"><path d="M4 5l5 4M4 15l5-4M16 10h-4" opacity=".42"/><circle cx="10.500" cy="10" r="2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="join-rectangles" viewBox="0 0 20 20"><path d="M4 5h12v10H4zM4 15 16 5" opacity=".42"/><path d="M4 5h12v10H4z"/></symbol>
+  <symbol id="keys" viewBox="0 0 20 20"><path d="M3 6h14v8H3zM6 9v0M10 9v0M14 9v0M7 12h6"/></symbol>
+  <symbol id="line" viewBox="0 0 20 20"><path d="M5 15 15 5" opacity=".42"/><path d="M5 15 15 5"/></symbol>
+  <symbol id="menu" viewBox="0 0 20 20"><path d="M4 6h12M4 10h12M4 14h12"/></symbol>
+  <symbol id="merge" viewBox="0 0 20 20"><path d="M4 10h5M16 10h-5M7 8l2 2-2 2M13 8l-2 2 2 2" opacity=".42"/><circle cx="10" cy="10" r="1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="merge-faces" viewBox="0 0 20 20"><path d="M4 5h12v10H4z" opacity=".42"/><path d="M4 5h12v10H4z"/></symbol>
+  <symbol id="mirror" viewBox="0 0 20 20"><path d="M10 3v14M3 7h4v7H3zM13 7h4v7h-4z" opacity=".42"/><path d="M13 7h4v7h-4z"/></symbol>
+  <symbol id="more" viewBox="0 0 20 20"><path d="M5 10v0M10 10v0M15 10v0"/></symbol>
+  <symbol id="move" viewBox="0 0 20 20"><path d="M10 3v14M3 10h14M8 5l2-2 2 2M8 15l2 2 2-2M5 8l-2 2 2 2M15 8l2 2-2 2"/></symbol>
+  <symbol id="ok" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8"/></symbol>
+  <symbol id="open" viewBox="0 0 20 20"><path d="M3 15V5h5l2 2h6v2M3 15l3-6h12l-3 6z"/></symbol>
+  <symbol id="find-overlaps" viewBox="0 0 20 20"><path d="M3 4h9v9H3zM8 7h9v9H8z" opacity=".42"/><rect x="8" y="7" width="4" height="6" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="panel-bottom" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM3 11h14"/></symbol>
+  <symbol id="panel-left" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM8 4v12"/></symbol>
+  <symbol id="panel-right" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM12 4v12"/></symbol>
+  <symbol id="next" viewBox="0 0 20 20"><path d="M5 8l5 5 5-5"/></symbol>
+  <symbol id="previous" viewBox="0 0 20 20"><path d="M5 12l5-5 5 5"/></symbol>
+  <symbol id="pattern" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM6 13l3-6 2 4 3-4" opacity=".42"/><path d="M6 13l3-6 2 4 3-4"/></symbol>
+  <symbol id="picture" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM4 14l4-4 3 3 2-2 3 3M13 7v0"/></symbol>
+  <symbol id="plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
+  <symbol id="point" viewBox="0 0 20 20"><path d="M4 4v0M16 4v0M4 16v0M16 16v0" opacity=".42"/><circle cx="10" cy="10" r="3" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="primitive" viewBox="0 0 20 20"><path d="M4 6c0-2.5 12-2.5 12 0v8c0 2.5-12 2.5-12 0zM4 6c0 2.5 12 2.5 12 0" opacity=".42"/><path d="M4 6c0 2.5 12 2.5 12 0"/></symbol>
+  <symbol id="problem" viewBox="0 0 20 20"><path d="M10 4 3 16h14zM10 9v3M10 14v0"/></symbol>
+  <symbol id="quad" viewBox="0 0 20 20"><path d="M4 5h12v10H4z" opacity=".42"/><rect x="4" y="5" width="12" height="10" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="redo" viewBox="0 0 20 20"><path d="M13 5l3 3-3 3M16 8H8a4 4 0 0 0 0 8h3"/></symbol>
+  <symbol id="reduce" viewBox="0 0 20 20"><path d="M4 4h12v12H4zM4 4l12 12" opacity=".42"/><path d="M4 4h12v12H4z"/></symbol>
+  <symbol id="review" viewBox="0 0 20 20"><path d="M4 4h12v9H9l-3 3v-3H4zM7 8.5l2 2 4-4"/></symbol>
+  <symbol id="rings-and-cones" viewBox="0 0 20 20"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12M10 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5" opacity=".42"/><path d="M10 5.8a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4"/></symbol>
+  <symbol id="rotate" viewBox="0 0 20 20"><path d="M15.5 7A6.5 6.5 0 1 0 16.5 11M16 3v4h-4"/></symbol>
+  <symbol id="round" viewBox="0 0 20 20"><path d="M4 6h3M4 10h6M4 14h10" opacity=".42"/><path d="M14 14v0"/></symbol>
+  <symbol id="save" viewBox="0 0 20 20"><path d="M4 4h10l2 2v10H4zM7 4v4h5V4M7 16v-4h6v4"/></symbol>
+  <symbol id="scale" viewBox="0 0 20 20"><path d="M4 11v5h5M16 9V4h-5M4 16 16 4"/></symbol>
+  <symbol id="search" viewBox="0 0 20 20"><path d="M9 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10M12.6 12.6 16 16"/></symbol>
+  <symbol id="settings" viewBox="0 0 20 20"><path d="M4 6h7M15 6h1M13 4v4M4 14h1M9 14h7M7 12v4"/></symbol>
+  <symbol id="set-coordinates" viewBox="0 0 20 20"><path d="M4 16V4M4 16h12M4 16l6-6" opacity=".42"/><path d="M10 10v0"/></symbol>
+  <symbol id="slanted-matrix" viewBox="0 0 20 20"><path d="M7 5h10l-4 10H3z" opacity=".42"/><path d="M7 5 3 15"/></symbol>
+  <symbol id="slice" viewBox="0 0 20 20"><path d="M4 7l6-3 6 3v7l-6 3-6-3zM2 12l16-4" opacity=".42"/><path d="M2 12l16-4"/></symbol>
+  <symbol id="smooth" viewBox="0 0 20 20"><path d="M3 14c4 0 3-8 7-8s3 8 7 8" opacity=".42"/><path d="M3 14c4 0 3-8 7-8s3 8 7 8"/></symbol>
+  <symbol id="snap" viewBox="0 0 20 20"><path d="M5 4v6a5 5 0 0 0 10 0V4M5 7h3V4M12 4v3h3M8 7v3a2 2 0 0 0 4 0V7"/></symbol>
+  <symbol id="sort" viewBox="0 0 20 20"><path d="M4 5h5M4 10h7M4 15h9M15 5v10M12.5 12.5 15 15l2.5-2.5" opacity=".42"/><path d="M15 5v10M12.5 12.5 15 15l2.5-2.5"/></symbol>
+  <symbol id="space-evenly" viewBox="0 0 20 20"><path d="M4 3v14M16 3v14M8 6h4v8H8z" opacity=".42"/><rect x="8" y="6" width="4" height="8" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="split-triangles" viewBox="0 0 20 20"><path d="M4 5h12v10H4zM4 15 16 5" opacity=".42"/><path d="M4 15 16 5"/></symbol>
+  <symbol id="split-lines" viewBox="0 0 20 20"><path d="M4 15 16 5" opacity=".42"/><circle cx="10" cy="10" r="2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="subdivide" viewBox="0 0 20 20"><path d="M4 4h12v12H4zM10 4v12M4 10h12" opacity=".42"/><path d="M10 4v12M4 10h12"/></symbol>
+  <symbol id="subpart" viewBox="0 0 20 20"><path d="M4 8l6-4 6 4v6l-6 3-6-3zM4 8l6 3 6-3M10 11v6"/></symbol>
+  <symbol id="swap-axes" viewBox="0 0 20 20"><path d="M4 7h12l-3-3M16 13H4l3 3"/></symbol>
+  <symbol id="sweep" viewBox="0 0 20 20"><path d="M4 16C4 8 16 12 16 4M2 16h4M14 4h4" opacity=".42"/><path d="M4 16C4 8 16 12 16 4"/></symbol>
+  <symbol id="close-t-junctions" viewBox="0 0 20 20"><path d="M3 5h14M10 5v11" opacity=".42"/><circle cx="10" cy="5" r="2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="take" viewBox="0 0 20 20"><path d="M11 5l4 4M12.500 6.500 5 14v2h2l7.500-7.500M10 4l6 6" opacity=".42"/><path d="M11 5l4 4M13 3a2.800 2.800 0 0 1 4 4l-3 3-4-4z"/></symbol>
+  <symbol id="text" viewBox="0 0 20 20"><path d="M5 16 10 4l5 12M7 12h6"/></symbol>
+  <symbol id="texture" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM3 8h14M7 4v4M13 4v4M5 8v4h10V8" opacity=".42"/><path d="M5 12h10"/></symbol>
+  <symbol id="theme" viewBox="0 0 20 20"><path d="M10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6M10 3v1M10 16v1M3 10h1M16 10h1M5 5l.7.7M14.3 14.3l.7.7M15 5l-.7.7M5.7 14.3 5 15"/></symbol>
+  <symbol id="convert-lines" viewBox="0 0 20 20"><path d="M4 15 9 5M11 15 16 5" opacity=".42"/><path d="M11 15 16 5"/></symbol>
+  <symbol id="triangle" viewBox="0 0 20 20"><path d="M4 16 10 4l6 12z" opacity=".42"/><path d="M4 16 10 4l6 12z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="undo" viewBox="0 0 20 20"><path d="M7 5 4 8l3 3M4 8h8a4 4 0 0 1 0 8H9"/></symbol>
+  <symbol id="view-1" viewBox="0 0 20 20"><path d="M3 4h14v12H3z"/></symbol>
+  <symbol id="view-2" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM10 4v12"/></symbol>
+  <symbol id="view-4" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM10 4v12M3 10h14"/></symbol>
+  <symbol id="view-classic" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM8 4v12M3 10h5M10.5 7h4M10.5 10h4M10.5 13h2"/></symbol>
+  <symbol id="random-colours" viewBox="0 0 20 20"><path d="M4 4h5v5H4zM11 4h5v5h-5zM4 11h5v5H4zM11 11h5v5h-5z" opacity=".42"/><path d="M11 4h5v5h-5zM4 11h5v5H4z"/></symbol>
+  <symbol id="remove-colours" viewBox="0 0 20 20"><path d="M10 3s-5 5.500-5 9a5 5 0 0 0 10 0c0-3.500-5-9-5-9z" opacity=".42"/><path d="M4 4l12 12"/></symbol>
+  <symbol id="snap-to-grid" viewBox="0 0 20 20"><path d="M4 7.500h12M4 12.500h12M7.500 4v12M12.500 4v12" opacity=".42"/><path d="M12.500 5.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4"/></symbol>
+  <symbol id="turn-diagonal" viewBox="0 0 20 20"><path d="M4 4h12v12H4zM4 4l12 12" opacity=".42"/><path d="M4 16 16 4M12 4h4v4"/></symbol>
+  <symbol id="unify" viewBox="0 0 20 20"><path d="M3 5l4 3M3 15l4-3M17 5l-4 3M17 15l-4-3" opacity=".42"/><path d="M10 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6"/></symbol>
+  <symbol id="remove-broken" viewBox="0 0 20 20"><path d="M3 15 10 4l7 11" opacity=".42"/><path d="M7 13l6 5M13 13l-6 5"/></symbol>
+  <symbol id="crossing-points" viewBox="0 0 20 20"><path d="M4 4l12 12M4 16 16 4" opacity=".42"/><circle cx="10" cy="10" r="2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="cut-crossing" viewBox="0 0 20 20"><path d="M3 11l9-6 5 4-9 6zM10 2v15" opacity=".42"/><path d="M10 6.300v7.300"/></symbol>
+  <symbol id="halve" viewBox="0 0 20 20"><path d="M3 6h14v8H3zM10 3v14" opacity=".42"/><path d="M10 6h7v8h-7z"/></symbol>
+  <symbol id="new" viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5zM12 3v3h3"/></symbol>
+  <symbol id="recent" viewBox="0 0 20 20"><path d="M3 5h5l2 2h7v9H3z"/></symbol>
+  <symbol id="export" viewBox="0 0 20 20"><path d="M10 4v8M7 9l3 3 3-3M4 15h12"/></symbol>
+  <symbol id="import" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM4 14l4-4 3 3 2-2 3 3M13 7v0"/></symbol>
+  <symbol id="end-review" viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></symbol>
+  <symbol id="open-project" viewBox="0 0 20 20"><path d="M3 5h5l2 2h7v9H3z"/></symbol>
+  <symbol id="project-folder" viewBox="0 0 20 20"><path d="M3 15V5h5l2 2h6v2M3 15l3-6h12l-3 6z"/></symbol>
+  <symbol id="official-folder" viewBox="0 0 20 20"><path d="M3 5h5l2 2h7v9H3z"/></symbol>
+  <symbol id="unofficial-folder" viewBox="0 0 20 20"><path d="M3 5h5l2 2h7v9H3z"/></symbol>
+  <symbol id="new-project" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
+  <symbol id="rename-project" viewBox="0 0 20 20"><path d="M5 16 10 4l5 12M7 12h6"/></symbol>
+  <symbol id="usual-libraries" viewBox="0 0 20 20"><path d="M7 5 4 8l3 3M4 8h8a4 4 0 0 1 0 8H9"/></symbol>
+  <symbol id="usual-colours" viewBox="0 0 20 20"><path d="M7 5 4 8l3 3M4 8h8a4 4 0 0 1 0 8H9"/></symbol>
+  <symbol id="reset-settings" viewBox="0 0 20 20"><path d="M7 5 4 8l3 3M4 8h8a4 4 0 0 1 0 8H9"/></symbol>
+  <symbol id="keep-library" viewBox="0 0 20 20"><path d="M10 4v8M7 9l3 3 3-3M4 15h12"/></symbol>
+  <symbol id="choose-colours" viewBox="0 0 20 20"><path d="M10 3s5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 5-9 5-9"/></symbol>
+  <symbol id="save-settings" viewBox="0 0 20 20"><path d="M4 4h10l2 2v10H4zM7 4v4h5V4M7 16v-4h6v4"/></symbol>
+  <symbol id="load-settings" viewBox="0 0 20 20"><path d="M3 15V5h5l2 2h6v2M3 15l3-6h12l-3 6z"/></symbol>
+  <symbol id="save-as" viewBox="0 0 20 20"><path d="M4 4h10l2 2v10H4zM7 4v4h5V4M7 16v-4h6v4"/></symbol>
+  <symbol id="save-all" viewBox="0 0 20 20"><path d="M4 4h10l2 2v10H4zM7 4v4h5V4M7 16v-4h6v4"/></symbol>
+  <symbol id="rename" viewBox="0 0 20 20"><path d="M5 16 10 4l5 12M7 12h6"/></symbol>
+  <symbol id="draft" viewBox="0 0 20 20"><path d="M5 3h7l3 3v11H5zM12 3v3h3"/></symbol>
+  <symbol id="subfile" viewBox="0 0 20 20"><path d="M4 8l6-4 6 4v6l-6 3-6-3zM4 8l6 3 6-3M10 11v6"/></symbol>
+  <symbol id="second-window" viewBox="0 0 20 20"><path d="M3 4h14v12H3zM12 4v12"/></symbol>
+  <symbol id="colour-table" viewBox="0 0 20 20"><path d="M10 3s5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 5-9 5-9"/></symbol>
+  <symbol id="copy-to-unofficial" viewBox="0 0 20 20"><path d="M7 7h9v9H7zM4 13V4h9" opacity=".42"/><rect x="7" y="7" width="9" height="9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="help" viewBox="0 0 20 20"><path d="M7.5 8a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.8-1.1 1.8M10 15v0"/></symbol>
+  <symbol id="about" viewBox="0 0 20 20"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14M10 9v5M10 6.500v0"/></symbol>
+  <symbol id="minus" viewBox="0 0 20 20"><path d="M4 10h12"/></symbol>
+  <symbol id="fold" viewBox="0 0 20 20"><path d="M8 5l5 5-5 5"/></symbol>
+</svg>

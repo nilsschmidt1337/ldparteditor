@@ -1,0 +1,130 @@
+1-16chrd.dat - Chord 0.0625
+1-16ri19.dat - ~Moved to 1-16ring19
+1-16ring9.dat - Ring  9 x 0.0625
+1-4con15.dat - Cone 15 x 0.25
+1-4con35.dat - Cone 35 x 0.25
+1-4cyli2.dat - Cylinder 0.25 without Conditional Lines
+1-4rin13.dat - ~Ring 13 x 0.25 (Obsolete)
+1-4rin48.dat - ~Ring 48 x 0.25 (Obsolete)
+1-4ring2.dat - Ring  2 x 0.25
+1-4ring5.dat - Ring  5 x 0.25
+1-8con13.dat - Cone 13 x 0.125
+1-8cylh.dat - Cylinder Helical 0.125
+1-8rin19.dat - ~Ring 19 x 0.125 (Obsolete)
+1-8ring23.dat - Ring 23 x 0.125
+1-8sphe.dat - Sphere 0.125
+2-4con1.dat - Cone  1 x 0.5
+2-4con8.dat - Cone  8 x 0.5
+2-4rin11.dat - ~Ring 11 x 0.5 (Obsolete)
+2-4rin52.dat - ~Ring 52 x 0.5 (Obsolete)
+2-4ring22.dat - Ring 22 x 0.5
+2-4ring44.dat - Ring 44 x 0.5
+2-8sphe.dat - Sphere 0.25
+3-16con5.dat - Cone  5 x 0.1875
+3-16ndis.dat - Disc Negative 0.1875
+3-16ring1.dat - Ring  1 x 0.1875
+3-16ring8.dat - Ring  8 x 0.1875
+3-4rin10.dat - ~Ring 10 x 0.75 (Obsolete)
+3-4ring9.dat - Ring  9 x 0.75
+3-8con9.dat - Cone  9 x 0.375
+3-8rin18.dat - ~Ring 18 x 0.375 (Obsolete)
+3-8ring29.dat - Ring 29 x 0.375
+4-4con14.dat - Cone 14 x 1.0
+4-4con3.dat - Cone  3 x 1.0
+4-4con49.dat - Cone 49 x 1.0
+4-4cylc3.dat - Cylinder Closed 1.0 without Top or Bottom Edge Lines
+4-4rin13.dat - ~Ring 13 x 1.0 (Obsolete)
+4-4rin29.dat - ~Ring 29 x 1.0 (Obsolete)
+4-4rin46.dat - ~Ring 46 x 1.0 (Obsolete)
+4-4ring11.dat - Ring 11 x  1.0
+4-4ring24.dat - Ring 24 x 1.0
+4-4ring37.dat - Ring 37 x 1.0
+4-4ring52.dat - Ring 52 x 1.0
+5-16con12.dat - Cone 12 x 0.3125
+5-16ring12.dat - Ring 12 x 0.3125
+5-8disc.dat - Disc 0.625
+7-16rin1.dat - ~Ring  1 x 0.4375 (Obsolete)
+7-8con3.dat - Cone  3 x 0.875
+7-8ring16.dat - Ring 16 x 0.875
+arm3.dat - Hinge Arm 3 Finger without Ribs with Truncated Middle Finger
+axl3hol9.dat - Technic Axle Hole Semi-Reduced Tooth Inner Edges
+axleconnect.dat - Technic Axle to Connector Hole Perpendicular Joint 0.5
+axlehol6.dat - Technic Axle Hole Tooth
+box2-7p.dat - Box with 2 Faces without 7 Adjacent Edges
+box3u5p.dat - Box with  3 Faces without  5 Edges
+box4o8a.dat - Box with 4 Faces (2 Parallel Pairs) without Top and Bottom Edges
+bushloc2.dat - Bush Lock 2
+clh2c.dat - Click Lock Hinge Single Finger - Common Geometry
+clikitsstud.dat - Clikits Stud
+clip7.dat - Clip for Round Arm  4 LDU
+confricrib1.dat - Technic Friction Pin Rib
+connectcollar2.dat - Technic Pin Collar Half with Small Rectangular Hole and Short Slit
+cylj3x4.dat - Cylinder Joint  3 to  4
+ddoorhingepin.dat - Duplo Door Hinge Half With Adjacent Cutout
+duplopin.dat - Duplo Train Track Connector Male
+fric2.dat - Technic Pin Friction Rib Short with 4 Rounded Corners
+logo-adidas-text-box.dat - Logo Adidas Text - Outer Box
+logo-boss-text-01.dat - Logo Boss Text From 1924 To 2021
+logo-bugatti.dat - Logo Bugatti
+logo-concorde-text.dat - Logo Concorde Text
+logo-ferrari-badge-simplified-rounded.dat - Logo Ferrari Badge Rounded (since 1990) Low Resolution
+logo-ferrari-text-sf.dat - Logo Ferrari Text "SF" High Resolution
+logo-fire-badge-small-flame.dat - Logo Fire Brand Small Flame
+logo-lamborghini-bull-3.dat - Logo Lamborghini Bull - First Part
+logo-legoland-box.dat - Logo Legoland Box
+logo-magneti-marelli-oval.dat - Logo Magneti Marelli Inner Elliptical Frame
+logo-mercedes-benz-text-box.dat - Logo Mercedes-Benz Text Box
+logo-nasa.dat - Logo NASA Worm Logo
+logo-petronas-box.dat - Logo Petronas Image Outerbox
+logo-porsche-gt3-box.dat - Logo Porsche GT3 Outer Box
+logo-santander-text-box.dat - Logo Santander Text Outerbox
+logo-sparco-text.dat - Logo Sparco Text and Line
+logo-ubs-text-box.dat - Logo UBS Text Outerbox
+logo-wec-text.dat - Logo WEC Text
+mstud.dat - Modulex Stud with "M" Logo
+npeghol16.dat - ~Technic Peg Hole Corner 0.125 (Obsolete)
+npeghol6.dat - Technic Peg Hole Beam Negative 0.25
+peghole.dat - Peg Hole End
+r04o1375.dat - Torus Outside  1 x 1.3750 x 0.25
+rect2a.dat - Rectangle with 2 Adjacent Edges
+ring3.dat - ~Moved to 4-4ring3
+stu2.dat - ~Moved to 8\stud
+stu218a.dat - ~Moved to 8\stud18a
+stu225.dat - ~Moved to 8\stud25
+stu24f1n.dat - ~Moved to 8\stud4f1n
+stu24oda.dat - ~Moved to 8\stud4oda
+stu2p01.dat - ~Moved to 8\studp01
+stud16.dat - Stud Tube Open Split
+stud21a.dat - Stud Tube Open Slot without Slot Base Edges
+stud2s2e.dat - Open Stud Extension with 0.5 LDU Inner Stopper Ring
+stud4f4s.dat - Stud Tube Open with  4 Fillets Standard
+stud8a.dat - Stud Duplo Tube without Base Edge
+stug-11x1.dat - Stud Group 11 x  1
+stug-1x8.dat - Stud Group  1 x  8
+stug-8x1.dat - Stud Group  8 x  1
+stug2-1x4.dat - Stud Open Group  1 x  4
+stug20-1x5.dat - Stud Duplo Group  1 x  5
+stug26-5x5.dat - Stud Group  5 x  5 without Logo
+stug4-1x2.dat - Stud Tube Open Group  1 x  2
+stug4.dat - ~Moved to stug-4x4
+stug7-4x4.dat - Stud Duplo Open Group  4 x  4
+t01i0702.dat - Torus Inside  1 x 0.0702 x 1
+t01o0667.dat - Torus Outside  1 x 0.0667 x 1
+t01o4000.dat - Torus Outside  1 x 0.4000 x 1
+t02o2308.dat - Torus Outside  1 x 0.2308 x 0.5
+t04i1333.dat - Torus Inside  1 x 0.1333 x 0.25
+t04i5455.dat - Torus Inside  1 x 0.5455 x 0.25
+t04o1667.dat - Torus Outside  1 x 0.1667 x 0.25
+t04o6250.dat - Torus Outside  1 x 0.6250 x 0.25
+t04q3333.dat - Torus Tube  1 x 0.3333 x 0.25
+t08i4167.dat - Torus Inside  1 x 0.4167 x 0.125
+t16i0909.dat - Torus Inside  1 x 0.0909 x 0.0625
+tootb28s.dat - Single Tooth Short for Technic Bevel Gear 28 Tooth
+toothl.dat - Single Tooth for Large Technic Gears
+type-engraved-swiss721bt-n3.dat - Type Engraved Swiss721BT Number "3"
+type-swiss721bt-bold-n5.dat - Type Swiss721BT Number "5" Bold
+type-swiss721bt-bold-uk.dat - Type Swiss721BT Upper Case "K" Bold
+type-swiss721bt-bold-uy.dat - Type Swiss721BT Upper Case "Y" Bold
+typestul.dat - Type Stencil Upper Case L
+wpin2a.dat - Wheel Holding Pin with  2 Fillets without Bottom Faces
+znap4.dat - Znap Peghole Spacer - Half, 45 Degrees

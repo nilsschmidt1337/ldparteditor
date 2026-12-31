@@ -1,0 +1,3 @@
+﻿0 Zahnräder ⚙
+2 24 0 0 0 1 0 0
+0 the end

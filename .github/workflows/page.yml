@@ -1,0 +1,70 @@
+name: Page
+
+# Checks the program, builds the page with the current parts of LDraw.org and puts it online.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: page-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      # What isn't given out needn't be small, and is there much sooner like this.
+      CARGO_PROFILE_RELEASE_LTO: "off"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: 16
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      - run: cargo fmt --check
+      - run: cargo clippy --workspace --exclude web --all-targets -- -D warnings
+      # A graphics chip in software, for the tests that draw.
+      - run: sudo apt-get update -q && sudo apt-get install -qy mesa-vulkan-drivers
+      - run: cargo test --release --no-fail-fast --workspace --exclude web
+      - name: Build the page
+        env:
+          CARGO_PROFILE_PAGE_LTO: fat
+          CARGO_PROFILE_PAGE_CODEGEN_UNITS: 1
+        run: |
+          version=$(sed -n '/^name = "wasm-bindgen"$/{n;s/version = "\(.*\)"/\1/p}' Cargo.lock)
+          cargo install --locked --version "$version" wasm-bindgen-cli
+          npm ci --prefix crates/web
+          crates/web/build
+      - name: Pack the parts
+        run: |
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/official.zip" https://library.ldraw.org/library/updates/complete.zip
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/unofficial.zip" https://library.ldraw.org/library/unofficial/ldrawunf.zip
+          cargo run --release -p cli -- pack dist/packs --library "$RUNNER_TEMP/official.zip" --unofficial "$RUNNER_TEMP/unofficial.zip"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+          # So that `publish` can be done again later without building.
+          retention-days: 7
+
+  publish:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

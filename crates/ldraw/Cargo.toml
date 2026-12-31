@@ -1,0 +1,23 @@
+[package]
+name = "ldraw"
+description = "The LDraw file language: documents, library, checks."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+crc32fast.workspace = true
+decimal.workspace = true
+imbl.workspace = true
+mesh.workspace = true
+png.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+decimal.workspace = true
+oracle.workspace = true

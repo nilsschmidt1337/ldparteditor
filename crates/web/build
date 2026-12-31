@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Builds the page into dist/ at the top of the repository. `build quick` leaves out what only makes it smaller.
+# Needs: Rust as in rust-toolchain.toml, wasm-bindgen-cli in the version of Cargo.lock, Node with `npm install` done.
+set -euo pipefail
+cd "$(dirname "$0")"
+root=../..
+out=$root/dist
+glue=$root/target/page
+profile=page${1:+-$1}
+cargo build -p web --target wasm32-unknown-unknown --profile "$profile"
+rm -rf "$glue"
+wasm-bindgen --target web --no-typescript --out-dir "$glue" --out-name web "$root/target/wasm32-unknown-unknown/$profile/web.wasm"
+# What belongs together is in one folder, named after its content, so that no browser pairs old files with new ones.
+# Nothing of an earlier build stays but the packs of the library and what links in from elsewhere.
+mkdir -p "$out"
+find "$out" -mindepth 1 -maxdepth 1 -not -type l -not -name packs -exec rm -r {} +
+mkdir "$out/page-new"
+if [ "$profile" = page-quick ]; then
+  cp "$glue/web_bg.wasm" "$out/page-new"
+else
+  node_modules/.bin/wasm-opt -O3 "$glue/web_bg.wasm" -o "$out/page-new/web_bg.wasm"
+fi
+NODE_PATH="$PWD/node_modules:$glue" node_modules/.bin/esbuild js/page.js js/worker.js --bundle --minify --format=esm \
+  --target=es2022 --outdir="$out/page-new" --splitting --chunk-names=shared-[hash] --asset-names=fonts/[name] --loader:.woff2=file --log-level=warning --log-override:duplicate-object-key=silent
+cp style/icons.svg "$out/page-new"
+cp -r index.html assets/. "$root/icon.svg" "$out/"
+node licences.mjs > "$out/licences.txt"
+hash() { (cd "$1" && find * -type f -not -path "packs/*" | LC_ALL=C sort | xargs -d '\n' sha256sum | sha256sum | cut -c1-16); }
+page=page-$(hash "$out/page-new")
+mv "$out/page-new" "$out/$page"
+sed -i "s:PAGE/:$page/:" "$out/index.html"
+# The name of the program is written only in index.html.
+name=$(sed -n 's:.*<title>\(.*\)</title>.*:\1:p' index.html)
+sed -i "s/NAME/$name/" "$out/app.webmanifest"
+# Everything but the library and what links in from elsewhere is kept for the time without a net.
+files=$(cd "$out" && find * -type f -not -path "packs/*" | LC_ALL=C sort)
+version=$(hash "$out")
+list=$(printf '"%s",' $files)
+node_modules/.bin/esbuild js/sw.js --minify --outdir="$out" --log-level=warning \
+  --define:VERSION="\"$version\"" --define:FILES="[${list%,}]"
+# The first visit loads this much before the library, compressed as servers do it. More would be too slow. Letters of
+# other scripts and the pictures for installing come when they are needed.
+[ "$profile" = page-quick ] || (cd "$out" && node -e '
+  const { readFileSync } = require("fs"), { brotliCompressSync } = require("zlib"), most = 3_000_000;
+  const files = process.argv.slice(1).filter((file) => !/\.png$|^[^/]+\/fonts\/(?!.*-latin-wght-)/.test(file));
+  const bytes = files.reduce((sum, file) => sum + brotliCompressSync(readFileSync(file)).length, 0);
+  console.log(`${bytes} bytes of ${most} for the first visit`);
+  process.exit(bytes > most ? 1 : 0);' $files)

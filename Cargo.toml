@@ -1,0 +1,91 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "oracle"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+decimal = { path = "crates/decimal" }
+mesh = { path = "crates/mesh" }
+ldraw = { path = "crates/ldraw" }
+tools = { path = "crates/tools" }
+viewport = { path = "crates/viewport" }
+store = { path = "crates/store" }
+painter = { path = "crates/painter" }
+oracle = { path = "oracle" }
+editor = { path = "crates/editor" }
+bytemuck = { version = "1.25", features = ["derive"] }
+console_error_panic_hook = "0.1"
+crc32fast = "1"
+dioxus = { version = "0.7", default-features = false, features = ["hooks", "html", "macro", "mounted", "signals", "web"] }
+ethnum = "1.5"
+futures-channel = "0.3"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+imbl = "7"
+js-sys = "0.3"
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+png = "0.18"
+pollster = "1"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+harfrust = { version = "0.16", default-features = false, features = ["std"] }
+unicode-bidi = { version = "0.3", default-features = false, features = ["hardcoded-data"] }
+skrifa = { version = "0.50", default-features = false, features = ["std"] }
+smart-default = "0.7"
+spade = "2.15"
+thiserror = "2"
+tracing = "0.1"
+tracing-wasm = "0.2"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = "0.3"
+wgpu = { version = "31", default-features = false, features = ["webgpu", "webgl", "wgsl", "vulkan", "std"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "allow"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+# The page is loaded before it is used, so what draws no frame and calculates nothing is built small.
+[profile.page]
+inherits = "release"
+
+[profile.page.package]
+naga = { opt-level = "s" }
+wgpu-core = { opt-level = "s" }
+wgpu-hal = { opt-level = "s" }
+glow = { opt-level = "s" }
+wgpu = { opt-level = "s" }
+web = { opt-level = "s" }
+dioxus-html = { opt-level = "s" }
+dioxus-web = { opt-level = "s" }
+dioxus-core = { opt-level = "s" }
+serde_json = { opt-level = "s" }
+read-fonts = { opt-level = "s" }
+skrifa = { opt-level = "s" }
+harfrust = { opt-level = "s" }
+unicode-bidi = { opt-level = "s" }
+png = { opt-level = "s" }
+
+[profile.page-quick]
+inherits = "dev"
+opt-level = 1
+debug = false
+
+[profile.dev.package."*"]
+opt-level = 2

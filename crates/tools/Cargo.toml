@@ -1,0 +1,23 @@
+[package]
+name = "tools"
+description = "Everything that changes a part by itself."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+decimal.workspace = true
+harfrust.workspace = true
+ldraw.workspace = true
+mesh.workspace = true
+serde.workspace = true
+skrifa.workspace = true
+thiserror.workspace = true
+unicode-bidi.workspace = true
+
+[dev-dependencies]
+oracle.workspace = true

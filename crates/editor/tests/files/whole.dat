@@ -1,0 +1,15 @@
+0 Example
+0 Name: example.dat
+0 BFC CERTIFY CCW
+
+0 // before all
+4 16 0 0 0 1 0 0 1 1 0 0 1 0
+
+0 // the first piece
+2 24 0 0 0 1 0 0
+0 // in between
+0 !COLOUR_NOTE something
+
+3 16 0 0 0 1 0 0 0 1 0
+0 // behind
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 rect.dat

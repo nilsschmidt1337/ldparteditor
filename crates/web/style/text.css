@@ -1,0 +1,403 @@
+/* The text of the part and the panels in its place. */
+.text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  overflow: clip;
+  border-top: 1px solid var(--line);
+  container-type: inline-size;
+}
+
+.text .tabs-line,
+.finder,
+.problem-go {
+  display: flex;
+  align-items: center;
+}
+
+.text .tabs-line {
+  padding-right: 0.5rem;
+}
+
+.text .tabs {
+  padding: 0 0.5rem;
+}
+
+.text .tabs-line > .tabs:first-child {
+  margin-right: auto;
+}
+
+.read-only {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.read-only .push {
+  height: 1.625rem;
+  padding: 0 0.625rem;
+}
+
+.place,
+.finder small {
+  white-space: nowrap;
+}
+
+.place b {
+  font-weight: 500;
+  color: var(--ink);
+  margin-right: 0.625rem;
+}
+
+.lines {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Behind a panel it keeps its size, and so the place it shows. */
+.lines[hidden] {
+  display: block;
+  visibility: hidden;
+  position: absolute;
+  inset: 2.25rem 0 0;
+}
+
+/* The colours of the text, unless the user chose others: `.lines` has the ones that count, without `usual-`. */
+:root {
+  --usual-text-background: var(--panel);
+  --usual-text-ink: var(--ink);
+  --usual-text-hidden: color-mix(in srgb, var(--soft) 60%, var(--panel));
+  --usual-text-held: var(--heldrow);
+  --usual-text-current: var(--fill);
+  --usual-text-marked: light-dark(#d7d4f0, #3d4163);
+  --usual-text-remark: var(--soft);
+  --usual-text-kind: var(--ink);
+  --usual-text-quad: var(--word);
+  --usual-text-colour: var(--ink);
+  --usual-text-point: var(--ink);
+  --usual-text-other-point: color-mix(in srgb, var(--ink) 68%, var(--panel));
+  --usual-text-word: var(--word);
+  --usual-text-file: var(--ref);
+  --usual-text-frame: var(--ink);
+  --usual-text-hint: var(--word);
+  --usual-text-warning: light-dark(#9a7400, #fac80a);
+  --usual-text-error: var(--bad);
+}
+
+.text .cm-editor {
+  background: var(--text-background);
+  color: var(--text-ink);
+  height: 100%;
+  outline: 0;
+}
+
+.text .cm-scroller,
+.text .cm-tooltip.cm-tooltip-autocomplete > ul {
+  font: calc(0.75rem * var(--size)) / calc(1.25rem * var(--size)) "JetBrains Mono Variable", monospace;
+  letter-spacing: 0;
+}
+
+.text .cm-scroller,
+.text-panel {
+  scrollbar-width: thin;
+}
+
+.text .cm-content {
+  padding: 0 0 0.5rem;
+}
+
+.text .cm-cursor {
+  border-color: var(--text-ink);
+}
+
+.text .cm-selectionBackground {
+  background: var(--text-marked) !important;
+}
+
+.text .cm-line {
+  padding: 0 0.75rem 0 0;
+}
+
+.text .cm-gutters {
+  background: var(--text-background);
+  color: var(--soft);
+  border: 0;
+  padding-left: 0.5rem;
+}
+
+.text .cm-lineNumbers .cm-gutterElement {
+  min-width: 2.25rem;
+  padding: 0 0.875rem 0 0;
+  cursor: default;
+}
+
+.text .line-current,
+.text .cm-line:where(:hover) {
+  background: var(--text-current);
+}
+
+.text .line-hidden:not(.line-held),
+.text .line-hidden:not(.line-held) * {
+  color: var(--text-hidden);
+}
+
+.text .line-held {
+  background: var(--text-held);
+}
+
+/* A tool would change this line. */
+.text .number-tried {
+  color: light-dark(#7a5f00, #fac80a);
+}
+
+.token-error {
+  --level: var(--text-error);
+}
+
+.token-warning {
+  --level: var(--text-warning);
+}
+
+.token-hint {
+  --level: var(--text-hint);
+}
+
+.level-warning {
+  --level: var(--usual-text-warning);
+}
+
+.level-hint {
+  --level: var(--soft);
+}
+
+.token-error,
+.token-warning,
+.token-hint {
+  text-decoration: underline wavy 1px var(--level, var(--bad));
+  text-underline-offset: 0.1875rem;
+}
+
+.problem .icon,
+.problem:hover .icon,
+.text .cm-gutterElement:is(.token-error, .token-warning, .token-hint) {
+  color: var(--level, var(--bad));
+}
+
+.token-comment {
+  color: var(--text-remark);
+}
+
+.token-type,
+.token-quad {
+  font-weight: 600;
+}
+
+.token-type {
+  color: var(--text-kind);
+}
+
+.token-quad {
+  color: var(--text-quad);
+}
+
+.token-point {
+  color: var(--text-point);
+}
+
+.token-other-point {
+  color: var(--text-other-point);
+}
+
+.token-tied {
+  border-radius: 0.25rem;
+  box-shadow: 0 0 0 1px var(--text-frame);
+}
+
+.token-word {
+  color: var(--text-word);
+}
+
+.token-file {
+  color: var(--text-file);
+}
+
+.chip {
+  color: var(--text-colour);
+}
+
+.follows .token-file {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.chip::before {
+  content: "";
+  display: inline-block;
+  width: 0.5625rem;
+  height: 0.5625rem;
+  border-radius: 0.1875rem;
+  margin-right: 0.3125rem;
+  vertical-align: -1px;
+  background: var(--chip);
+  box-shadow: inset 0 0 0 1px light-dark(#0002, #fff3);
+}
+
+.text .cm-tooltip {
+  border: 0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  color: var(--ink);
+}
+
+.text .tip {
+  max-width: 26.25rem;
+  padding: 0.375rem 0.625rem;
+  white-space: pre-line;
+}
+
+.text .cm-tooltip.cm-tooltip-autocomplete > ul > li {
+  padding: 0.1875rem 0.625rem;
+}
+
+.text .cm-tooltip.cm-tooltip-autocomplete > ul > li[aria-selected] {
+  background: var(--fill2);
+  color: var(--ink);
+}
+
+.text .cm-completionDetail {
+  color: var(--soft);
+  font-style: normal;
+  margin-left: 0.875rem;
+}
+
+.finder {
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  padding: 0 0.5rem 0.5rem 1rem;
+}
+
+.finder .input {
+  flex: 1 1 10rem;
+  max-width: 20rem;
+  padding-right: 0.5rem;
+}
+
+.finder .tabs {
+  flex-wrap: wrap;
+  height: auto;
+  padding: 0;
+}
+
+.finder button:disabled {
+  opacity: 0.4;
+}
+
+.text-panel {
+  flex: 1;
+  overflow: auto;
+  padding: 0 0.5rem 0.5rem;
+}
+
+.form {
+  border: 0;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.125rem, 1fr));
+  align-items: start;
+  padding: 0;
+}
+
+.form label {
+  flex-wrap: wrap;
+  column-gap: 0.5rem;
+}
+
+.form em {
+  color: var(--bad);
+  font-style: normal;
+}
+
+.form .input {
+  height: auto;
+  min-height: 1.75rem;
+}
+
+.form textarea {
+  flex: 1;
+  min-width: 0;
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  outline: 0;
+  resize: none;
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--ink);
+  field-sizing: content;
+}
+
+.problem {
+  min-height: 2rem;
+}
+
+.problem-counts {
+  color: var(--soft);
+}
+
+.problem-group {
+  padding-left: 1.125rem;
+}
+
+.problem-go {
+  flex: 1;
+  gap: 0.5625rem;
+  min-width: 0;
+}
+
+.problem small {
+  min-width: 1rem;
+  text-align: right;
+}
+
+.text-action {
+  padding: 2px 0.5rem;
+  border-radius: 0.375rem;
+  background: var(--fill2);
+  font-size: 0.75rem;
+}
+
+.text-action:hover {
+  background: var(--ink);
+  color: var(--panel);
+}
+
+/* Commands are in the search too, so their buttons go first where there is little room. */
+@container (max-width: 38.75rem) {
+  .text [role="toolbar"] {
+    display: none;
+  }
+}
+
+@container (max-width: 30rem) {
+  .text .tabs-line {
+    flex-wrap: wrap;
+  }
+  .read-only {
+    order: 1;
+    width: 100%;
+    padding: 0 0.5rem 0.375rem 1.125rem;
+  }
+}
+
+@container (max-width: 18.75rem) {
+  .place {
+    display: none;
+  }
+}

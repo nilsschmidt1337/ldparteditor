@@ -1,0 +1,69 @@
+/* Colours that the system decides, for people who need strong contrasts. Backgrounds and shadows don't count then, so
+   whatever only they show gets a line. */
+@media (forced-colors: active) {
+  :root {
+    --ink: CanvasText;
+    --soft: CanvasText;
+    --line: CanvasText;
+    --hold: Highlight;
+    --fill: Canvas;
+    --fill2: Canvas;
+  }
+
+  :is(.popover, .box, .toast, .dock, .preview, .motion, .work, .input, .push, .apply, .swatches button, .sample),
+  .text .cm-tooltip {
+    border: 1px solid CanvasText;
+  }
+
+  /* Which one of several is chosen. */
+  :is(.tabs, .dock, .view-tools, .places) button.on,
+  :is(.row, .view-name, .open-part, .thumbnails button, .modes button, .swatches button).on,
+  .toggles [aria-pressed="true"],
+  .text .line-held,
+  .text .cm-tooltip-autocomplete li[aria-selected] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+
+  :is(.tabs, .dock) button.on::before {
+    content: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid CanvasText;
+  }
+
+  .switch i {
+    border: 1px solid ButtonText;
+    background: Canvas;
+    forced-color-adjust: none;
+  }
+
+  .switch i::after {
+    top: 1px;
+    left: 1px;
+    background: ButtonText;
+    box-shadow: none;
+  }
+
+  .switch[aria-checked="true"] i {
+    background: Highlight;
+  }
+
+  .switch[aria-checked="true"] i::after {
+    background: HighlightText;
+  }
+
+  /* Colours are what these are about, and pictures are drawn in their own. */
+  :is(.swatches button, .sample, .sketches, .band, .stud, .shares, .dot, .busy, .hinge, .divider, .view-divider, .separator),
+  input[type="range"],
+  .chip::before,
+  .text .cm-selectionBackground {
+    --fill2: GrayText;
+    forced-color-adjust: none;
+  }
+
+  button:disabled {
+    color: GrayText;
+  }
+}

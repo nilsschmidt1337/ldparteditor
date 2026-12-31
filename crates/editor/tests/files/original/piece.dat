@@ -1,0 +1,7 @@
+0 // the first piece
+
+2 24 0 0 0 1 0 0
+0 // in between
+0 !COLOUR_NOTE something
+
+3 16 0 0 0 1 0 0 0 1 0

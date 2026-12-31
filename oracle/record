@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Lets the original do every job in jobs.tsv that has no result yet. Results go to .reference/results, times to times.tsv.
+set -euo pipefail
+cd "$(dirname "$0")"
+results=$PWD/../.reference/results
+original=$PWD/../.reference/original/test
+library=$PWD/../.reference/library
+mkdir -p "$results"
+todo=$(mktemp)
+trap 'rm "$todo"' EXIT
+grep -v '^#' jobs.tsv | while IFS=$'\t' read -r name file tool settings; do
+  [ -e "$results/$name" ] && continue
+  case $file in library/*) input=$library/${file#library/} ;; samples/*) input=$PWD/$file ;; *) input=$original/$file ;; esac
+  printf '%s\t%s\t%s%s\n' "$input" "$results/$name" "$tool" "${settings:+$'\t'$settings}"
+done > "$todo"
+[ -s "$todo" ] || { echo "Nothing left to do."; exit; }
+touch times.tsv
+timeout "${1:-600}" ./run < "$todo" | paste "$todo" - | while IFS=$'\t' read -r line; do
+  name=$(basename "$(cut -f2 <<< "$line")")
+  answer=$(awk -F'\t' '{for (i = 1; i <= NF; i++) if ($i == "ok" || $i == "failed") {printf "%s\t%s\t%s", $i, $(i + 1), $(i + 2); exit}}' <<< "$line")
+  sed -i "/^$name\t/d" times.tsv
+  printf '%s\t%s\n' "$name" "$answer" | tee -a times.tsv
+done
+sort -o times.tsv times.tsv

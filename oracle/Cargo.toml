@@ -1,0 +1,16 @@
+[package]
+name = "oracle"
+description = "For tests: the official library, and what the original program made of the same files."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+decimal.workspace = true
+ldraw.workspace = true
+mesh.workspace = true
+tools.workspace = true
+
+[lints]
+workspace = true

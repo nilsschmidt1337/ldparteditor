@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Lets the original read, write and take apart a fixed set of files and stores what it makes for the tests of `editor`.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+ref=$PWD/.reference
+cases=$PWD/crates/editor/tests/files
+work=$(mktemp -d)
+trap 'rm -r "$work"' EXIT
+"$ref/jdk/bin/javac" -nowarn -d "$ref/harness" -cp "$ref/harness:$ref/classes:$(cat "$ref/classpath")" oracle/java/Files.java
+# The original may write into what it reads.
+cp -r "$cases" "$work/given"
+given=$work/given
+mkdir -p "$work/project/parts/s" "$work/project/p/48" "$work/project/p/8" "$cases/original/spread"
+{
+  printf 'settings\t%s\n' "$cases/original/settings.gz"
+  for name in endings empty umlauts; do
+    printf 'read\t%s\t%s\n' "$given/$name.txt" "$cases/original/$name.lines"
+    printf 'save\t%s\t%s\n' "$given/$name.txt" "$cases/original/$name.dat"
+  done
+  for name in text numbers; do printf 'stl\t%s\t%s\n' "$given/$name.stl" "$cases/original/$name.stl.dat"; done
+  printf 'search\t%s\t%s\t%s\n' "$given/patterns.txt" "$given/names.txt" "$cases/original/found.tsv"
+  printf 'extract\t%s\t%s\t%s\t%s\n' "$given/whole.dat" 9,13 "$cases/original/piece.dat" "$cases/original/rest.dat"
+  printf 'spread\t%s\t%s\n' "$given/blocks.dat" "$work/project"
+} | (root=$PWD && cd "$work" && timeout 120 "$root/oracle/run" Files)
+cp -r "$work/project/." "$cases/original/spread/"
+find "$cases/original/spread" -type d -empty -delete

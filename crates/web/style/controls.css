@@ -1,0 +1,459 @@
+/* Buttons, fields, switches and rows. */
+.icon {
+  width: var(--icon, 1rem);
+  height: var(--icon, 1rem);
+  flex: none;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.icon-button {
+  width: calc(var(--icon, 1rem) + 0.75rem);
+  height: calc(var(--icon, 1rem) + 0.75rem);
+  display: grid;
+  place-items: center;
+  border-radius: 0.4375rem;
+  flex: none;
+}
+
+.icon-button:active {
+  background: var(--fill2);
+}
+
+.icon-button:disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.tabs {
+  display: flex;
+  height: 2.25rem;
+  align-items: center;
+  flex: none;
+  gap: 2px;
+  padding: 0 2px;
+}
+
+.tabs button {
+  height: 1.625rem;
+  padding: 0 0.5625rem;
+  border-radius: 0.4375rem;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.5625rem;
+  width: 100%;
+  min-height: 1.75rem;
+  padding: 0.1875rem 0.625rem;
+  border-radius: 0.4375rem;
+  position: relative;
+  color: var(--ink);
+  text-decoration: none;
+  transition: background 0.1s;
+}
+
+.row .icon {
+  color: var(--soft);
+}
+
+.row:hover {
+  background: var(--fill);
+}
+
+.row:hover .icon {
+  color: var(--ink);
+}
+
+.row > span {
+  flex: 1;
+  min-width: 0;
+  /* Names that people give may be long and without a space. */
+  overflow-wrap: anywhere;
+}
+
+.row.on,
+.row.open {
+  background: var(--fill2);
+}
+
+.field {
+  padding: 0.25rem 0.625rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.3125rem;
+}
+
+.field .tabs {
+  height: 1.75rem;
+  padding: 0;
+}
+
+.field .tabs button {
+  flex: 1;
+  text-align: center;
+  padding: 0 0.375rem;
+}
+
+.field > label:not(.input) {
+  color: var(--soft);
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.5rem;
+  justify-content: space-between;
+}
+
+.field b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.xyz {
+  display: grid;
+  /* The room for three numbers with so many digits. Without it each one gets a line. */
+  --needed: calc(3 * (var(--digits, 0) * 1ch + 2rem) + 0.5rem);
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, max((100% - 0.5625rem) / 3, (var(--needed) - 100%) * 999)), 1fr)
+  );
+  gap: 0.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.input {
+  height: 1.75rem;
+  background: var(--fill);
+  border-radius: 0.4375rem;
+  display: flex;
+  align-items: center;
+  padding: 0 0 0 0.5rem;
+  gap: 0.375rem;
+  min-width: 0;
+  color: var(--soft);
+  transition:
+    background 0.12s,
+    box-shadow 0.12s;
+}
+
+.input:hover {
+  background: var(--fill2);
+}
+
+.input:focus-within {
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--ink) 55%, transparent);
+}
+
+.input input,
+.input select {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  border: 0;
+  background: none;
+  outline: 0;
+  color: var(--ink);
+  height: 1.75rem;
+  text-overflow: ellipsis;
+  user-select: text;
+}
+
+.input.wide {
+  padding: 0 0.5rem;
+}
+
+.input option {
+  background: light-dark(#fff, #1b1c1f);
+  color: var(--ink);
+}
+
+.input small {
+  font-size: 0.75rem;
+}
+
+.input .wrong {
+  color: var(--bad);
+}
+
+.input:has(.wrong) {
+  box-shadow: 0 0 0 1.5px var(--bad);
+}
+
+/* A name, with its value or what can be done with it at the other end. */
+.beside {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 1.75rem;
+}
+
+.beside > label,
+.beside > .grab {
+  flex: 1;
+  color: var(--soft);
+}
+
+.beside > .input {
+  width: 5rem;
+}
+
+.beside > button:not(.icon-button) {
+  height: 1.75rem;
+  padding: 0 0.5rem;
+  border-radius: 0.4375rem;
+  background: var(--fill);
+}
+
+.beside > button:not(.icon-button):hover {
+  background: var(--fill2);
+}
+
+.grab {
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.toggles {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.toggles button {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.4375rem;
+  text-align: center;
+}
+
+.toggles button:hover {
+  background: var(--fill);
+}
+
+.toggles [aria-pressed="true"] {
+  background: var(--fill2);
+}
+
+.toggles [aria-pressed="false"] {
+  color: var(--soft);
+}
+
+.axis {
+  font-style: normal;
+  font-weight: 500;
+}
+
+.axis.x,
+.sketches .x {
+  color: var(--ax);
+}
+
+.axis.y,
+.sketches .y {
+  color: var(--ay);
+}
+
+.axis.z,
+.sketches .z {
+  color: var(--az);
+}
+
+.apply {
+  position: relative;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: var(--hold);
+  color: var(--on);
+  font-weight: 550;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+  transition:
+    transform 0.12s var(--out),
+    filter 0.12s;
+}
+
+.apply:hover {
+  filter: brightness(1.06);
+}
+
+.apply:active {
+  transform: scale(0.985);
+}
+
+.apply:disabled {
+  background: var(--fill);
+  color: var(--soft);
+  pointer-events: none;
+}
+
+/* Only for work that takes long enough to notice. */
+.busy {
+  position: absolute;
+  inset: auto 0 0;
+  height: 0.1875rem;
+  background: var(--fill2);
+  animation: appear 0.1s 0.3s backwards;
+}
+
+.busy i {
+  display: block;
+  height: 100%;
+  min-width: 0.375rem;
+  background: var(--hold);
+  transition: width 0.2s;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.apply span {
+  display: inline-block;
+  animation: rise 0.2s var(--out);
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(0.5rem);
+    opacity: 0;
+    filter: blur(2px);
+  }
+}
+
+input[type="range"] {
+  appearance: none;
+  width: 100%;
+  height: 1.25rem;
+  background: none;
+  cursor: pointer;
+  --p: 30%;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 0.25rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--ink) var(--p), var(--fill2) 0);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: -0.375rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px #0002,
+    0 1px 0.25rem #0006;
+  transition: transform 0.16s var(--out);
+}
+
+input[type="range"]:active::-webkit-slider-thumb {
+  transform: scale(1.2);
+}
+
+input[type="range"]::-moz-range-track {
+  height: 0.25rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--ink) var(--p), var(--fill2) 0);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px #0002,
+    0 1px 0.25rem #0006;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 1.875rem;
+  padding: 0 0.625rem;
+  width: 100%;
+  border-radius: 0.4375rem;
+}
+
+.switch span {
+  flex: 1;
+}
+
+.switch i {
+  width: 1.625rem;
+  height: 1rem;
+  border-radius: 0.5rem;
+  background: var(--fill2);
+  position: relative;
+  transition: background 0.16s;
+}
+
+.switch i::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 0.375rem;
+  background: #fff;
+  box-shadow: 0 1px 2px #0005;
+  transition:
+    transform 0.2s var(--out),
+    width 0.12s;
+}
+
+.switch:active i::after {
+  width: 0.9375rem;
+}
+
+.switch[aria-checked="true"] i {
+  background: light-dark(#1b1c1e, #ededef);
+}
+
+.switch[aria-checked="true"] i::after {
+  transform: translateX(0.625rem);
+  background: light-dark(#fff, #1b1c1e);
+}
+
+.switch[aria-checked="true"]:active i::after {
+  transform: translateX(0.4375rem);
+}
+
+.tabs sup {
+  font-size: 0.75rem;
+  line-height: 1;
+  vertical-align: baseline;
+  margin-left: 0.375rem;
+  color: var(--bad);
+}
+
+.note {
+  padding: 0 0.625rem;
+  color: var(--soft);
+}
+
+.title + .note {
+  margin-bottom: 0.5rem;
+}
+
+.result {
+  min-height: 1.25rem;
+}
+
+.number {
+  font-weight: 450;
+  min-width: 1.25rem;
+  text-align: right;
+}

@@ -1,0 +1,22 @@
+[package]
+name = "cli"
+description = "The part editor on the command line."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+editor.workspace = true
+ldraw.workspace = true
+miniz_oxide.workspace = true
+png.workspace = true
+pollster.workspace = true
+serde_json.workspace = true
+store.workspace = true
+tools.workspace = true
+tracing.workspace = true
+viewport.workspace = true

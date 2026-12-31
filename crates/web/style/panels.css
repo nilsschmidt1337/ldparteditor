@@ -1,0 +1,166 @@
+/* What only some panels have. */
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+.thumbnails button {
+  padding: 0.25rem 2px 0.375rem;
+  align-self: start;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 0.3125rem;
+  padding: 0 0.625rem;
+}
+
+.swatches button {
+  aspect-ratio: 1;
+  border-radius: 0.375rem;
+  transition: transform 0.16s var(--out);
+}
+
+.swatches button:hover {
+  transform: scale(1.18);
+}
+
+.swatches button:active {
+  transform: scale(1);
+}
+
+.swatches .on {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.hinge {
+  display: block;
+  width: calc(100% - 1.25rem);
+  margin: 0 0.625rem;
+  color: var(--soft);
+  background: var(--fill);
+  border-radius: 0.5625rem;
+  padding: 0.5rem 0.625rem 0.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linejoin: round;
+}
+
+.hinge .edge {
+  stroke: var(--hold);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.taken {
+  display: flex;
+  align-items: center;
+  background: var(--fill);
+  border-radius: 0.4375rem;
+  padding-left: 0.5rem;
+}
+
+/* The picture of the button stands for the field of the browser. */
+.icon-button input[type="file"] {
+  position: absolute;
+  opacity: 0;
+  width: 1.75rem;
+  height: 1.75rem;
+  pointer-events: none;
+}
+
+.taken code {
+  flex: 1;
+  font-size: 0.75rem;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+}
+
+.heading h3 {
+  flex: 1;
+}
+
+.source {
+  padding: 0.375rem 0.625rem 0;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.coordinates {
+  display: grid;
+  grid-template-columns: 0.625rem repeat(3, 1fr);
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.coordinates > .input {
+  padding: 0 2px 0 0.375rem;
+}
+
+.coordinates > .axis {
+  padding-left: 0.375rem;
+  font-size: 0.75rem;
+}
+
+/* Only groups what is in it. */
+.plain {
+  display: contents;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.actions button {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0 0.375rem;
+}
+
+.shares {
+  display: flex;
+  gap: 2px;
+  height: 0.375rem;
+  margin: 0.375rem 0.625rem 0.5rem;
+}
+
+.shares i {
+  min-width: 0.25rem;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+/* The less there is of a kind, the paler it is. */
+:where(.shares i, .dot) {
+  border-radius: 0.1875rem;
+  background: var(--ink);
+  opacity: 0.14;
+}
+
+.o0 {
+  opacity: 1;
+}
+
+.o1 {
+  opacity: 0.6;
+}
+
+.o2 {
+  opacity: 0.36;
+}
+
+.o3 {
+  opacity: 0.22;
+}
